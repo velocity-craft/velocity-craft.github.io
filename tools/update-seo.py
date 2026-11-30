@@ -46,6 +46,8 @@ for path in sorted(ROOT.rglob('*.html')):
     pages[path] = url
     if path.parent.name in DOCUMENTS:
         lang = re.search(r'<html\s+lang=["\']([^"\']+)', html, re.I).group(1)
+        if path.name == 'index.html' and path.with_name('en.html').is_file():
+            lang = 'x-default'
         family = translations[path.parent]
         if lang in family:
             raise ValueError(f'Duplicate locale {lang} in {path.parent}')
@@ -61,7 +63,7 @@ for path, url in pages.items():
     if len(family) > 1:
         for lang, href in sorted(family.items()):
             ET.SubElement(entry, f'{{{XHTML}}}link', rel='alternate', hreflang=lang, href=href)
-        if 'en' in family:
+        if 'en' in family and 'x-default' not in family:
             ET.SubElement(entry, f'{{{XHTML}}}link', rel='alternate', hreflang='x-default', href=family['en'])
 
 ET.indent(urlset, space='  ')
