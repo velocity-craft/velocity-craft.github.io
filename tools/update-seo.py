@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://velocitycraft.app'
 SITEMAP = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
+UNRELEASED_APPS = {'flori', 'misbah', 'stash'}
 DOCUMENTS = {'privacy', 'terms', 'support', 'delete-account', 'delete-data'}
 CANONICAL = re.compile(r'<link\b[^>]*rel=["\']canonical["\']', re.I)
 
@@ -42,6 +43,8 @@ for path in sorted(ROOT.rglob('*.html')):
     url = url_for(path)
     add_canonical(path, html, url)
     if 'mac-testflight' in path.parts or re.search(r'name=["\']robots["\'][^>]*noindex', html, re.I):
+        continue
+    if path.relative_to(ROOT).parts[0] in UNRELEASED_APPS:
         continue
     pages[path] = url
     if path.parent.name in DOCUMENTS:
