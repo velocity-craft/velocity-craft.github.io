@@ -1,5 +1,9 @@
 {
   "cloud_sync_enabled": true,
   "rewarded_ads_enabled": true,
-  "banner_ads_enabled": true
+  "banner_ads_enabled": true,
+  "free_event_config": {
+    "enabled": true,
+    "event_id": "2026-10"
+  }
 }
