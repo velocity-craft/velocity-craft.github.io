@@ -5,5 +5,6 @@
   "free_event_config": {
     "enabled": true,
     "event_id": "2026-10"
-  }
+  },
+  "draftly_unity_rewarded_enabled": true
 }
