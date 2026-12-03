@@ -72,6 +72,7 @@
   <tr><td>Device identifiers</td><td>Google AdMob, Google Firebase</td><td>광고 ID·app set ID, Firebase 설치 ID</td></tr>
   <tr><td>Purchase history</td><td>Firebase Analytics</td><td>앱에서 Google Play로 Klave 평생 이용권(Lifetime) 같은 상품을 구매하시면 Google Analytics가 상품·요금제 ID, 통화, 가격을 기록할 수 있습니다. 결제는 Google Play가 처리하며 저희는 결제 정보를 보지 않습니다</td></tr>
 </table>
+<p>이 기능이 활성화되어 있고 광고 개인정보 설정에서 허용한 경우 앱은 Unity LevelPlay를 통해 Unity Ads의 선택형 보상 광고를 요청할 수 있습니다. Unity는 광고 제공과 효과 측정, 부정 이용 방지를 위해 IP 주소와 대략적인 지역, 사용이 허용된 기기 또는 광고 식별자, 앱·기기 정보, SDK 성능 정보, 광고 노출·시청·클릭 기록을 처리할 수 있습니다. 앱에 저장한 콘텐츠는 Unity에 전송하지 않습니다. 자세한 내용과 개인정보 관련 요청 방법은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보처리방침</a>에서 확인할 수 있습니다.</p>
 <p>분석 보고서를 묶어 보기 위해 이용 등급(무료·평생 이용권)과 기기 성능 등급(저·중·고)이 함께 실립니다.</p>
 <p>Google Analytics는 기기 모델, 안드로이드 버전, 언어 설정, 최초 실행·사용 시간 같은 세션·참여 정보와 무작위 앱 인스턴스 식별자를 자동으로 기록합니다. Firebase는 크래시 리포트를 90일간 보관하며, 분석 이벤트 데이터는 최대 14개월간 보관됩니다.</p>
 <p>다음은 <strong>수집하지 않으며</strong> 저희를 통해 기기를 떠나지 않습니다 — 노트 본문, 파일·폴더 이름, 사진·동영상, 파일·문서(PDF 포함), 오디오, 연락처, 캘린더, 건강 및 피트니스 정보, 개인 정보, 정밀 위치. Google은 광고 게재와 분석 보고서를 위해 IP 주소로 도시 수준의 대략적인 지역을 추정할 수 있으며, Google Play 데이터 보안 섹션에는 이를 「대략적인 위치」로 신고합니다. Klave는 위치 권한을 요청하지 않으며 기기의 위치를 읽지 않습니다.</p>
@@ -106,6 +107,7 @@
 <h2>제3자</h2>
 <ul>
   <li><strong>Google AdMob</strong> 및 Google User Messaging Platform — 광고와 동의 관리. Google 개인정보처리방침의 적용을 받습니다.</li>
+  <li><strong>Unity LevelPlay · Unity Ads</strong> — 선택형 보상 광고.</li>
   <li><strong>Google Firebase</strong> — Analytics 사용 이벤트, Crashlytics 크래시 리포트, 기능 설정용 Remote Config. 노트 내용은 Firebase로 전달되지 않습니다. Google 개인정보처리방침의 적용을 받습니다.</li>
   <li><strong>Google Play</strong> — 평생 이용권 구매 결제(저희는 결제 정보를 보지 않습니다)와 인앱 업데이트.</li>
   <li><strong>Google ML Kit와 Google Fonts</strong> — 기기 내 텍스트 인식, 내려받는 글꼴.</li>
@@ -126,7 +128,7 @@
 <h2>유럽경제지역 및 영국</h2>
 <p>필요한 경우 Klave는 광고를 표시하기 전에 Google 인증 동의 양식을 표시합니다. 선택에 따라 광고가 비맞춤 형태로 표시되거나 아예 불러오지 않습니다. 이 양식은 광고에만 적용됩니다. Firebase Analytics와 Crashlytics는 이 선택과 관계없이 모든 기기에서 동작하며, Analytics는 광고 ID를 읽을 수 있습니다. 광고 ID는 안드로이드 설정에서 재설정하거나 삭제할 수 있습니다.</p>
 <p>동의 양식을 끝내지 못한 경우처럼 광고를 요청할 수 없는 동안에는, 설정에 양식을 다시 여는 플러스 패스 카드가 표시됩니다. 이미 한 선택을 바꾸는 별도의 설정 항목은 현재 Klave에 없습니다. 그 항목이 생기기 전까지는 안드로이드 설정에서 Klave의 저장공간을 지우면 선택이 초기화되고, 다음에 Klave를 시작할 때 양식이 다시 표시됩니다. 저장공간을 지우면 Klave가 이 기기에 보관하는 모든 것(설정, 보관함 목록, Dropbox 연결, PDF 메모·형광펜·책갈피)도 함께 지워지지만, 노트 파일은 지워지지 않습니다.</p>
-<p>정보의 열람·정정·삭제를 요구할 권리가 있습니다. 노트는 직접 관리하시는 저장소에만 있으므로 그 권리는 직접 행사하십니다 — 파일을 수정하거나 삭제하고, Klave를 삭제하면 이 기기에 보관된 Klave 데이터가 지워지며, Dropbox와 안드로이드 기기 백업은 각각의 설정에서 관리하세요. 분석·크래시·광고 데이터는 Google이 보유하며 이름이나 이메일과 연결되지 않습니다(위에 적은 저희 지정 테스트 계정은 예외). 이 데이터는 Google의 도구를 이용하시거나 저희에게 문의해 주시면 가능한 범위에서 도와드립니다. <a href="../delete-account/ko.html">Klave 데이터 삭제 방법</a>을 참고하세요.</p>
+<p>정보의 열람·정정·삭제를 요구할 권리가 있습니다. 노트는 직접 관리하시는 저장소에만 있으므로 그 권리는 직접 행사하십니다 — 파일을 수정하거나 삭제하고, Klave를 삭제하면 이 기기에 보관된 Klave 데이터가 지워지며, Dropbox와 안드로이드 기기 백업은 각각의 설정에서 관리하세요. 분석·크래시·AdMob 광고 데이터는 Google이 보유하며 이름이나 이메일과 연결되지 않습니다(위에 적은 저희 지정 테스트 계정은 예외). 이 데이터는 Google의 도구를 이용하시거나 저희에게 문의해 주시면 가능한 범위에서 도와드립니다. <a href="../delete-account/ko.html">Klave 데이터 삭제 방법</a>을 참고하세요.</p>
 
 <h2>아동</h2>
 <p>Klave는 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 알면서 수집하지 않습니다.</p>
