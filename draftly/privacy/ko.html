@@ -73,6 +73,7 @@
   <tr><td>Device and Account identifiers</td><td>Google AdMob, Google Firebase</td><td>광고 ID·app set ID, Firebase 설치 ID, 푸시 알림 토큰</td></tr>
   <tr><td>Purchase history</td><td>Firebase Analytics</td><td>Draftly 평생 이용권(Lifetime)을 구매하실 때 상품 ID·통화·가격. 결제는 Google Play가 처리하며 저희는 결제 정보를 보지 않습니다</td></tr>
 </table>
+<p>이 기능이 활성화되어 있고 광고 개인정보 설정에서 허용한 경우 앱은 Unity LevelPlay를 통해 Unity Ads의 선택형 보상 광고를 요청할 수 있습니다. Unity는 광고 제공과 효과 측정, 부정 이용 방지를 위해 IP 주소와 대략적인 지역, 사용이 허용된 기기 또는 광고 식별자, 앱·기기 정보, SDK 성능 정보, 광고 노출·시청·클릭 기록을 처리할 수 있습니다. 앱에 저장한 콘텐츠는 Unity에 전송하지 않습니다. 자세한 내용과 개인정보 관련 요청 방법은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보처리방침</a>에서 확인할 수 있습니다.</p>
 <p>분석 이벤트에는 보고서를 묶어 보기 위해 앱 버전, 빌드 종류, 이용 등급(무료·평생 이용권), 기기 성능 등급(저·중·고)이 함께 실립니다.</p>
 <p>Google Analytics는 기기 모델, 안드로이드 버전, 언어 설정, 최초 실행·사용 시간 같은 세션·참여 정보와 무작위 앱 인스턴스 식별자를 자동으로 기록합니다. Firebase는 크래시 리포트를 90일간 보관하며, 분석 이벤트 데이터는 최대 14개월간 보관됩니다.</p>
 <p>다음은 <strong>수집하지 않으며</strong> 저희를 통해 기기를 떠나지 않습니다 — 메시지·노트 본문, 사진·동영상, 파일·문서(PDF 포함), 오디오, 연락처, 캘린더, 건강 및 피트니스 정보, 개인 정보, 정밀 위치. Google은 광고 게재와 분석 보고서를 위해 IP 주소로 도시 수준의 대략적인 지역을 추정할 수 있으며, Google Play 데이터 보안 섹션에는 이를 「대략적인 위치」로 신고합니다.</p>
@@ -109,6 +110,7 @@
 <h2>제3자</h2>
 <ul>
   <li><strong>Google AdMob</strong> 및 Google User Messaging Platform — 광고와 동의 관리. Google 개인정보처리방침의 적용을 받습니다.</li>
+  <li><strong>Unity LevelPlay · Unity Ads</strong> — 선택형 보상 광고.</li>
   <li><strong>Google Firebase</strong> — Analytics 사용 이벤트, Crashlytics 크래시 리포트, 알림용 Cloud Messaging, 기능 설정용 Remote Config. 노트 내용은 Firebase로 전달되지 않습니다. Google 개인정보처리방침의 적용을 받습니다.</li>
   <li><strong>Google Play</strong> — 평생 이용권 구매 결제(저희는 결제 정보를 보지 않습니다), 인앱 업데이트, 언어 팩.</li>
   <li><strong>Google ML Kit와 Google Fonts</strong> — 기기 내 텍스트 인식, 직접 고르신 글꼴.</li>
@@ -131,7 +133,7 @@
 
 <h2>유럽경제지역 및 영국</h2>
 <p>필요한 경우 Draftly는 광고에 앞서 Google 인증 동의 양식을 표시합니다. 선택은 설정에서 언제든 바꿀 수 있습니다. 선택에 따라 광고가 비맞춤 형태로 표시되거나 아예 불러오지 않습니다. 이 양식은 광고에만 적용됩니다. Firebase Analytics와 Crashlytics는 이 선택과 관계없이 모든 기기에서 동작하며, Analytics는 광고 ID를 읽을 수 있습니다. 광고 ID는 안드로이드 설정에서 재설정하거나 삭제할 수 있습니다.</p>
-<p>정보의 열람·정정·삭제를 요구할 권리가 있습니다. 노트는 기기와 직접 관리하시는 저장소에만 있으므로 그 권리는 직접 행사하십니다 — 앱에서 노트를 삭제하고, 앱을 삭제하면 이 기기의 데이터가 전부 지워지며, 백업을 쓰셨다면 Dropbox의 Draftly 폴더를 삭제하고, 안드로이드 기기 백업은 Google 설정에서 관리하세요. 분석·크래시·광고 데이터는 Google이 보유하며 이름이나 이메일과 연결되지 않습니다(위에 적은 저희 지정 테스트 계정은 예외). 이 데이터는 Google의 도구를 이용하시거나 저희에게 문의해 주시면 가능한 범위에서 도와드립니다. <a href="../delete-account/ko.html">Draftly 데이터 삭제 방법</a>을 참고하세요.</p>
+<p>정보의 열람·정정·삭제를 요구할 권리가 있습니다. 노트는 기기와 직접 관리하시는 저장소에만 있으므로 그 권리는 직접 행사하십니다 — 앱에서 노트를 삭제하고, 앱을 삭제하면 이 기기의 데이터가 전부 지워지며, 백업을 쓰셨다면 Dropbox의 Draftly 폴더를 삭제하고, 안드로이드 기기 백업은 Google 설정에서 관리하세요. 분석·크래시·AdMob 광고 데이터는 Google이 보유하며 이름이나 이메일과 연결되지 않습니다(위에 적은 저희 지정 테스트 계정은 예외). 이 데이터는 Google의 도구를 이용하시거나 저희에게 문의해 주시면 가능한 범위에서 도와드립니다. <a href="../delete-account/ko.html">Draftly 데이터 삭제 방법</a>을 참고하세요.</p>
 
 <h2>아동</h2>
 <p>Draftly는 만 13세 미만 아동을 대상으로 하지 않으며, 아동의 정보를 알면서 수집하지 않습니다.</p>

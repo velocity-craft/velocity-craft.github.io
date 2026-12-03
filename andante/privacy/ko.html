@@ -132,6 +132,7 @@
 
 <h2>광고와 동의</h2>
 <p>Andante 는 무료이며, 앱으로 돌아올 때 가끔 전체 화면 Google AdMob 광고("앱 오프닝" 광고)를 보여 줄 수 있습니다. 앱을 처음부터 새로 시작할 때, 알람이 울리는 동안과 그 직전·직후, 알림·위젯·공유로 들어올 때, 입력하는 중에는 앱 오프닝 광고가 뜨지 않습니다. Plus 가 켜져 있는 동안(Andante Plus 평생 이용권, 사용 중인 Plus Pass, 특별 이벤트 기간)에도 뜨지 않습니다. 또한 Plus Pass 를 켜려고 사용자가 직접 보기를 고르면("광고 보고 60분 동안 Plus 사용") 보상형 동영상 광고를 보여 주며, 이 광고는 그 버튼을 눌렀을 때만 불러옵니다. 저희는 앱 오프닝 광고를 원격으로 끌 수 있으며, 위의 원격 설정이 그 용도 중 하나입니다.</p>
+<p>이 기능이 활성화되어 있고 광고 개인정보 설정에서 허용한 경우 앱은 Unity LevelPlay를 통해 Unity Ads의 선택형 보상 광고를 요청할 수 있습니다. Unity는 광고 제공과 효과 측정, 부정 이용 방지를 위해 IP 주소와 대략적인 지역, 사용이 허용된 기기 또는 광고 식별자, 앱·기기 정보, SDK 성능 정보, 광고 노출·시청·클릭 기록을 처리할 수 있습니다. 앱에 저장한 콘텐츠는 Unity에 전송하지 않습니다. 자세한 내용과 개인정보 관련 요청 방법은 <a href="https://unity.com/legal/game-player-and-app-user-privacy-policy">Unity 개인정보처리방침</a>에서 확인할 수 있습니다.</p>
 <p>광고를 보여 주고 측정하기 위해 Google 모바일 광고 SDK 는 기기의 광고 ID, IP 주소(대략적인 위치를 추정하는 데 쓰일 수 있음), 광고와의 상호작용, 앱 성능 정보를 광고·분석·부정 사용 방지 목적으로 수집합니다. 유럽 경제 지역·영국 등 필요한 지역에서는 Andante 가 Google 의 동의 양식을 보여 주고, 사용자가 선택을 마친 뒤에만 광고를 요청합니다. 그 뒤 Google 은 그 선택에 따라 광고를 제공합니다. 양식은 앱 오프닝 광고가 켜져 있을 때, 또는 "광고 보고 60분 동안 Plus 사용"을 눌렀을 때 나타납니다. 선택은 언제든지 설정 &rarr; 광고 개인정보 옵션(필요한 지역에서 표시)에서 확인하거나 바꿀 수 있고, 광고 ID 는 안드로이드 설정에서 재설정하거나 삭제할 수 있습니다. 그 선택은 광고에 적용되며, Google Analytics 가 광고 ID 와 그 밖의 광고 신호를 쓸 수 있는지도 정합니다: 동의 확인이 끝나기 전까지 — 선택이 필요한 지역에서는 사용자가 선택하기 전까지 — Andante 는 Google Analytics 에 광고 저장, 광고 사용자 데이터, 광고 개인 맞춤을 모두 거부로 알립니다. 이 양식은 크래시 리포트와 사용 통계 자체를 제어하지 않으며, 이 둘은 모든 기기에서 동작합니다. 안드로이드 설정에서 광고 ID 를 재설정하거나 삭제하면 Google Analytics 에도 적용됩니다.</p>
 <p>Google 은 이 데이터를 자체 개인정보처리방침에 따라 사용합니다: <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>. Google 광고를 보여 주는 앱의 데이터를 Google 이 쓰는 방식: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>.</p>
 
@@ -153,9 +154,10 @@
 </ul>
 
 <h2>데이터를 처리하는 곳</h2>
-<p>저희는 개인정보를 판매하지 않습니다. Andante 의 일부를 대신 운영하는 서비스 제공자, 아래에 설명한 대로 광고를 위해 Google, 그리고 법이 요구하는 경우에만 제공합니다.</p>
+<p>저희는 개인정보를 판매하지 않습니다. Andante 의 일부를 대신 운영하는 서비스 제공자, 아래에 설명한 대로 광고를 위해 Google 또는 Unity, 그리고 법이 요구하는 경우에만 제공합니다.</p>
 <ul>
   <li><strong>Google</strong> — Firebase Crashlytics, Google Analytics for Firebase, Firebase Remote Config, Google AdMob, Google Play 결제(평생 이용권 구매), Google 로그인, Google Fonts. Google 은 광고 데이터를 위에 링크한 자체 정책에 따라서도 사용합니다.</li>
+  <li><strong>Unity LevelPlay · Unity Ads</strong> — 선택형 보상 광고.</li>
   <li><strong>Amazon Web Services</strong> — Andante Cloud 로그인(Amazon Cognito)과 저장(Amazon S3), 아시아 태평양(뭄바이) 리전.</li>
   <li><strong>Apple</strong> — Apple 로 로그인을 선택한 경우.</li>
 </ul>
