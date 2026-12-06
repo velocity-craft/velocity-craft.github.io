@@ -11,6 +11,7 @@ SITEMAP = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
 UNRELEASED_APPS = {'flori', 'misbah', 'stash'}
 DOCUMENTS = {'privacy', 'terms', 'support', 'delete-account', 'delete-data'}
+PLATFORM_PRIVACY_DIRECTORIES = {ROOT / app / 'privacy' / 'index.html' for app in ('andante', 'draftly')}
 CANONICAL = re.compile(r'<link\b[^>]*rel=["\']canonical["\']', re.I)
 
 
@@ -47,7 +48,9 @@ for path in sorted(ROOT.rglob('*.html')):
     if path.relative_to(ROOT).parts[0] in UNRELEASED_APPS:
         continue
     pages[path] = url
-    if path.parent.name in DOCUMENTS:
+    # These directories link to policies for multiple platforms. Only the
+    # Android policy translations belong in the Android hreflang set.
+    if path.parent.name in DOCUMENTS and path not in PLATFORM_PRIVACY_DIRECTORIES:
         lang = re.search(r'<html\s+lang=["\']([^"\']+)', html, re.I).group(1)
         if path.name == 'index.html' and path.with_name('en.html').is_file():
             lang = 'x-default'
@@ -62,7 +65,7 @@ urlset = ET.Element(f'{{{SITEMAP}}}urlset')
 for path, url in pages.items():
     entry = ET.SubElement(urlset, f'{{{SITEMAP}}}url')
     ET.SubElement(entry, f'{{{SITEMAP}}}loc').text = url
-    family = translations.get(path.parent, {})
+    family = {} if path in PLATFORM_PRIVACY_DIRECTORIES else translations.get(path.parent, {})
     if len(family) > 1:
         for lang, href in sorted(family.items()):
             ET.SubElement(entry, f'{{{XHTML}}}link', rel='alternate', hreflang=lang, href=href)
