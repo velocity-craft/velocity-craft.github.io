@@ -32,29 +32,9 @@
   ],
   "inLanguage": "de"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="Sprache wählen · Deutsch">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 Deutsch</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto" aria-current="page">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>Eigene Markdown-Dateien bearbeiten</span></h1>
-<p class="tagline">Öffnen Sie auf Ihrem Android-Telefon einen Ordner mit .md-Dateien. Fügen Sie einen Wiki-Link aus einer Lesenotiz zu einem Projekt hinzu. Öffnen Sie den Link im Vorschaumodus. Sie können diese Dateien auch in anderen Markdown-Editoren verwenden.</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Holen Sie sich Klave auf Google Play</a></p>
-<h2>Arbeiten mit einem Markdown-Tresor</h2>
-<ul class="features">
-  <li><strong>Lokaler Ordner</strong><span>Wählen Sie über die Dateiauswahl des Systems einen beliebigen Ordner aus – Ihre Notizen bleiben Ihnen</span></li>
-  <li><strong>Markdown-Editor</strong><span>Echtzeitformatierung, Wikilinks und nebeneinander liegende Vorschau</span></li>
-  <li><strong>Dropbox-Synchronisierung</strong><span>Schließen Sie optional Dropbox an, um geräteübergreifend auf Notizen zuzugreifen</span></li>
-  <li><strong>Standardmäßig offline</strong><span>Lesen, schreiben und durchsuchen Sie lokale Notizen offline ohne Konto.</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>Ihre Notizen.<br><em>Ihre Ordner.</em></h1>
+        <p>Öffnen Sie einen Ordner auf Ihrem Android-Gerät und bearbeiten Sie die Markdown-Dateien direkt darin. Schreiben Sie offline oder nutzen Sie Dropbox, um auf anderen Geräten weiterzuschreiben.</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Holen Sie sich Klave auf Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">Zur Tour<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="Ein in Klave geöffneter Wochenend-Wanderplan mit einer Checkliste und Links zu zwei Notizen"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">Ein geführtes Beispiel</p>
+        <h2>Planen Sie ein Wochenende in den Bergen</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>Öffnen Sie einen Ordner</strong><span>Wählen Sie Field Notes in der Android-Dateiauswahl. Klave nennt diesen Ordner einen Tresor. Ihre vorhandenen MD-Dateien werden sofort angezeigt.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>Schreiben Sie die Route</strong><span>Öffnen Sie Alpine weekend.md. Fügen Sie eine Überschrift für Samstag hinzu, erstellen Sie eine Checkliste und geben Sie [[Packing list]] ein, um einen Link zu einer anderen Notiz zu erstellen.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>Überprüfen Sie das Layout</strong><span>Wechseln Sie zu Read, um die Überschriften, das Zitat und die Links anzuzeigen. Erhöhen Sie die Schriftgröße für diese Notiz, ohne die anderen zu ändern.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>Folgen Sie dem Link</strong><span>Tippen Sie auf Packing list, um die zweite Datei zu öffnen. Überprüfen Sie, was Sie mitbringen müssen, und folgen Sie dann dem Link zurück zum Reiseplan.</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="Der Field Notes-Ordner mit vier Markdown-Dateien">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="Markdown-Quelle mit Überschrift, Checkliste und doppelten Klammern">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="Formatierter Reiseplan mit blauem Link zur Packliste">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="Die verlinkte Packliste und ein Link zurück zur Reiseroute">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Dropbox-Ordner</p>
+        <h2>Vom Schreibtisch auf den Berg</h2>
+        <p class="lead">Planen Sie die Wanderung am Computer und speichern Sie Alpine weekend.md in Dropbox. Unterwegs öffnen Sie dieselbe Datei mit Klave auf dem Handy und ergänzen die Route. Sie müssen sich keine Kopie schicken.</p>
+        <ol>
+          <li><strong>Dropbox verbinden</strong><p>Wählen Sie auf dem Startbildschirm „Dropbox verbinden“ und erlauben Sie den Zugriff in Dropbox. Die Verbindung ist kostenlos.</p></li>
+          <li><strong>Ordner auswählen</strong><p>Wählen Sie Field Notes als Notizordner, um Notizen, PDFs und Bilder zusammen zu sehen. Fügen Sie für die Arbeit einen weiteren Ordner hinzu.</p></li>
+          <li><strong>Auf einem anderen Gerät weiterschreiben</strong><p>Klave speichert Ihre Änderungen in der Dropbox-Datei. Warten Sie, bis die Synchronisierung abgeschlossen ist, bevor Sie die Notiz auf einem anderen Gerät bearbeiten.</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="Klave-Startbildschirm mit lokalem Ordner und Dropbox zur Auswahl"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">Alltagswerkzeuge</p>
+      <h2>Wenn die Sammlung wächst</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>Durchsuchen Sie Notizen</h3><p>Erinnern Sie sich an den Wasserfall, aber vergessen Sie den Dateinamen? Suchen Sie in jeder Notiz im aktiven Tresor nach einer Phrase.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>Behalten Sie Ihre Favoriten in der Nähe</h3><p>Erstellen Sie eine Packliste, die Sie jede Saison wiederverwenden. Aktuelle Dateien führen Sie direkt zurück zum gestrigen Entwurf.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>Wechseln Sie zwischen Tresoren</h3><p>Bewahren Sie Arbeitsnotizen und persönliche Projekte in separaten Ordnern auf. Wechseln Sie im Seitenmenü zwischen den Tresoren, um zu ändern, was Sie durchsuchen und suchen.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>Formatieren Sie über die Symbolleiste</h3><p>Fügen Sie Listen, Zitate, Codes und Links ein, ohne auf der Telefontastatur nach Symbolen suchen zu müssen. Wechseln Sie zurück zur Quelle, um den Markdown direkt zu bearbeiten.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">Bevor Sie beginnen</p>
+    <h2>Dateien, Zugang und Preise</h2>
+    <details open><summary>Kann ich meine vorhandenen Notizen verwenden?</summary><p>Ja. Klave liest und schreibt normale MD-Dateien in den von Ihnen gewählten Ordner. Durch Bearbeitungen wird die Originaldatei verändert. Sie können es in einem anderen Markdown-Editor öffnen, ohne etwas zu exportieren.</p></details>
+    <details><summary>Brauche ich ein Konto?</summary><p>Lokale Ordner funktionieren offline ohne Klave-Konto. Dropbox ist optional. Verbinden Sie es, um mit einem Cloud-Ordner zu arbeiten, und trennen Sie es im Einstellungen, wann immer Sie möchten.</p></details>
+    <details><summary>Was passiert, wenn ich Dropbox trenne?</summary><p>In den Klave-Einstellungen trennen Sie nur dieses Gerät. Ihre Dateien bleiben in Dropbox. Um den Zugriff vollständig zu entziehen, entfernen Sie Klave auch in Ihrem Dropbox-Konto unter „Verbundene Apps“.</p></details>
+    <details><summary>Ist ein Tresor verschlüsselt?</summary><p>In Klave ist ein Tresor ein Ordner, den Sie auswählen. Durch das Hinzufügen eines Ordners werden dessen Dateien nicht verschlüsselt. Andere Apps mit Zugriff auf denselben Ordner können sie lesen.</p></details>
+    <details><summary>Was kann ich kostenlos tun?</summary><p>Das Durchsuchen, Lesen, Bearbeiten und Suchen ist kostenlos. Plus fügt Tools wie Sprachdiktieren, Vorlesen und Anpassen der Symbolleiste hinzu. Ein einmaliger Lifetime-Kauf schaltet die Extras frei und entfernt Anzeigen ohne Abonnement.</p></details>
+  </section>
+  <section class="finish">
+    <h2>Beginnen Sie mit einem Ordner, den Sie bereits haben.</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Holen Sie sich Klave auf Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/de/">Alle Velocity Craft-Apps</a> ·
   <a href="/klave/privacy/de.html">Datenschutzrichtlinie</a> ·
@@ -99,5 +145,6 @@ Deutsch</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="e
 
 <p class="contact">Kontakt: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>

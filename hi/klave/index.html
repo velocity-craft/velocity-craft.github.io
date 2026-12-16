@@ -32,29 +32,9 @@
   ],
   "inLanguage": "hi"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="भाषा चुनें · हिन्दी">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 हिन्दी</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto" aria-current="page">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>अपनी Markdown फ़ाइलें संपादित करें</span></h1>
-<p class="tagline">अपने Android फ़ोन पर .md फ़ाइलों वाला फ़ोल्डर खोलें। किसी प्रोजेक्ट में रीडिंग नोट से विकी लिंक जोड़ें। पूर्वावलोकन मोड में लिंक खोलें. आप इन फ़ाइलों का उपयोग अन्य Markdown संपादकों में भी कर सकते हैं।</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Google Play पर Klave प्राप्त करें</a></p>
-<h2>Markdown वॉल्ट के साथ कार्य करना</h2>
-<ul class="features">
-  <li><strong>स्थानीय फ़ोल्डर</strong><span>सिस्टम फ़ाइल पिकर के माध्यम से कोई भी फ़ोल्डर चुनें - आपके नोट्स आपके ही रहेंगे</span></li>
-  <li><strong>Markdown संपादक</strong><span>वास्तविक समय स्वरूपण, विकिलिंक और साथ-साथ पूर्वावलोकन</span></li>
-  <li><strong>Dropbox सिंक</strong><span>सभी डिवाइसों में नोट्स तक पहुंचने के लिए वैकल्पिक रूप से Dropbox कनेक्ट करें</span></li>
-  <li><strong>डिफ़ॉल्ट रूप से ऑफ़लाइन</strong><span>बिना किसी खाते के ऑफ़लाइन स्थानीय नोट्स पढ़ें, लिखें और खोजें।</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>आपके नोट्स.<br><em>आपके फ़ोल्डर.</em></h1>
+        <p>Android पर अपना फ़ोल्डर खोलें और Markdown फ़ाइलों में सीधे बदलाव करें। ऑफ़लाइन लिखें या दूसरे डिवाइस पर काम जारी रखने के लिए Dropbox से जुड़ें।</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Google Play पर Klave प्राप्त करें"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">इस्तेमाल का तरीका<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="एक चेकलिस्ट और दो नोट्स के लिंक के साथ Klave में एक सप्ताहांत लंबी पैदल यात्रा योजना खुली है"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">एक निर्देशित उदाहरण</p>
+        <h2>पहाड़ों में सप्ताहांत की योजना बनाएं</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>एक फ़ोल्डर खोलें</strong><span>Android फ़ाइल पिकर में Field Notes चुनें। Klave इस फ़ोल्डर को वॉल्ट कहता है। आपकी मौजूदा .md फ़ाइलें तुरंत दिखाई देती हैं।</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>मार्ग लिखें</strong><span>Alpine weekend.md खोलें. शनिवार के लिए एक शीर्षक जोड़ें, एक चेकलिस्ट बनाएं और दूसरे नोट से लिंक करने के लिए [[Packing list]] टाइप करें।</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>लेआउट की जाँच करें</strong><span>शीर्षक, उद्धरण और लिंक देखने के लिए Read पर स्विच करें। अन्य नोट को बदले बिना इस नोट का फ़ॉन्ट आकार बढ़ाएँ।</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>लिंक का अनुसरण करें</strong><span>दूसरी फ़ाइल खोलने के लिए Packing list टैप करें। जांचें कि क्या लाना है, फिर यात्रा कार्यक्रम के लिंक का अनुसरण करें।</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="चार Markdown फ़ाइलों वाला Field Notes फ़ोल्डर">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="शीर्षक, चेकलिस्ट और दोहरे कोष्ठक के साथ Markdown स्रोत">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="पैकिंग सूची के नीले लिंक के साथ स्वरूपित यात्रा कार्यक्रम">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="लिंक की गई पैकिंग सूची और यात्रा कार्यक्रम का लिंक">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Dropbox वॉल्ट</p>
+        <h2>डेस्क से पहाड़ी रास्ते तक</h2>
+        <p class="lead">कंप्यूटर पर यात्रा की योजना बनाएँ और Alpine weekend.md को Dropbox में सहेजें। रास्ते में फ़ोन पर Klave में वही फ़ाइल खोलकर बदलाव लिखें। खुद को कॉपी भेजने की ज़रूरत नहीं है।</p>
+        <ol>
+          <li><strong>Dropbox कनेक्ट करें</strong><p>पहली स्क्रीन पर Dropbox कनेक्ट करें चुनें और Dropbox में ऐक्सेस की अनुमति दें। कनेक्शन मुफ़्त है।</p></li>
+          <li><strong>फ़ोल्डर चुनें</strong><p>Field Notes को वॉल्ट के रूप में चुनें। नोट्स, PDF और तस्वीरें साथ दिखेंगी। काम के लिए अलग फ़ोल्डर जोड़ सकते हैं।</p></li>
+          <li><strong>दूसरे डिवाइस पर आगे लिखें</strong><p>Klave बदलावों को Dropbox की फ़ाइल में सहेजता है। दूसरे डिवाइस पर वही नोट संपादित करने से पहले सिंक पूरा होने दें।</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="Klave की पहली स्क्रीन पर लोकल फ़ोल्डर खोलने या Dropbox कनेक्ट करने के विकल्प"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">रोजमर्रा के उपकरण</p>
+      <h2>जब आपका फोल्डर बड़ा हो जाता है</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>नोट्स के अंदर खोजें</h3><p>झरना याद है लेकिन फ़ाइल नाम भूल गए? सक्रिय वॉल्ट में प्रत्येक नोट पर एक वाक्यांश खोजें।</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>पसंदीदा को पास रखें</h3><p>उस पैकिंग सूची को तारांकित करें जिसे आप हर मौसम में पुन: उपयोग करते हैं। हाल की फ़ाइलें आपको सीधे कल के मसौदे पर वापस ले जाती हैं।</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>वॉल्ट के बीच स्विच करें</h3><p>कार्य नोट्स और व्यक्तिगत प्रोजेक्ट को अलग-अलग फ़ोल्डर में रखें। आप जो ब्राउज़ करते हैं और खोजते हैं उसे बदलने के लिए साइड मेनू में वॉल्ट स्विच करें।</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>टूलबार से फ़ॉर्मेट करें</h3><p>फ़ोन कीबोर्ड पर प्रतीकों की तलाश किए बिना सूचियाँ, उद्धरण, कोड और लिंक डालें। Markdown को सीधे संपादित करने के लिए स्रोत पर वापस जाएँ।</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">शुरू करने से पहले</p>
+    <h2>फ़ाइलें, पहुंच और मूल्य निर्धारण</h2>
+    <details open><summary>क्या मैं अपने मौजूदा नोट्स का उपयोग कर सकता हूँ?</summary><p>हाँ। Klave आपके द्वारा चुने गए फ़ोल्डर में सामान्य .md फ़ाइलों को पढ़ता और लिखता है। संपादन मूल फ़ाइल को बदल देते हैं. आप इसे बिना कुछ निर्यात किए किसी अन्य Markdown संपादक में खोल सकते हैं।</p></details>
+    <details><summary>क्या मुझे एक खाते की आवश्यकता है?</summary><p>स्थानीय फ़ोल्डर Klave खाते के बिना ऑफ़लाइन काम करते हैं। Dropbox वैकल्पिक है. इसे क्लाउड फ़ोल्डर के साथ काम करने के लिए कनेक्ट करें और जब चाहें इसे सेटिंग में डिस्कनेक्ट करें।</p></details>
+    <details><summary>Dropbox डिस्कनेक्ट करने पर क्या होता है?</summary><p>Klave की सेटिंग में डिस्कनेक्ट करने पर सिर्फ़ इस डिवाइस का कनेक्शन हटता है। फ़ाइलें Dropbox में रहती हैं। ऐक्सेस पूरी तरह हटाने के लिए अपने Dropbox खाते के कनेक्ट किए गए ऐप्स से भी Klave को हटाएँ।</p></details>
+    <details><summary>क्या तिजोरी एन्क्रिप्टेड है?</summary><p>Klave में, वॉल्ट वह फ़ोल्डर है जिसे आप चुनते हैं। किसी फ़ोल्डर को जोड़ने से उसकी फ़ाइलें एन्क्रिप्ट नहीं होतीं. समान फ़ोल्डर तक पहुंच रखने वाले अन्य ऐप्स उन्हें पढ़ सकते हैं।</p></details>
+    <details><summary>मैं मुफ़्त में क्या कर सकता हूँ?</summary><p>ब्राउज़िंग, पढ़ना, संपादन और खोज निःशुल्क है। Plus वॉयस डिक्टेशन, जोर से पढ़ें और टूलबार अनुकूलन जैसे टूल जोड़ता है। एक बार की Lifetime खरीदारी अतिरिक्त सुविधाओं को अनलॉक करती है और बिना सदस्यता के विज्ञापनों को हटा देती है।</p></details>
+  </section>
+  <section class="finish">
+    <h2>आपके पास पहले से मौजूद फ़ोल्डर से प्रारंभ करें.</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Google Play पर Klave प्राप्त करें"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/hi/">सभी Velocity Craft ऐप्स</a> ·
   <a href="/klave/privacy/en.html">गोपनीयता नीति</a> ·
@@ -99,5 +145,6 @@
 
 <p class="contact">संपर्क करें: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>

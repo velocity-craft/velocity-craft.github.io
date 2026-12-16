@@ -32,29 +32,9 @@
   ],
   "inLanguage": "id"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="Pilih bahasa · Bahasa Indonesia">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 Bahasa Indonesia</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto" aria-current="page">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>Edit berkas Markdown Anda</span></h1>
-<p class="tagline">Buka folder yang berisi file .md di ponsel Android Anda. Tambahkan tautan wiki dari catatan bacaan ke proyek. Buka tautan dalam mode pratinjau. Anda juga dapat menggunakan file ini di editor Markdown lainnya.</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Dapatkan Klave di Google Play</a></p>
-<h2>Bekerja dengan brankas Markdown</h2>
-<ul class="features">
-  <li><strong>Folder lokal</strong><span>Pilih folder mana pun melalui pemilih file sistem — catatan Anda tetap menjadi milik Anda</span></li>
-  <li><strong>Penyunting Markdown</strong><span>Pemformatan waktu nyata, tautan wiki, dan pratinjau berdampingan</span></li>
-  <li><strong>Sinkronisasi Dropbox</strong><span>Secara opsional sambungkan Dropbox untuk mengakses catatan di seluruh perangkat</span></li>
-  <li><strong>Offline secara default</strong><span>Membaca, menulis, dan mencari catatan lokal secara offline tanpa akun.</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>Catatan Anda.<br><em>Folder Anda.</em></h1>
+        <p>Buka folder di Android dan edit file Markdown di dalamnya. Tetap menulis secara offline, atau sambungkan Dropbox untuk melanjutkan di perangkat lain.</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Dapatkan Klave di Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">Lihat caranya<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="Rencana pendakian akhir pekan dibuka di Klave dengan daftar periksa dan tautan ke dua catatan"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">Contoh yang dipandu</p>
+        <h2>Rencanakan akhir pekan di pegunungan</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>Buka folder</strong><span>Pilih Field Notes di pemilih file Android. Klave menyebut folder ini sebagai folder catatan. File .md Anda yang ada segera muncul.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>Tulis rutenya</strong><span>Buka Alpine weekend.md. Tambahkan judul untuk hari Sabtu, buat daftar periksa dan ketik [[Packing list]] untuk menghubungkan ke catatan lain.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>Periksa tata letaknya</strong><span>Beralih ke Read untuk melihat judul, kutipan, dan tautan. Tingkatkan ukuran font untuk catatan ini tanpa mengubah yang lain.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>Ikuti tautannya</strong><span>Ketuk Packing list untuk membuka file kedua. Periksa apa yang harus dibawa, lalu ikuti tautan kembali ke rencana perjalanan.</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="Folder Field Notes dengan empat file Markdown">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="Sumber Markdown dengan judul, daftar periksa, dan tanda kurung ganda">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="Rencana perjalanan yang diformat dengan tautan biru ke daftar pengepakan">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="Daftar pengepakan yang ditautkan dan tautan kembali ke rencana perjalanan">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Folder Dropbox</p>
+        <h2>Dari meja kerja ke jalur pendakian</h2>
+        <p class="lead">Rencanakan rute di komputer dan simpan Alpine weekend.md di Dropbox. Saat mendaki, buka berkas yang sama di Klave melalui ponsel untuk memperbarui rute tanpa mengirim salinan ke diri sendiri.</p>
+        <ol>
+          <li><strong>Hubungkan Dropbox</strong><p>Pilih Hubungkan Dropbox di layar awal dan izinkan akses di Dropbox. Koneksi ini gratis.</p></li>
+          <li><strong>Pilih folder</strong><p>Pilih Field Notes sebagai folder catatan untuk melihat catatan, PDF, dan gambar sekaligus. Tambahkan folder lain untuk memisahkan pekerjaan.</p></li>
+          <li><strong>Lanjutkan di perangkat lain</strong><p>Klave menyimpan perubahan ke berkas di Dropbox. Tunggu hingga sinkronisasi selesai sebelum mengedit catatan yang sama di perangkat lain.</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="Layar awal Klave untuk membuka folder lokal atau menghubungkan Dropbox"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">Alat sehari-hari</p>
+      <h2>Saat folder Anda bertambah</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>Cari di dalam catatan</h3><p>Ingat air terjun tapi lupa nama filenya? Telusuri frasa di setiap catatan di folder catatan aktif.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>Dekatkan favorit</h3><p>Beri bintang pada daftar kemasan yang Anda gunakan kembali setiap musim. File terbaru membawa Anda langsung kembali ke draf kemarin.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>Beralih antar folder catatan</h3><p>Simpan catatan kerja dan proyek pribadi di folder terpisah. Ganti folder catatan di menu samping untuk mengubah apa yang Anda telusuri dan cari.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>Format dari bilah alat</h3><p>Masukkan daftar, kutipan, kode, dan tautan tanpa mencari simbol di keyboard ponsel. Beralih kembali ke sumber untuk mengedit Markdown secara langsung.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">Sebelum Anda mulai</p>
+    <h2>File, akses dan harga</h2>
+    <details open><summary>Bisakah saya menggunakan catatan saya yang sudah ada?</summary><p>Ya. Klave membaca dan menulis file .md biasa di folder yang Anda pilih. Pengeditan mengubah file asli. Anda dapat membukanya di editor Markdown lain tanpa mengekspor apa pun.</p></details>
+    <details><summary>Apakah saya memerlukan akun?</summary><p>Folder lokal bekerja offline tanpa akun Klave. Dropbox adalah opsional. Hubungkan untuk bekerja dengan folder cloud dan putuskan sambungannya di Pengaturan kapan pun Anda mau.</p></details>
+    <details><summary>Apa yang terjadi jika saya memutuskan koneksi Dropbox?</summary><p>Memutuskan koneksi di pengaturan Klave hanya berlaku untuk perangkat ini. Berkas tetap ada di Dropbox. Untuk mencabut akses sepenuhnya, hapus Klave dari aplikasi yang terhubung di akun Dropbox Anda.</p></details>
+    <details><summary>Apakah berkas dalam folder dienkripsi?</summary><p>Di Klave, vault adalah folder yang Anda pilih. Menambahkan folder tidak mengenkripsi filenya. Aplikasi lain dengan akses ke folder yang sama dapat membacanya.</p></details>
+    <details><summary>Apa yang bisa saya lakukan secara gratis?</summary><p>Menjelajah, membaca, mengedit, dan mencari gratis. Plus menambahkan alat seperti dikte suara, membaca dengan lantang, dan kustomisasi toolbar. Pembelian Lifetime satu kali akan membuka kunci ekstra dan menghapus iklan tanpa berlangganan.</p></details>
+  </section>
+  <section class="finish">
+    <h2>Mulailah dengan folder yang sudah Anda miliki.</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Dapatkan Klave di Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/id/">Semua aplikasi Velocity Craft</a> ·
   <a href="/klave/privacy/en.html">Kebijakan Privasi</a> ·
@@ -99,5 +145,6 @@ Bahasa Indonesia</summary><div class="vc-options"><a href="/klave/" lang="en" hr
 
 <p class="contact">Hubungi: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>

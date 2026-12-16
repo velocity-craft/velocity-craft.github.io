@@ -32,29 +32,9 @@
   ],
   "inLanguage": "zh-Hans"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="选择语言 · 简体中文">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 简体中文</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto" aria-current="page">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>直接编辑自己的 Markdown 文件</span></h1>
-<p class="tagline">在 Android 手机上打开包含 .md 文件的文件夹。将阅读笔记中的 wiki 链接添加到项目中。在预览模式下打开链接。您还可以在其他 Markdown 编辑器中使用这些文件。</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">在 Google Play 上获取 Klave</a></p>
-<h2>使用 Markdown 保管库</h2>
-<ul class="features">
-  <li><strong>本地文件夹</strong><span>通过系统文件选择器选择任何文件夹 - 您的笔记归您所有</span></li>
-  <li><strong>Markdown编辑器</strong><span>实时排版、Wiki 链接和并排预览</span></li>
-  <li><strong>Dropbox同步</strong><span>可选择连接 Dropbox 以跨设备访问笔记</span></li>
-  <li><strong>默认离线</strong><span>无需帐户即可离线阅读、编写和搜索本地笔记。</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>打开原来的文件夹<br><em>接着写笔记</em></h1>
+        <p>在 Android 上直接编辑文件夹里的 Markdown 文件。离线也能写，连接 Dropbox 后还可以换一台设备继续。</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="在 Google Play 上获取 Klave"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">查看示例<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="Klave 中开放的周末远足计划，包含清单和两个笔记的链接"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">一个指导性的例子</p>
+        <h2>一起规划周末徒步行程</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>打开文件夹</strong><span>在 Android 文件选择器中选择 Field Notes。 Klave 将此文件夹称为笔记库。您现有的 .md 文件会立即出现。</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>写下路线</strong><span>打开Alpine weekend.md。添加星期六的标题，制作清单并输入 [[Packing list]] 以链接到另一个笔记。</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>检查布局</strong><span>切换到阅读模式（Read），查看标题、引文和链接。你可以单独放大这篇笔记的字号，不影响其他笔记。</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>按照链接操作</strong><span>点击 Packing list 打开第二个文件。检查要携带的物品，然后点击链接返回行程。</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="Field Notes 文件夹包含四个 Markdown 文件">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="带有标题、清单和双括号的 Markdown 源代码">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="格式化行程，带有装箱单的蓝色链接">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="链接的装箱单和返回行程的链接">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Dropbox 笔记库</p>
+        <h2>从书桌到山间小径</h2>
+        <p class="lead">在电脑上写好徒步计划，把 Alpine weekend.md 存入 Dropbox。上山后，在手机上用 Klave 打开同一个文件，随时更新路线，不用给自己发副本。</p>
+        <ol>
+          <li><strong>连接 Dropbox</strong><p>在开始页面选择“连接 Dropbox”，然后在 Dropbox 中授权。连接免费。</p></li>
+          <li><strong>选择文件夹</strong><p>将 Field Notes 选为笔记库，就能一起查看笔记、PDF 和图片。还可以添加其他文件夹，单独存放工作资料。</p></li>
+          <li><strong>换台设备接着写</strong><p>Klave 会将修改保存到 Dropbox 中的原文件。请等同步完成后再用另一台设备编辑同一篇笔记。</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="Klave 开始页面，可打开本地文件夹或连接 Dropbox"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">日常工具</p>
+      <h2>笔记多了，也能轻松找到</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>搜索笔记正文</h3><p>还记得瀑布但忘记了文件名吗？在活动笔记库中的每个笔记中搜索短语。</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>收藏常用笔记</h3><p>为每次出行都要用的行李清单加星标。打开最近文件，就能接着写昨天的草稿。</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>在笔记库之间切换</h3><p>将工作笔记和个人项目保存在单独的文件夹中。在侧面菜单中切换笔记库以更改您浏览和搜索的内容。</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>从工具栏设置格式</h3><p>不用在手机键盘上找符号，就能插入列表、引用、代码和链接。切回源码模式可直接编辑 Markdown。</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">开始之前</p>
+    <h2>文件、权限与价格</h2>
+    <details open><summary>可以使用已有的笔记吗？</summary><p>可以。Klave 直接读写所选文件夹里的 .md 文件，修改会保存到原文件。无需导出，就能用其他 Markdown 编辑器打开。</p></details>
+    <details><summary>我需要一个帐户吗？</summary><p>本地文件夹可以离线工作，无需 Klave 帐户。 Dropbox是可选的。将其连接到云文件夹并在您需要时随时在 设置 中断开连接。</p></details>
+    <details><summary>断开 Dropbox 连接会怎样？</summary><p>在 Klave 设置中断开连接仅影响当前设备。文件仍保存在 Dropbox 中。如需完全撤销授权，还要在 Dropbox 账户的“已关联的应用”中移除 Klave。</p></details>
+    <details><summary>笔记库会加密文件吗？</summary><p>在 Klave 中，笔记库就是你选择的文件夹。添加文件夹不会加密其中的文件。其他有权访问该文件夹的应用也能读取这些文件。</p></details>
+    <details><summary>我可以免费做什么？</summary><p>浏览、阅读、编辑和搜索都是免费的。 Plus增加了语音听写、朗读和工具栏自定义等工具。一次性购买 Lifetime 即可解锁附加功能，并无需订阅即可删除广告。</p></details>
+  </section>
+  <section class="finish">
+    <h2>从你已有的文件夹开始。</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="在 Google Play 上获取 Klave"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/zh-hans/">所有 Velocity Craft 应用程序</a> ·
   <a href="/klave/privacy/zh.html">隐私政策</a> ·
@@ -99,5 +145,6 @@
 
 <p class="contact">联系方式： <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>
