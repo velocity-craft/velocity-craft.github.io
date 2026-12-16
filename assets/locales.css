@@ -11,3 +11,29 @@
 .vc-bar .vc-options a:is(:hover,:focus-visible,[aria-current]){background:#e7edff;color:#153bb7}
 .vc-bar .vc-options [aria-current]::after{content:"✓"}
 @media(prefers-color-scheme:dark){.vc-bar .vc-options{background:#1c2030;color:#f3f4fa}.vc-bar .vc-options a:is(:hover,:focus-visible,[aria-current]){background:#303f62;color:#fff}}
+
+/* Product page translations share the original demos and illustrations. */
+.vc-guide {max-width:680px;margin:32px auto 52px;padding:0 24px}
+.vc-guide a {display:flex;align-items:center;justify-content:center;gap:24px;padding:22px;border:1px solid #9095a555;border-radius:20px;color:inherit;font-size:18px;font-weight:650;text-underline-offset:5px}
+.vc-guide img {width:min(35%,132px);height:auto;border-radius:12px;box-shadow:0 5px 20px #0002}
+body {overflow-wrap:anywhere}
+:lang(ko) {word-break:keep-all}
+html[dir] .hero h1,html[dir] .hero h1 em {line-height:1.22;letter-spacing:normal;text-wrap:balance}
+html[dir] .hero h1 span {font-size:.85em}
+html[dir] .editor-demo .line {display:block;white-space:normal;min-height:1.8em}
+html[dir] .task-chip,html[dir] .alarm-tag,html[dir] .alarm-label {white-space:normal}
+html[dir] .task-chip {max-width:48%}
+html[dir] .alarm-tag {max-width:27%}
+html[dir] .alarm-time {direction:ltr}
+[dir=rtl] .features {text-align:start}
+[dir=rtl] .editor-demo {direction:ltr}
+[dir=rtl] .hero-badge,[dir=rtl] .section-label {letter-spacing:normal}
+@media(min-width:701px){[dir=rtl] .video-intro{text-align:right}}
+@media(max-width:540px){
+  .features-grid,.honest-grid {grid-template-columns:minmax(0,1fr)}
+  .alarm-item {gap:8px}
+  .alarm-demo {padding:12px}
+  .task-row {display:grid;grid-template-columns:18px minmax(0,1fr);gap:5px 10px}
+  html[dir] .task-chip {max-width:100%;grid-column:2;justify-self:start}
+  .hero-cta a,.btn,.cta {max-width:100%;white-space:normal}
+}

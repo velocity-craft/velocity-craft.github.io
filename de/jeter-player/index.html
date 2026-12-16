@@ -1,19 +1,374 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="de" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jeter Player · Videoplayer | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeter Player | Android-Videoplayer mit Zeitstempel-Lesezeichen</title>
 <link rel="canonical" href="https://velocitycraft.app/de/jeter-player/">
-<meta name="description" content="Bewahre private Videos im Tresor auf und markiere Lieblingsszenen mit einer Notiz.">
-<meta property="og:title" content="Jeter Player · Videoplayer | Velocity Craft">
-<meta property="og:description" content="Bewahre private Videos im Tresor auf und markiere Lieblingsszenen mit einer Notiz.">
+<meta name="description" content="Spielen Sie lokale Videos auf dem Android ab, setzen Sie ein Lesezeichen für eine Szene mit einem Zeitstempel und einer Notiz und nutzen Sie Bild-in-Bild, um weiterzuschauen, während Sie Notizen machen.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Jeter Player | Android-Videoplayer mit Zeitstempel-Lesezeichen">
+<meta property="og:description" content="Spielen Sie lokale Videos auf dem Android ab, setzen Sie ein Lesezeichen für eine Szene mit einem Zeitstempel und einer Notiz und nutzen Sie Bild-in-Bild, um weiterzuschauen, während Sie Notizen machen.">
 <meta property="og:url" content="https://velocitycraft.app/de/jeter-player/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Jeter Player", "url": "https://velocitycraft.app/de/jeter-player/", "inLanguage": "de", "operatingSystem": ["Android"], "downloadUrl": ["https://play.google.com/store/apps/details?id=com.jeter.player"], "image": "https://velocitycraft.app/assets/icons/jeter.png", "description": "Bewahre private Videos im Tresor auf und markiere Lieblingsszenen mit einer Notiz."}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/jeter.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/de/jeter-player/#app",
+  "name": "Jeter Player",
+  "url": "https://velocitycraft.app/de/jeter-player/",
+  "description": "Spielen Sie lokale Videos auf dem Android ab, setzen Sie ein Lesezeichen für eine Szene mit einem Zeitstempel und einer Notiz und nutzen Sie Bild-in-Bild, um weiterzuschauen, während Sie Notizen machen.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Android",
+  "image": "https://velocitycraft.app/assets/icons/jeter.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.jeter.player"
+  ],
+  "inLanguage": "de"
+}</script>
+<style>
+  :root {
+    --amber: #E5A000;
+    --amber-glow: rgba(229, 160, 0, 0.15);
+    --bg: #0D0D0D;
+    --bg-card: #161616;
+    --bg-card-hover: #1C1C1C;
+    --text: #F0F0F0;
+    --text-secondary: #999;
+    --text-tertiary: #666;
+    --border: #252525;
+    --radius: 16px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 24px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, var(--amber-glow) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--amber);
+    border: 1px solid rgba(229, 160, 0, 0.3);
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 32px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 8vw, 72px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 .accent {
+    background: linear-gradient(135deg, var(--amber), #FFD54F);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero .subtitle {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: var(--text-secondary);
+    max-width: 520px;
+    margin-bottom: 40px;
+    line-height: 1.7;
+  }
+
+  .cta-group {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .cta:hover {
+    transform: translateY(-2px);
+  }
+
+  .cta-primary {
+    background: var(--amber);
+    color: #000;
+    box-shadow: 0 4px 24px rgba(229, 160, 0, 0.3);
+  }
+
+  .cta-primary:hover {
+    box-shadow: 0 8px 32px rgba(229, 160, 0, 0.4);
+  }
+
+  .cta-secondary {
+    background: var(--bg-card);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  .cta-secondary:hover {
+    background: var(--bg-card-hover);
+  }
+
+  .cta svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
+  /* ── Features Grid ── */
+  .section {
+    padding: 80px 24px;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 56px;
+  }
+
+  .section-header h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+
+  .section-header p {
+    color: var(--text-secondary);
+    font-size: 17px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .feature-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    transition: border-color 0.3s, background 0.3s;
+  }
+
+  .feature-card:hover {
+    border-color: rgba(229, 160, 0, 0.3);
+    background: var(--bg-card-hover);
+  }
+
+  .feature-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .feature-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* ── Highlights ── */
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 80px;
+  }
+
+  .highlight-card {
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(229, 160, 0, 0.04) 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px 32px;
+  }
+
+  .highlight-card .label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 12px;
+  }
+
+  .highlight-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .highlight-card p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── Pro Section ── */
+  .pro-section {
+    text-align: center;
+    padding: 80px 24px;
+    margin: 0 24px;
+    background: linear-gradient(180deg, rgba(229, 160, 0, 0.06) 0%, transparent 100%);
+    border: 1px solid rgba(229, 160, 0, 0.15);
+    border-radius: 24px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .pro-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .pro-section .pro-subtitle {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 32px;
+  }
+
+  .pro-benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 32px;
+  }
+
+  .pro-benefits .tag {
+    background: rgba(229, 160, 0, 0.1);
+    border: 1px solid rgba(229, 160, 0, 0.2);
+    color: var(--amber);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+  }
+
+  .pro-note {
+    font-size: 13px;
+    color: var(--text-tertiary);
+    margin-top: 16px;
+  }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 60px 24px 40px;
+    border-top: 1px solid var(--border);
+    margin-top: 80px;
+  }
+
+  .footer-brand {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .footer-tagline {
+    font-size: 13px;
+    color: var(--text-tertiary);
+    margin-bottom: 24px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover {
+    color: var(--amber);
+  }
+
+  .footer-copy {
+    font-size: 12px;
+    color: var(--text-tertiary);
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 640px) {
+    .hero { padding: 60px 20px 40px; min-height: 80vh; }
+    .section { padding: 60px 20px; }
+    .features-grid { grid-template-columns: 1fr; }
+    .highlights { grid-template-columns: 1fr; margin-top: 60px; }
+    .pro-section { margin: 0 16px; padding: 48px 24px; }
+    .cta-group { flex-direction: column; align-items: center; }
+    .cta { width: 100%; max-width: 280px; justify-content: center; }
+  }
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/">
@@ -28,19 +383,130 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="Sprache wählen"><a href="/de/">← Alle Apps</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="Sprache wählen"><a href="/de/">← Alle Apps</a>
 <details><summary aria-label="Sprache wählen · Deutsch">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-Deutsch</summary><div class="vc-options"><a href="/jeter-player/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/jeter-player/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/jeter-player/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/jeter-player/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/jeter-player/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/jeter-player/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/jeter-player/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/jeter-player/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/jeter-player/" lang="de" hreflang="de" dir="auto" aria-current="page">Deutsch</a><a href="/id/jeter-player/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/jeter-player/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/jeter-player/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/jeter-player/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product with-screen"><div><img class="app-icon" src="/assets/icons/jeter.png" alt="" width="56" height="56">
-<h1>Jeter Player<small>Videoplayer</small></h1>
-<p>Bewahre private Videos im Tresor auf und markiere Lieblingsszenen mit einer Notiz.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=com.jeter.player" dir="ltr" aria-label="Jeter Player · Google Play">Google Play</a></div>
-<h2>So geht’s</h2><p>Verschiebe das Video über ⋮ in den gesperrten Ordner. Tippe auf das Schild und bestätige deine Identität am Gerät.</p><p>Setze drei Sekunden vor einer englischen Antwort ein Lesezeichen. Notiere die Frage und antworte beim nächsten Mal zuerst selbst.</p><a class="guide" href="https://blog.divib.io/product-notes/en/jeter-player-vault-bookmarks/">Anleitung lesen (EN) ↗</a></div><img class="screen" src="/assets/screens/jeter-player-en.webp" alt="Jeter Player · Videoplayer"></main>
-<footer><a href="/jeter-player/privacy/de.html" hreflang="de">Android · Datenschutz</a>
-<a href="/jeter-player/terms/de.html" hreflang="de">Android · Nutzungsbedingungen</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">Kontakt · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+Deutsch</summary><div class="vc-options"><a href="/jeter-player/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/jeter-player/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/jeter-player/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/jeter-player/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/jeter-player/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/jeter-player/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/jeter-player/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/jeter-player/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/jeter-player/" lang="de" hreflang="de" dir="auto" aria-current="page">Deutsch</a><a href="/id/jeter-player/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/jeter-player/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/jeter-player/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/jeter-player/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <span class="hero-badge">Android-Videoplayer</span>
+  <h1>Jeter Player<br><span>Videoszenen mit Lesezeichen markieren</span></h1>
+  <p class="subtitle">Öffnen Sie ein Video einer Vorlesung oder einer Schulungssitzung aus einem Ordner auf Ihrem Telefon. Speichern Sie die Wiedergabezeit mit einer kurzen Notiz. Sie können vom Startbildschirm aus zu genau diesem Moment zurückkehren.</p>
+  <div class="cta-group">
+    <a href="https://play.google.com/store/apps/details?id=com.jeter.player" class="cta cta-primary">
+      <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 2.302a1 1 0 0 1 0 1.38l-2.302 2.302L15.21 12l2.488-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.635-8.635z"/></svg>
+      Google Play
+    </a>
+  </div>
+</section>
+
+<!-- ── Features ── -->
+<section class="section">
+  <div class="section-header">
+    <h2>Sehen Sie sich lokale Videos an, setzen Sie Lesezeichen und organisieren Sie sie</h2>
+    <p>Durchsuchen Sie Ihre Ordner, schalten Sie Untertitel ein oder schauen Sie in einem schwebenden Fenster zu, während Sie Notizen machen.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <span class="feature-icon">&#9654;</span>
+      <h3>Sofortige Wiedergabe</h3>
+      <p>Jeter speichert Videoinformationen auf Ihrem Gerät. Es kann Ihre Bibliothek erneut öffnen, ohne jede Datei erneut zu scannen.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#128193;</span>
+      <h3>Ordnerbasierte Bibliothek</h3>
+      <p>Erlauben Sie den Zugriff auf Ihre Videoordner, um mit der Wiedergabe zu beginnen. Die App durchsucht alle Unterordner und behält Ihre ursprüngliche Ordnerstruktur bei.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#128278;</span>
+      <h3>Setzen Sie ein Lesezeichen für jeden Moment</h3>
+      <p>Speichern Sie den genauen Zeitstempel während der Wiedergabe und fügen Sie ein Memo hinzu. Lesezeichen werden für den sofortigen Zugriff auf dem Startbildschirm angezeigt.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#128274;</span>
+      <h3>Privater Tresor</h3>
+      <p>Verschieben Sie Videos in einen privaten Tresor, der vor Ihrer Galerie verborgen ist. Der Zugriff erfordert Fingerabdruck, Gesichtsentsperrung oder PIN.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#127916;</span>
+      <h3>Bild-in-Bild</h3>
+      <p>Schauen Sie weiterhin in einem schwebenden Fenster zu, während Sie andere Apps verwenden. Mit der Hintergrundwiedergabe können Sie bei ausgeschaltetem Bildschirm zuhören.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#9995;</span>
+      <h3>Gestensteuerung</h3>
+      <p>Wischen Sie, um Helligkeit und Lautstärke anzupassen. Wischen Sie horizontal oder tippen Sie zweimal, um sich vorwärts oder rückwärts zu bewegen. Halten Sie die Taste gedrückt, um mit doppelter Geschwindigkeit (2x) abzuspielen.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#127760;</span>
+      <h3>Untertitelunterstützung</h3>
+      <p>Eingebettete Untertitelspuren mit anpassbarer Textgröße automatisch anzeigen. Funktioniert mit SRT, ASS und mehr.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#9729;</span>
+      <h3>Dropbox-Backup</h3>
+      <p>Sichern Sie Einstellungen, Lesezeichen und Wiedergabelisten auf dem Dropbox. Mit einem Fingertipp auf einem neuen Gerät wiederherstellen. Nur WLAN-Option verfügbar.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#127759;</span>
+      <h3>Über 70 Sprachen</h3>
+      <p>Vollständige Lokalisierung in über 70 Sprachen mit Sprachauswahl pro App. Verwenden Sie Jeter Player in der von Ihnen bevorzugten Sprache.</p>
+    </div>
+  </div>
+
+  <!-- ── Highlights ── -->
+  <div class="highlights">
+    <div class="highlight-card">
+      <p class="label">Leistung</p>
+      <h3>Passt sich Ihrem Gerät an</h3>
+      <p>Die App erkennt die Geräteleistung und passt die Qualität der Miniaturansichten, die Speichernutzung und die Anzahl der gleichzeitig verarbeiteten Dateien an. Es läuft reibungslos auf erschwinglichen Telefonen und faltbaren Premium-Geräten.</p>
+    </div>
+    <div class="highlight-card">
+      <p class="label">Testlabor</p>
+      <h3>Experimentelle Funktionen</h3>
+      <p>AI-Frame-Interpolation, NAS-Streaming über SMB/WebDAV, Videoclip-Erfassung und Night Shift Pro. Aktivieren Sie sie in Jeter Lab, wenn Sie bereit sind.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Pro ── -->
+<section class="section">
+  <div class="pro-section">
+    <h2>Jeter Lifetime</h2>
+    <p class="pro-subtitle">Kostenlose Nutzung. Einmaliges Upgrade – kein Abonnement.</p>
+    <div class="pro-benefits">
+      <span class="tag">Werbefreie Wiedergabe</span>
+      <span class="tag">Unbegrenzter Tresor</span>
+      <span class="tag">Hintergrundspiel</span>
+      <span class="tag">Unbegrenzte Wiedergabe</span>
+      <span class="tag">Sichern und wiederherstellen</span>
+    </div>
+    <a href="https://play.google.com/store/apps/details?id=com.jeter.player" class="cta cta-primary" style="display:inline-flex">
+      Holen Sie sich Jeter Player auf Google Play
+    </a>
+    <p class="pro-note">Ein einmaliger Kauf. Keine wiederkehrenden Gebühren.</p>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<!--vc-lang--><aside class="vc-guide"><a href="https://blog.divib.io/product-notes/en/jeter-player-vault-bookmarks/"><img loading="lazy" src="/assets/screens/jeter-player-en.webp" alt="Jeter Player · Videoplayer"><span>Jeter Player · Anleitung lesen (EN) ↗</span></a></aside><!--/vc-lang-->
+<footer>
+  <p class="footer-brand">Jeter Player</p>
+  <p class="footer-tagline">Von VelocityCraft mit Leidenschaft gebaut</p>
+  <div class="footer-links">
+    <a href="/de/">Alle Velocity Craft-Apps</a>
+    <a href="/jeter-player/privacy/de.html">Datenschutzrichtlinie</a>
+    <a href="/jeter-player/lifetime/">Android Lebenslanger Zugriff</a>
+    <a href="/jeter-player/terms/de.html">Nutzungsbedingungen</a>
+    <a href="mailto:velocitycraft.app+support+jeter@gmail.com">Kontakt</a>
+  </div>
+  <p class="footer-copy">© 2025 VelocityCraft. Alle Rechte vorbehalten.</p>
+</footer>
+
 </body>
 </html>

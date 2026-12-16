@@ -1,19 +1,208 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hans" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Draftly · Markdown 笔记 | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Draftly | Android、iPhone 和 iPad 上的 Markdown 笔记</title>
 <link rel="canonical" href="https://velocitycraft.app/zh-hans/draftly/">
-<meta name="description" content="用 Markdown 记录想法，按项目分文件夹，凭记得的关键词找回旧笔记。">
-<meta property="og:title" content="Draftly · Markdown 笔记 | Velocity Craft">
-<meta property="og:description" content="用 Markdown 记录想法，按项目分文件夹，凭记得的关键词找回旧笔记。">
+<meta name="description" content="编写 Markdown 笔记并将其整理到 Android、iPhone 和 iPad 上的文件夹中。从 iOS 上的“文件”导入文档或在 Android 上注释会议 PDF。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Draftly | Android、iPhone 和 iPad 上的 Markdown 笔记">
+<meta property="og:description" content="编写 Markdown 笔记并将其整理到 Android、iPhone 和 iPad 上的文件夹中。从 iOS 上的“文件”导入文档或在 Android 上注释会议 PDF。">
 <meta property="og:url" content="https://velocitycraft.app/zh-hans/draftly/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Draftly", "url": "https://velocitycraft.app/zh-hans/draftly/", "inLanguage": "zh-Hans", "operatingSystem": ["Android", "iOS", "iPadOS"], "downloadUrl": ["https://play.google.com/store/apps/details?id=com.draftly.app", "https://apps.apple.com/app/id6816679085?platform=iphone"], "image": "https://velocitycraft.app/assets/icons/draftly.png", "description": "用 Markdown 记录想法，按项目分文件夹，凭记得的关键词找回旧笔记。"}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/draftly.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/zh-hans/draftly/#app",
+  "name": "Draftly",
+  "url": "https://velocitycraft.app/zh-hans/draftly/",
+  "description": "编写 Markdown 笔记并将其整理到 Android、iPhone 和 iPad 上的文件夹中。从 iOS 上的“文件”导入文档或在 Android 上注释会议 PDF。",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": [
+    "Android",
+    "iOS",
+    "iPadOS"
+  ],
+  "image": "https://velocitycraft.app/assets/icons/draftly.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.draftly.app",
+    "https://apps.apple.com/app/id6816679085?platform=iphone"
+  ],
+  "inLanguage": "zh-Hans"
+}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--bg2:#f8f9fa;--bg3:#f0f1f3;
+  --fg:#1a1a2e;--fg2:#4a4a5a;--fg3:#8a8a9a;
+  --accent:#4f6df5;--accent2:#7b8ff7;--accent-soft:rgba(79,109,245,.08);
+  --border:#e8e9ec;--card:#ffffff;--card-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.04);
+  --radius:16px;--max-w:960px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0f0f17;--bg2:#16161f;--bg3:#1e1e2a;
+    --fg:#e4e4ec;--fg2:#a0a0b4;--fg3:#6a6a80;
+    --accent:#7b8ff7;--accent2:#9dacf9;--accent-soft:rgba(123,143,247,.1);
+    --border:#2a2a3a;--card:#1a1a26;--card-shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.2);
+  }
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg);color:var(--fg);line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── Hero ── */
+.hero{
+  padding:80px 0 64px;text-align:center;
+  background:linear-gradient(180deg,var(--accent-soft) 0%,var(--bg) 100%);
+}
+.hero-badge{
+  display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:6px 14px;border-radius:20px;margin-bottom:24px;
+}
+.hero h1{
+  font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:16px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,20px);color:var(--fg2);
+  max-width:560px;margin:0 auto 36px;line-height:1.5;
+}
+.hero-cta{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-cta a{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:600;text-decoration:none;
+  padding:14px 28px;border-radius:12px;transition:all .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-secondary{background:var(--bg3);color:var(--fg)}
+.btn-secondary:hover{background:var(--border);transform:translateY(-1px)}
+.play-icon{width:20px;height:20px}
+
+/* ── Section ── */
+.section{padding:64px 0}
+.section-label{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:8px;
+}
+.section-title{
+  font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;
+}
+.section-desc{color:var(--fg2);max-width:520px;font-size:16px;line-height:1.6}
+.section-header{margin-bottom:40px}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:0 auto}
+
+/* ── Feature Grid ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .25s ease;
+}
+.feature-card:hover{box-shadow:var(--card-shadow);transform:translateY(-2px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  background:var(--accent-soft);
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--fg2);line-height:1.5}
+
+/* ── Editor Showcase ── */
+.editor-section{background:var(--bg2)}
+.editor-showcase{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+@media(max-width:680px){.editor-showcase{grid-template-columns:1fr;gap:32px}}
+.editor-demo{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:24px;font-family:'SF Mono',Menlo,Monaco,'Courier New',monospace;
+  font-size:13px;line-height:1.8;overflow:hidden;
+}
+.editor-demo .line{display:flex;gap:8px;white-space:nowrap;overflow:hidden}
+.ed-marker{color:var(--fg3);opacity:.5}
+.ed-h1{font-size:18px;font-weight:700}
+.ed-bold{font-weight:700}
+.ed-italic{font-style:italic}
+.ed-strike{text-decoration:line-through;color:var(--fg3)}
+.ed-color{color:#E53935}
+.ed-check{color:var(--accent)}
+.ed-checked{text-decoration:line-through;color:var(--fg3)}
+.ed-link{color:var(--accent);text-decoration:underline}
+.ed-code{background:var(--bg3);padding:2px 6px;border-radius:4px;font-size:12px}
+.ed-reminder{
+  display:inline-flex;align-items:center;gap:4px;
+  background:var(--accent-soft);padding:2px 8px;border-radius:8px;font-size:12px;
+  font-family:-apple-system,sans-serif;color:var(--accent);
+}
+.syntax-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.syntax-list li{
+  font-size:12px;padding:4px 10px;border-radius:6px;
+  background:var(--bg3);color:var(--fg2);font-weight:500;
+}
+
+/* ── Capture Ways ── */
+.capture-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.capture-item{
+  text-align:center;padding:24px 16px;border-radius:var(--radius);
+  background:var(--card);border:1px solid var(--border);transition:all .2s ease;
+}
+.capture-item:hover{border-color:var(--accent);background:var(--accent-soft)}
+.capture-item .icon{font-size:28px;margin-bottom:8px}
+.capture-item .label{font-size:13px;font-weight:600}
+.capture-item .desc{font-size:12px;color:var(--fg3);margin-top:4px}
+
+/* ── Stats Bar ── */
+.stats{
+  background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:24px;text-align:center;padding:40px 0;
+}
+.stat-num{font-size:clamp(28px,4vw,36px);font-weight:800;color:var(--accent)}
+.stat-label{font-size:13px;color:var(--fg3);margin-top:4px}
+
+/* ── CTA ── */
+.cta-section{text-align:center;padding:80px 0}
+.cta-section h2{
+  font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:12px;
+}
+.cta-section p{color:var(--fg2);margin-bottom:32px;font-size:16px}
+.cta-section .hero-cta{margin-bottom:24px}
+
+/* ── Footer ── */
+footer{
+  border-top:1px solid var(--border);padding:32px 0;text-align:center;
+  font-size:13px;color:var(--fg3);
+}
+footer a{color:var(--fg2);text-decoration:none;margin:0 12px}
+footer a:hover{color:var(--accent)}
+.footer-links{margin-bottom:12px}
+
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/">
@@ -28,20 +217,227 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="选择语言"><a href="/zh-hans/">← 全部应用</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="选择语言"><a href="/zh-hans/">← 全部应用</a>
 <details><summary aria-label="选择语言 · 简体中文">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-简体中文</summary><div class="vc-options"><a href="/draftly/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/draftly/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/draftly/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/draftly/" lang="zh-Hans" hreflang="zh-Hans" dir="auto" aria-current="page">简体中文</a><a href="/zh-hant/draftly/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/draftly/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/draftly/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/draftly/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/draftly/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/draftly/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/draftly/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/draftly/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/draftly/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product"><div><img class="app-icon" src="/assets/icons/draftly.png" alt="" width="56" height="56">
-<h1>Draftly<small>Markdown 笔记</small></h1>
-<p>用 Markdown 记录想法，按项目分文件夹，凭记得的关键词找回旧笔记。</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=com.draftly.app" dir="ltr" aria-label="Draftly · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6816679085?platform=iphone" dir="ltr" aria-label="Draftly · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a></div>
-<h2>试试这样用</h2><p>每次会议新建一条带日期的笔记，用标题整理决定，用清单列出后续任务。</p><p>下次开会前搜索客户名称，接着上次的讨论往下聊。</p></div></main>
-<footer><a href="/draftly/privacy/zh.html" hreflang="zh">Android · 隐私政策</a>
-<a href="/draftly/terms/zh.html" hreflang="zh">Android · 使用条款</a>
-<a href="/draftly/apple/privacy/en.html" hreflang="en">Apple · 隐私政策 (EN)</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">联系我们 · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+简体中文</summary><div class="vc-options"><a href="/draftly/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/draftly/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/draftly/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/draftly/" lang="zh-Hans" hreflang="zh-Hans" dir="auto" aria-current="page">简体中文</a><a href="/zh-hant/draftly/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/draftly/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/draftly/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/draftly/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/draftly/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/draftly/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/draftly/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/draftly/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/draftly/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<!-- Hero -->
+<section class="hero">
+<div class="container">
+  <div class="hero-badge">Android &middot; iPhone &middot; iPad</div>
+  <h1>Draftly<br><span>用 Markdown 记录并整理笔记</span></h1>
+  <p class="hero-sub">把会议记录和长篇草稿放进文件夹，需要时随时搜索。在 iPhone 和 iPad 上，可以从“文件”应用将文档分别导入为笔记。在 Android 上，可以把照片和批注过的 PDF 与笔记保存在一起。</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=com.draftly.app" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play
+    </a>
+    <a href="https://apps.apple.com/app/id6816679085?platform=iphone" class="btn-primary">App Store 适用于 iPhone 和 iPad</a>
+  </div>
+</div>
+</section>
+
+<!-- Editor Showcase -->
+<section class="section editor-section">
+<div class="container">
+  <div class="editor-showcase">
+    <div>
+      <p class="section-label">Android编辑器</p>
+      <h2 class="section-title">实时 Markdown 编辑器</h2>
+      <p class="section-desc">标题、粗体和斜体文本、颜色、清单、链接和提醒会在您键入时显示。您无需切换到预览模式即可查看格式。</p>
+      <ul class="syntax-list">
+        <li># 标题</li>
+        <li>**粗体文字**</li>
+        <li>*斜体文本*</li>
+        <li>__下划线__</li>
+        <li>~~删除线~~</li>
+        <li>`代码`</li>
+        <li>8 种颜色</li>
+        <li>- [ ] 清单</li>
+        <li>[超链接](url)</li>
+        <li>@@提醒</li>
+        <li>&gt; 引用</li>
+        <li>1. 列表</li>
+      </ul>
+    </div>
+    <div class="editor-demo" aria-hidden="true">
+      <div class="line"><span class="ed-marker">#</span> <span class="ed-h1">会议记录</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">**</span><span class="ed-bold">项目启动</span><span class="ed-marker">**</span> 与设计团队</div>
+      <div class="line"><span class="ed-marker">*</span><span class="ed-italic">专注于移动优先方法</span><span class="ed-marker">*</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">- [x]</span> <span class="ed-checked">查看线框</span></div>
+      <div class="line"><span class="ed-marker">- [ ]</span> <span class="ed-check">更新颜色标记</span></div>
+      <div class="line"><span class="ed-marker">- [ ]</span> <span class="ed-check">分享原型链接</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">{color:red}</span><span class="ed-color">截止日期：周五</span><span class="ed-marker">{/}</span></div>
+      <div class="line"><span class="ed-reminder">@@2026-04-10 14:00</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">`</span><span class="ed-code">MainScreen.kt</span><span class="ed-marker">`</span> 需要重构</div>
+      <div class="line">参考： <span class="ed-marker">[</span><span class="ed-link">设计文档</span><span class="ed-marker">](url)</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Features Grid -->
+<section class="section">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">Android特点</p>
+    <h2 class="section-title">整理笔记、照片和 PDF</h2>
+    <p class="section-desc">使用项目文件夹、为长 PDF 中的页面添加书签，并保存您经常写的笔记模板。</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4CB;</div>
+      <h3>智能模板</h3>
+      <p>模板自动插入剪贴板中的日期、时间和文本。他们还可以向您询问信息。有些移动版本还填写位置名称。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x26A1;</div>
+      <h3>文本片段</h3>
+      <p>将地址、签名和其他常用短语固定到编辑器工具栏。只需轻轻一点即可插入它们。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F5BC;</div>
+      <h3>图片注释</h3>
+      <p>将图像添加到您的笔记中并在 Markdown 中撰写评论。全屏打开图像。捏合缩放或滑动关闭。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x23F0;</div>
+      <h3>内联提醒</h3>
+      <p>在注释中输入 @@ 以设置提醒。提醒显示为注释内的小标签。您可以留在同一个应用程序中。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4C1;</div>
+      <h3>文件夹和标签</h3>
+      <p>使用文件夹、子文件夹和标签。将笔记标记为收藏夹、固定它们、存档它们或将它们移至垃圾箱。自定义侧边栏以适合您的工作方式。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x2744;</div>
+      <h3>档案存储</h3>
+      <p>将旧笔记移至单独的存储空间，以保持您的活动工作空间快速且轻便。通过生物识别解锁随时访问。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x2601;</div>
+      <h3>备份与导出</h3>
+      <p>Draftly Lifetime 包括导出工具和备份到您自己的 Dropbox 帐户。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F50D;</div>
+      <h3>聚焦与查找</h3>
+      <p>使用专注模式最大限度地减少干扰。使用“查找和替换”在长文档中查找和替换文本。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4E4;</div>
+      <h3>导出到任何地方</h3>
+      <p>以 Markdown、PDF 或纯文本形式分享您的作品。您的笔记、您的格式、您的选择。</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Quick Capture -->
+<section class="section" style="background:var(--bg2)">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">快速笔记捕捉</p>
+    <h2 class="section-title">抓住灵感的那一刻</h2>
+    <p class="section-desc">使用快捷方式、语音或模板在 Android 上开始记事。</p>
+  </div>
+  <div class="capture-grid">
+    <div class="capture-item">
+      <div class="icon">&#x1F4F2;</div>
+      <div class="label">分享菜单</div>
+      <div class="desc">从任何应用程序</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F3F7;</div>
+      <div class="label">小部件</div>
+      <div class="desc">主屏幕</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x2699;</div>
+      <div class="label">快速设置图块</div>
+      <div class="desc">设置面板</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F514;</div>
+      <div class="label">通知</div>
+      <div class="desc">持久快捷方式</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F399;</div>
+      <div class="label">语音</div>
+      <div class="desc">语音转文字</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F4CB;</div>
+      <div class="label">模板</div>
+      <div class="desc">一键启动</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Stats -->
+<section class="stats" aria-label="Draftly 适用于 Android">
+<div class="container">
+  <div class="stats-grid">
+    <div>
+      <div class="stat-num">76</div>
+      <div class="stat-label">Android 上的语言</div>
+    </div>
+    <div>
+      <div class="stat-num">12+</div>
+      <div class="stat-label">Markdown 语法</div>
+    </div>
+    <div>
+      <div class="stat-num">9</div>
+      <div class="stat-label">智能变量</div>
+    </div>
+    <div>
+      <div class="stat-num">6</div>
+      <div class="stat-label">开始记笔记的方法</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+  <h2>开始写作。保持专注。</h2>
+  <p>该应用程序是免费的，不需要帐户。除非您选择移动笔记，否则您的笔记将保留在您的设备上。</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=com.draftly.app" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      在 Google Play 上获取 Draftly
+    </a>
+    <a href="https://apps.apple.com/app/id6816679085?platform=iphone" class="btn-primary">获取 iPhone 或 iPad 的 Draftly</a>
+  </div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+  <div class="footer-links">
+    <a href="/zh-hans/">所有 Velocity Craft 应用程序</a>
+    <a href="/draftly/privacy/zh.html">Android 隐私政策</a>
+    <a href="/draftly/ios/support/en.html">iPhone 和 iPad 支持</a>
+    <a href="/draftly/apple/privacy/en.html">iPhone, iPad &amp; Mac 隐私政策</a>
+    <a href="/draftly/lifetime/">Android 终身使用</a>
+    <a href="/draftly/terms/zh.html">服务条款</a>
+  </div>
+  <p>联系方式： <a href="mailto:velocitycraft.app+support+draftly@gmail.com">velocitycraft.app+support+draftly@gmail.com</a></p>
+</div>
+</footer>
+
 </body>
 </html>

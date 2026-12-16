@@ -1,19 +1,187 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Andante · 行事曆與待辦事項 | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andante | 適用於 Android、iPhone 和 iPad 的待辦事項清單和日曆規劃器</title>
 <link rel="canonical" href="https://velocitycraft.app/zh-hant/andante/">
-<meta name="description" content="對照行事曆安排待辦事項，拆分大型任務，規劃未來七天。">
-<meta property="og:title" content="Andante · 行事曆與待辦事項 | Velocity Craft">
-<meta property="og:description" content="對照行事曆安排待辦事項，拆分大型任務，規劃未來七天。">
+<meta name="description" content="在 Android、iPhone 和 iPad 上規劃任務和行事曆事件。組織子任務、設定重複提醒，並查看今天或未來 7 天內到期的任務。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Andante | 適用於 Android、iPhone 和 iPad 的待辦事項清單和日曆規劃器">
+<meta property="og:description" content="在 Android、iPhone 和 iPad 上規劃任務和行事曆事件。組織子任務、設定重複提醒，並查看今天或未來 7 天內到期的任務。">
 <meta property="og:url" content="https://velocitycraft.app/zh-hant/andante/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Andante", "url": "https://velocitycraft.app/zh-hant/andante/", "inLanguage": "zh-Hant", "operatingSystem": ["Android", "iOS", "iPadOS"], "downloadUrl": ["https://play.google.com/store/apps/details?id=app.velocitycraft.andante", "https://apps.apple.com/app/id6816678401?platform=iphone"], "image": "https://velocitycraft.app/assets/icons/andante.png", "description": "對照行事曆安排待辦事項，拆分大型任務，規劃未來七天。"}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/andante.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/zh-hant/andante/#app",
+  "name": "Andante",
+  "url": "https://velocitycraft.app/zh-hant/andante/",
+  "description": "在 Android、iPhone 和 iPad 上規劃任務和行事曆事件。組織子任務、設定重複提醒，並查看今天或未來 7 天內到期的任務。",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": [
+    "Android",
+    "iOS",
+    "iPadOS"
+  ],
+  "image": "https://velocitycraft.app/assets/icons/andante.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=app.velocitycraft.andante",
+    "https://apps.apple.com/app/id6816678401?platform=iphone"
+  ],
+  "inLanguage": "zh-Hant"
+}</script>
+<!-- Android features below are drawn from the Play listing (apps/andante-android/fastlane/metadata/android/en-US/full_description.txt).
+     Do not add features that are not in the listing. Colors follow the app theme (TickBlue #4772FA / dark #5B82FB). -->
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--bg2:#f2f3f7;--bg3:#eef0f4;
+  --fg:#1f2329;--fg2:#5a6270;--fg3:#8a909c;
+  --accent:#4772fa;--accent2:#6f8ffb;--accent-soft:rgba(71,114,250,.08);
+  --border:#e4e6eb;--card:#ffffff;--card-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.04);
+  --radius:16px;--max-w:960px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#111318;--bg2:#171a21;--bg3:#1f232c;
+    --fg:#e6e8ee;--fg2:#a3a9b6;--fg3:#6c7280;
+    --accent:#5b82fb;--accent2:#8aa4fc;--accent-soft:rgba(91,130,251,.12);
+    --border:#2a2f3a;--card:#1a1e26;--card-shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.2);
+  }
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg);color:var(--fg);line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── Hero ── */
+.hero{
+  padding:80px 0 64px;text-align:center;
+  background:linear-gradient(180deg,var(--accent-soft) 0%,var(--bg) 100%);
+}
+.hero-badge{
+  display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:6px 14px;border-radius:20px;margin-bottom:24px;
+}
+.hero h1{
+  font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:16px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,20px);color:var(--fg2);
+  max-width:560px;margin:0 auto 36px;line-height:1.5;
+}
+.hero-cta{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-cta a{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:600;text-decoration:none;
+  padding:14px 28px;border-radius:12px;transition:all .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-primary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.play-icon{width:20px;height:20px}
+
+/* ── Section ── */
+.section{padding:64px 0}
+.section-label{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:8px;
+}
+.section-title{
+  font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;
+}
+.section-desc{color:var(--fg2);max-width:520px;font-size:16px;line-height:1.6}
+.section-header{margin-bottom:40px}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:0 auto}
+
+/* ── Day Overview ── */
+.showcase-section{background:var(--bg2)}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:680px){.showcase{grid-template-columns:1fr;gap:32px}}
+.offset-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.offset-list li{
+  font-size:12px;padding:4px 10px;border-radius:6px;
+  background:var(--bg3);color:var(--fg2);font-weight:500;
+}
+.task-demo{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:12px;box-shadow:var(--card-shadow);
+}
+.task-row{
+  display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;
+}
+.task-row + .task-row{border-top:1px solid var(--border);border-radius:0}
+.task-check{
+  width:18px;height:18px;border-radius:5px;border:2px solid var(--fg3);flex-shrink:0;
+}
+.task-row.done .task-check{background:var(--accent);border-color:var(--accent)}
+.task-row.done .task-title{text-decoration:line-through;color:var(--fg3)}
+.task-title{flex:1;font-size:14px;font-weight:500}
+.task-chip{
+  font-size:12px;font-weight:600;padding:3px 9px;border-radius:8px;white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.chip-notify{background:var(--accent-soft);color:var(--accent)}
+
+/* ── Feature Grid ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .25s ease;
+}
+.feature-card:hover{box-shadow:var(--card-shadow);transform:translateY(-2px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  background:var(--accent-soft);
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--fg2);line-height:1.5}
+
+/* ── Honesty ── */
+.honest-section{background:var(--bg2)}
+.honest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.honest-item{border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+.honest-item h3{font-size:15px;font-weight:700;margin-bottom:6px}
+.honest-item p{font-size:14px;color:var(--fg2);line-height:1.6}
+
+/* ── CTA ── */
+.cta-section{text-align:center;padding:80px 0}
+.cta-section h2{font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:12px}
+.cta-section p{color:var(--fg2);margin-bottom:32px;font-size:16px}
+.cta-section .hero-cta{margin-bottom:24px}
+
+/* ── Footer ── */
+footer{
+  border-top:1px solid var(--border);padding:32px 0;text-align:center;
+  font-size:13px;color:var(--fg3);
+}
+footer a{color:var(--fg2);text-decoration:none;margin:0 12px}
+footer a:hover{color:var(--accent)}
+.footer-links{margin-bottom:12px}
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/">
@@ -28,21 +196,196 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="選擇語言"><a href="/zh-hant/">← 全部 App</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="選擇語言"><a href="/zh-hant/">← 全部 App</a>
 <details><summary aria-label="選擇語言 · 繁體中文">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-繁體中文</summary><div class="vc-options"><a href="/andante/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/andante/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/andante/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/andante/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/andante/" lang="zh-Hant" hreflang="zh-Hant" dir="auto" aria-current="page">繁體中文</a><a href="/es/andante/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/andante/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/andante/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/andante/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/andante/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/andante/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/andante/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/andante/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product"><div><img class="app-icon" src="/assets/icons/andante.png" alt="" width="56" height="56">
-<h1>Andante<small>行事曆與待辦事項</small></h1>
-<p>對照行事曆安排待辦事項，拆分大型任務，規劃未來七天。</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" dir="ltr" aria-label="Andante · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6816678401?platform=iphone" dir="ltr" aria-label="Andante · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a></div>
-<h2>試試這樣用</h2><p>設定報告截止日，再加入蒐集資料、寫初稿和請人審閱等子任務。</p><p>挑會議少的日子寫作，為每週例行工作設定重複提醒。</p></div></main>
-<footer><a href="/andante/privacy/zh.html" hreflang="zh">Android · 隱私權政策</a>
-<a href="/andante/terms/zh.html" hreflang="zh">Android · 使用條款</a>
-<a href="/andante/apple/privacy/en.html" hreflang="en">Apple · 隱私權政策 (EN)</a>
-<a href="/andante/apple/terms/en.html" hreflang="en">Apple · 使用條款 (EN)</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">聯絡我們 · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+繁體中文</summary><div class="vc-options"><a href="/andante/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/andante/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/andante/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/andante/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/andante/" lang="zh-Hant" hreflang="zh-Hant" dir="auto" aria-current="page">繁體中文</a><a href="/es/andante/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/andante/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/andante/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/andante/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/andante/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/andante/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/andante/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/andante/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<main>
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-heading">
+<div class="container">
+  <div class="hero-badge">Android &middot; iPhone &middot; iPad</div>
+  <h1 id="hero-heading">Andante<br><span>對照行事曆安排待辦事項</span></h1>
+  <p class="hero-sub">利用今天的行程空檔安排工作。將待辦事項拆成步驟，設定期限，或讓家事定期重複。開啟「未來 7 天」，安排這週剩下的時間。</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play
+    </a>
+    <a href="https://apps.apple.com/app/id6816678401?platform=iphone" class="btn-primary">App Store 適用於 iPhone 和 iPad</a>
+  </div>
+</div>
+</section>
+
+<!-- Day Overview -->
+<section class="section showcase-section" aria-labelledby="overview-heading">
+<div class="container">
+  <div class="showcase">
+    <div>
+      <p class="section-label">概述</p>
+      <h2 class="section-title" id="overview-heading">一日一景</h2>
+      <p class="section-desc">今天的任務、您的會議、您的清單和您的進度都放在一起。</p>
+      <ul class="offset-list" aria-label="清單和視圖">
+        <li>收件匣</li>
+        <li>今天</li>
+        <li>接下來 7 天</li>
+        <li>工作</li>
+        <li>首頁</li>
+        <li>#差事</li>
+      </ul>
+    </div>
+    <div class="task-demo" aria-hidden="true">
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">團隊會議</span>
+        <span class="task-chip chip-notify">10:00 · 日曆</span>
+      </div>
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">準備季度報告</span>
+        <span class="task-chip chip-notify">3 個子任務 · 工作</span>
+      </div>
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">每週雜貨</span>
+        <span class="task-chip chip-notify">100 美元還剩 38 美元</span>
+      </div>
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">更新護照照片</span>
+        <span class="task-chip chip-notify">週五 17:00 · 提醒</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Features Grid -->
+<section class="section" aria-labelledby="features-heading">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">特點</p>
+    <h2 class="section-title" id="features-heading">任務、清單和日曆計劃</h2>
+    <p class="section-desc">整理您的任務清單並在日曆旁邊查看它們。在您的任務中記下筆記和目標，並隨身攜帶所有東西。</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4E5;</div>
+      <h3>清單、資料夾、標籤和子任務</h3>
+      <p>新工作先放在收件匣。將工作分到清單，再用資料夾整理清單。可以加入標籤、設定優先順序，並依需要逐層拆分子工作。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x2600;&#xFE0F;</div>
+      <h3>今天、未來 7 天和搜索</h3>
+      <p>從今天和未來幾天到期的事情開始，立即查看接下來的 7 天或所有事情 - 並透過其文字找到任何任務。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4C5;</div>
+      <h3>會議旁邊的日曆</h3>
+      <p>手機行事曆的行程和工作並排顯示。將行程拖到新的時段，Andante 也會更新手機行事曆。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4DD;</div>
+      <h3>任務註釋</h3>
+      <p>筆記本將會議記錄、想法和計劃保存在與您的任務相同的應用程式中。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F9EE;</div>
+      <h3>帶有總計的清單</h3>
+      <p>為清單項目指定金額，設定預算或目標，然後查看總數和剩餘金額。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F501;</div>
+      <h3>重複任務和項目</h3>
+      <p>每天、每週、每月、每年或按照您自己的時間表重複任何任務，並在完成後一步完成整個專案。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x23F0;</div>
+      <h3>截止時間和提醒</h3>
+      <p>設定截止日期和時間，並在截止時間或最多前一天收到提醒 - 作為通知或對不容錯過的任務的警報。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4CA;</div>
+      <h3>統計和小工具</h3>
+      <p>追蹤您已完成的任務，並透過快速新增將今天的任務保留在主螢幕上。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4E6;</div>
+      <h3>匯入和匯出您的任務</h3>
+      <p>從 TickTick、Todoist、Google Tasks 或 Apple Reminders 匯入。備份和還原所有內容，或匯出為 CSV。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F310;</div>
+      <h3>76 種語言</h3>
+      <p>翻譯成 76 種語言，包括通常被跳過的語言。</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Honesty -->
+<section class="section honest-section" aria-labelledby="honest-heading">
+<div class="container">
+  <div class="section-header">
+    <p class="section-label">明確的答案</p>
+    <h2 class="section-title" id="honest-heading">無需帳戶。沒有訂閱。</h2>
+    <p class="section-desc">查看包含的內容以及應用程式的工作原理。</p>
+  </div>
+  <div class="honest-grid">
+    <div class="honest-item">
+      <h3>免費，可選 Plus</h3>
+      <p>Andante的大部分功能都是免費的。沒有訂閱。使用Andante Plus，您可以新增30多本書並使用閱讀工具和統計。購買 Plus Lifetime 一次或觀看廣告即可解鎖 Plus 60 分鐘。您始終可以閱讀和編輯已新增的書籍。返回應用程式時，您可能會看到廣告。 Plus Lifetime 去除廣告。</p>
+    </div>
+    <div class="honest-item">
+      <h3>您的任務保留在此裝置上</h3>
+      <p>任務儲存在應用程式的私人儲存中。 Android將此儲存與其他應用程式隔離，但任務未加密。雲端同步是可選的，目前僅適用於符合條件的帳戶。</p>
+    </div>
+    <div class="honest-item">
+      <h3>應用程式發送的內容</h3>
+      <p>崩潰報告和使用情況統計資料不包括您的姓名、電子郵件地址、任務標題、清單名稱和註釋。</p>
+    </div>
+    <div class="honest-item">
+      <h3>準確提醒狀態</h3>
+      <p>Android 的警報提醒需要單獨的權限。 Andante 在需要時請求許可。如果缺少權限，Andante 會向您發出警告，並且不會將提醒標記為活動。</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-labelledby="cta-heading">
+<div class="container">
+  <h2 id="cta-heading">你的一整天都井然有序。</h2>
+  <p>無需建立帳戶即可免費開始您的清單。</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      在 Google Play 上取得 Andante
+    </a>
+    <a href="https://apps.apple.com/app/id6816678401?platform=iphone" class="btn-primary">App Store 適用於 iPhone 和 iPad</a>
+  </div>
+</div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+  <nav class="footer-links" aria-label="法律">
+    <a href="/andante/privacy/zh.html">Android 隱私權政策</a>
+    <a href="/andante/apple/privacy/en.html">Apple 隱私權政策</a>
+    <a href="/andante/lifetime/">Android 終身使用</a>
+    <a href="/andante/terms/zh.html">Android 使用條款</a>
+    <a href="/andante/apple/terms/en.html">Apple 使用條款</a>
+    <a href="/andante/delete-account/">刪除帳戶</a>
+  </nav>
+  <p>聯絡方式： <a href="mailto:velocitycraft.app+support+andante@gmail.com">velocitycraft.app+support+andante@gmail.com</a></p>
+</div>
+</footer>
+
 </body>
 </html>

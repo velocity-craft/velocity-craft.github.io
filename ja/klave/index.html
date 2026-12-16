@@ -1,19 +1,61 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ja" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Klave · Markdown ファイル編集 | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Klave | Androidの端末内とDropboxのファイルを編集できるMarkdownエディター</title>
 <link rel="canonical" href="https://velocitycraft.app/ja/klave/">
-<meta name="description" content="スマホや Dropbox の .md ファイルを直接編集し、リンクでメモを行き来できます。">
-<meta property="og:title" content="Klave · Markdown ファイル編集 | Velocity Craft">
-<meta property="og:description" content="スマホや Dropbox の .md ファイルを直接編集し、リンクでメモを行き来できます。">
+<meta name="description" content="AndroidのフォルダやDropboxの保管庫にある.mdファイルを編集。ノート間のWikiリンクをたどり、文章をプレビューし、保管庫全体を検索できます。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Klave | Androidの端末内とDropboxのファイルを編集できるMarkdownエディター">
+<meta property="og:description" content="AndroidのフォルダやDropboxの保管庫にある.mdファイルを編集。ノート間のWikiリンクをたどり、文章をプレビューし、保管庫全体を検索できます。">
 <meta property="og:url" content="https://velocitycraft.app/ja/klave/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Klave", "url": "https://velocitycraft.app/ja/klave/", "inLanguage": "ja", "operatingSystem": ["Android"], "downloadUrl": ["https://play.google.com/store/apps/details?id=app.velocitycraft.klave"], "image": "https://velocitycraft.app/assets/icons/klave.png", "description": "スマホや Dropbox の .md ファイルを直接編集し、リンクでメモを行き来できます。"}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/klave.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/ja/klave/#app",
+  "name": "Klave",
+  "url": "https://velocitycraft.app/ja/klave/",
+  "description": "AndroidのフォルダやDropboxの保管庫にある.mdファイルを編集。ノート間のWikiリンクをたどり、文章をプレビューし、保管庫全体を検索できます。",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": "Android",
+  "image": "https://velocitycraft.app/assets/icons/klave.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=app.velocitycraft.klave"
+  ],
+  "inLanguage": "ja"
+}</script>
+<style>
+  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
+  h1 { font-size: 28px; margin-bottom: 4px; }
+  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
+  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
+  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
+  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
+  .features li span { color: #666; }
+  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
+  .download:hover { text-decoration: underline; }
+  .links { font-size: 13px; color: #888; }
+  .links a { color: #555; text-decoration: none; margin: 0 8px; }
+  .links a:hover { text-decoration: underline; }
+  .contact { font-size: 13px; color: #888; margin-top: 24px; }
+  .contact a { color: #555; }
+  @media (prefers-color-scheme: dark) {
+    body { background: #1a1a1a; color: #ddd; }
+    .features li { border-bottom-color: #333; }
+    .features li span { color: #999; }
+    .links a { color: #aaa; }
+    .contact a { color: #aaa; }
+  }
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/">
@@ -28,19 +70,34 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="言語を選択"><a href="/ja/">← すべてのアプリ</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="言語を選択"><a href="/ja/">← すべてのアプリ</a>
 <details><summary aria-label="言語を選択 · 日本語">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-日本語</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto" aria-current="page">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product"><div><img class="app-icon" src="/assets/icons/klave.png" alt="" width="56" height="56">
-<h1>Klave<small>Markdown ファイル編集</small></h1>
-<p>スマホや Dropbox の .md ファイルを直接編集し、リンクでメモを行き来できます。</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" dir="ltr" aria-label="Klave · Google Play">Google Play</a></div>
-<h2>こんな使い方も</h2><p>パソコンで使っているフォルダーを開いて、そのまま既存のファイルに書き込めます。</p><p>見出しやリストを追加し、プレビューで仕上がりを確認。仕事と趣味でフォルダーを切り替えられます。</p></div></main>
-<footer><a href="/klave/privacy/ja.html" hreflang="ja">Android · プライバシー</a>
-<a href="/klave/terms/ja.html" hreflang="ja">Android · 利用規約</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">お問い合わせ · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+日本語</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto" aria-current="page">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<h1>Klave<br><span>手元のMarkdownファイルをそのまま編集</span></h1>
+<p class="tagline">Android 電話機で .md ファイルを含むフォルダーを開きます。読書メモからプロジェクトに Wiki リンクを追加します。リンクをプレビュー モードで開きます。これらのファイルは他の Markdown エディターでも使用できます。</p>
+
+<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Google Play で Klave を入手</a></p>
+<h2>Markdownの保管庫を使う</h2>
+<ul class="features">
+  <li><strong>ローカルフォルダー</strong><span>システム ファイル ピッカーで任意のフォルダーを選択すると、メモは自分のものになります</span></li>
+  <li><strong>Markdownエディター</strong><span>リアルタイムの書式設定、ウィキリンク、並べてプレビュー</span></li>
+  <li><strong>Dropbox同期</strong><span>オプションで Dropbox を接続して、デバイス間でメモにアクセス</span></li>
+  <li><strong>デフォルトではオフライン</strong><span>アカウントなしでオフラインでローカル ノートの読み取り、書き込み、検索を行うことができます。</span></li>
+</ul>
+
+<p class="links">
+  <a href="/ja/">すべての Velocity Craft アプリ</a> ·
+  <a href="/klave/privacy/ja.html">プライバシーポリシー</a> ·
+  <a href="/klave/lifetime/">Android 生涯アクセス</a> ·
+    <a href="/klave/terms/ja.html">利用規約</a>
+</p>
+
+<p class="contact">連絡先: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
+
 </body>
 </html>

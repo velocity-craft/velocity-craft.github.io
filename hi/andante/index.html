@@ -1,19 +1,187 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="hi" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Andante · दिन की योजना | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Andante | Android, iPhone और iPad के लिए कार्य सूची और कैलेंडर योजनाकार</title>
 <link rel="canonical" href="https://velocitycraft.app/hi/andante/">
-<meta name="description" content="मुलाक़ातों के साथ काम देखें और अगले सात दिनों की योजना बनाएँ।">
-<meta property="og:title" content="Andante · दिन की योजना | Velocity Craft">
-<meta property="og:description" content="मुलाक़ातों के साथ काम देखें और अगले सात दिनों की योजना बनाएँ।">
+<meta name="description" content="Android, iPhone और iPad पर कैलेंडर ईवेंट के साथ कार्यों की योजना बनाएं। उप-कार्य व्यवस्थित करें, आवर्ती अनुस्मारक सेट करें और देखें कि आज या अगले सात दिनों में क्या देय है।">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Andante | Android, iPhone और iPad के लिए कार्य सूची और कैलेंडर योजनाकार">
+<meta property="og:description" content="Android, iPhone और iPad पर कैलेंडर ईवेंट के साथ कार्यों की योजना बनाएं। उप-कार्य व्यवस्थित करें, आवर्ती अनुस्मारक सेट करें और देखें कि आज या अगले सात दिनों में क्या देय है।">
 <meta property="og:url" content="https://velocitycraft.app/hi/andante/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Andante", "url": "https://velocitycraft.app/hi/andante/", "inLanguage": "hi", "operatingSystem": ["Android", "iOS", "iPadOS"], "downloadUrl": ["https://play.google.com/store/apps/details?id=app.velocitycraft.andante", "https://apps.apple.com/app/id6816678401?platform=iphone"], "image": "https://velocitycraft.app/assets/icons/andante.png", "description": "मुलाक़ातों के साथ काम देखें और अगले सात दिनों की योजना बनाएँ।"}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/andante.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/hi/andante/#app",
+  "name": "Andante",
+  "url": "https://velocitycraft.app/hi/andante/",
+  "description": "Android, iPhone और iPad पर कैलेंडर ईवेंट के साथ कार्यों की योजना बनाएं। उप-कार्य व्यवस्थित करें, आवर्ती अनुस्मारक सेट करें और देखें कि आज या अगले सात दिनों में क्या देय है।",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": [
+    "Android",
+    "iOS",
+    "iPadOS"
+  ],
+  "image": "https://velocitycraft.app/assets/icons/andante.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=app.velocitycraft.andante",
+    "https://apps.apple.com/app/id6816678401?platform=iphone"
+  ],
+  "inLanguage": "hi"
+}</script>
+<!-- Android features below are drawn from the Play listing (apps/andante-android/fastlane/metadata/android/en-US/full_description.txt).
+     Do not add features that are not in the listing. Colors follow the app theme (TickBlue #4772FA / dark #5B82FB). -->
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--bg2:#f2f3f7;--bg3:#eef0f4;
+  --fg:#1f2329;--fg2:#5a6270;--fg3:#8a909c;
+  --accent:#4772fa;--accent2:#6f8ffb;--accent-soft:rgba(71,114,250,.08);
+  --border:#e4e6eb;--card:#ffffff;--card-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.04);
+  --radius:16px;--max-w:960px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#111318;--bg2:#171a21;--bg3:#1f232c;
+    --fg:#e6e8ee;--fg2:#a3a9b6;--fg3:#6c7280;
+    --accent:#5b82fb;--accent2:#8aa4fc;--accent-soft:rgba(91,130,251,.12);
+    --border:#2a2f3a;--card:#1a1e26;--card-shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.2);
+  }
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg);color:var(--fg);line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── Hero ── */
+.hero{
+  padding:80px 0 64px;text-align:center;
+  background:linear-gradient(180deg,var(--accent-soft) 0%,var(--bg) 100%);
+}
+.hero-badge{
+  display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:6px 14px;border-radius:20px;margin-bottom:24px;
+}
+.hero h1{
+  font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:16px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,20px);color:var(--fg2);
+  max-width:560px;margin:0 auto 36px;line-height:1.5;
+}
+.hero-cta{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-cta a{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:600;text-decoration:none;
+  padding:14px 28px;border-radius:12px;transition:all .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-primary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.play-icon{width:20px;height:20px}
+
+/* ── Section ── */
+.section{padding:64px 0}
+.section-label{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:8px;
+}
+.section-title{
+  font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;
+}
+.section-desc{color:var(--fg2);max-width:520px;font-size:16px;line-height:1.6}
+.section-header{margin-bottom:40px}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:0 auto}
+
+/* ── Day Overview ── */
+.showcase-section{background:var(--bg2)}
+.showcase{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center}
+@media(max-width:680px){.showcase{grid-template-columns:1fr;gap:32px}}
+.offset-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.offset-list li{
+  font-size:12px;padding:4px 10px;border-radius:6px;
+  background:var(--bg3);color:var(--fg2);font-weight:500;
+}
+.task-demo{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:12px;box-shadow:var(--card-shadow);
+}
+.task-row{
+  display:flex;align-items:center;gap:12px;padding:12px;border-radius:10px;
+}
+.task-row + .task-row{border-top:1px solid var(--border);border-radius:0}
+.task-check{
+  width:18px;height:18px;border-radius:5px;border:2px solid var(--fg3);flex-shrink:0;
+}
+.task-row.done .task-check{background:var(--accent);border-color:var(--accent)}
+.task-row.done .task-title{text-decoration:line-through;color:var(--fg3)}
+.task-title{flex:1;font-size:14px;font-weight:500}
+.task-chip{
+  font-size:12px;font-weight:600;padding:3px 9px;border-radius:8px;white-space:nowrap;
+  font-variant-numeric:tabular-nums;
+}
+.chip-notify{background:var(--accent-soft);color:var(--accent)}
+
+/* ── Feature Grid ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .25s ease;
+}
+.feature-card:hover{box-shadow:var(--card-shadow);transform:translateY(-2px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  background:var(--accent-soft);
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--fg2);line-height:1.5}
+
+/* ── Honesty ── */
+.honest-section{background:var(--bg2)}
+.honest-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+.honest-item{border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+.honest-item h3{font-size:15px;font-weight:700;margin-bottom:6px}
+.honest-item p{font-size:14px;color:var(--fg2);line-height:1.6}
+
+/* ── CTA ── */
+.cta-section{text-align:center;padding:80px 0}
+.cta-section h2{font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:12px}
+.cta-section p{color:var(--fg2);margin-bottom:32px;font-size:16px}
+.cta-section .hero-cta{margin-bottom:24px}
+
+/* ── Footer ── */
+footer{
+  border-top:1px solid var(--border);padding:32px 0;text-align:center;
+  font-size:13px;color:var(--fg3);
+}
+footer a{color:var(--fg2);text-decoration:none;margin:0 12px}
+footer a:hover{color:var(--accent)}
+.footer-links{margin-bottom:12px}
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/">
@@ -28,21 +196,196 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="भाषा चुनें"><a href="/hi/">← सभी ऐप</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="भाषा चुनें"><a href="/hi/">← सभी ऐप</a>
 <details><summary aria-label="भाषा चुनें · हिन्दी">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-हिन्दी</summary><div class="vc-options"><a href="/andante/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/andante/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/andante/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/andante/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/andante/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/andante/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/andante/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/andante/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/andante/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/andante/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/andante/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/andante/" lang="hi" hreflang="hi" dir="auto" aria-current="page">हिन्दी</a><a href="/ar/andante/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product"><div><img class="app-icon" src="/assets/icons/andante.png" alt="" width="56" height="56">
-<h1>Andante<small>दिन की योजना</small></h1>
-<p>मुलाक़ातों के साथ काम देखें और अगले सात दिनों की योजना बनाएँ।</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" dir="ltr" aria-label="Andante · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6816678401?platform=iphone" dir="ltr" aria-label="Andante · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a></div>
-<h2>ऐसे आज़माएँ</h2><p>रिपोर्ट की तारीख़ तय करके शोध, लेखन और जाँच को छोटे कामों में बाँटें।</p><p>कम मीटिंग वाले दिन लिखें और हर हफ़्ते के कामों के लिए रिमाइंडर लगाएँ।</p></div></main>
-<footer><a href="/andante/privacy/en.html" hreflang="en">Android · गोपनीयता (EN)</a>
-<a href="/andante/terms/en.html" hreflang="en">Android · शर्तें (EN)</a>
-<a href="/andante/apple/privacy/en.html" hreflang="en">Apple · गोपनीयता (EN)</a>
-<a href="/andante/apple/terms/en.html" hreflang="en">Apple · शर्तें (EN)</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">संपर्क · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+हिन्दी</summary><div class="vc-options"><a href="/andante/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/andante/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/andante/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/andante/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/andante/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/andante/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/andante/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/andante/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/andante/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/andante/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/andante/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/andante/" lang="hi" hreflang="hi" dir="auto" aria-current="page">हिन्दी</a><a href="/ar/andante/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<main>
+<!-- Hero -->
+<section class="hero" aria-labelledby="hero-heading">
+<div class="container">
+  <div class="hero-badge">Android &middot; iPhone &middot; iPad</div>
+  <h1 id="hero-heading">Andante<br><span>अपने कैलेंडर के अनुसार काम तय करें</span></h1>
+  <p class="hero-sub">देखें कि आज नियुक्तियों के बीच आपके पास कितना समय है। किसी कार्य को चरणों में बाँटें, एक नियत तिथि निर्धारित करें या घर का कोई काम दोहराएँ। सप्ताह के शेष दिनों की योजना बनाने के लिए अगले 7 दिनों का दृश्य खोलें।</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play
+    </a>
+    <a href="https://apps.apple.com/app/id6816678401?platform=iphone" class="btn-primary">iPhone और iPad के लिए App Store</a>
+  </div>
+</div>
+</section>
+
+<!-- Day Overview -->
+<section class="section showcase-section" aria-labelledby="overview-heading">
+<div class="container">
+  <div class="showcase">
+    <div>
+      <p class="section-label">सिंहावलोकन</p>
+      <h2 class="section-title" id="overview-heading">एक दिन, एक दृश्य</h2>
+      <p class="section-desc">आज के कार्य, आपकी बैठकें, आपकी सूचियाँ और आपकी प्रगति, एक साथ।</p>
+      <ul class="offset-list" aria-label="सूचियाँ और दृश्य">
+        <li>इनबॉक्स</li>
+        <li>आज</li>
+        <li>अगले 7 दिन</li>
+        <li>काम</li>
+        <li>घर</li>
+        <li>#कार्य</li>
+      </ul>
+    </div>
+    <div class="task-demo" aria-hidden="true">
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">टीम की बैठक</span>
+        <span class="task-chip chip-notify">10:00 · कैलेंडर</span>
+      </div>
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">त्रैमासिक रिपोर्ट तैयार करें</span>
+        <span class="task-chip chip-notify">3 उपकार्य · कार्य</span>
+      </div>
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">साप्ताहिक किराने का सामान</span>
+        <span class="task-chip chip-notify">$100 में से $38 बचे</span>
+      </div>
+      <div class="task-row">
+        <span class="task-check"></span>
+        <span class="task-title">पासपोर्ट फ़ोटो नवीनीकृत करें</span>
+        <span class="task-chip chip-notify">शुक्र 17:00 · अनुस्मारक</span>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Features Grid -->
+<section class="section" aria-labelledby="features-heading">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">विशेषताएं</p>
+    <h2 class="section-title" id="features-heading">कार्य, जाँच सूचियाँ और कैलेंडर योजना</h2>
+    <p class="section-desc">अपनी कार्य सूचियाँ व्यवस्थित करें और उन्हें अपने कैलेंडर के साथ देखें। अपने कार्यों के साथ नोट्स और लक्ष्य रखें और सब कुछ अपने साथ ले जाएं।</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4E5;</div>
+      <h3>सूचियाँ, फ़ोल्डर, टैग और उपकार्य</h3>
+      <p>नए कार्य तब तक इनबॉक्स में रहते हैं जब तक आप उन्हें व्यवस्थित नहीं करते। उन्हें सूचियों में ले जाएँ, सूचियों को फ़ोल्डरों में समूहित करें और टैग और प्राथमिकताएँ जोड़ें। कार्यों को उप-कार्यों के उतने स्तरों में विभाजित करें जितनी आपको आवश्यकता हो।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x2600;&#xFE0F;</div>
+      <h3>आज, अगले 7 दिन और खोजें</h3>
+      <p>आज जो देय है और आने वाले दिनों से शुरू करें, अगले सात दिन या सब कुछ एक साथ देखें - और किसी भी कार्य को उसके शब्दों से खोजें।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4C5;</div>
+      <h3>आपकी बैठकों के अलावा कैलेंडर</h3>
+      <p>अपने फ़ोन कैलेंडर से मौजूदा घटनाओं के साथ-साथ कार्य देखें। किसी ईवेंट को नए समय पर खींचें. Andante आपके कैलेंडर में भी समय अपडेट करता है।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4DD;</div>
+      <h3>आपके कार्यों के लिए नोट्स</h3>
+      <p>नोटबुक आपके कार्यों के समान ऐप में नोट्स, विचारों और योजनाओं को पूरा करता रहता है।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F9EE;</div>
+      <h3>कुल योग सहित जाँच सूचियाँ</h3>
+      <p>चेकलिस्ट आइटम को एक राशि दें, एक बजट या लक्ष्य निर्धारित करें, और कुल मिलाकर देखें कि क्या बचा है।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F501;</div>
+      <h3>दोहराए जाने वाले कार्य एवं परियोजनाएँ</h3>
+      <p>किसी भी कार्य को दैनिक, साप्ताहिक, मासिक, वार्षिक या अपने निर्धारित समय पर दोहराएं, और पूरा प्रोजेक्ट पूरा होने पर उसे एक चरण में पूरा करें।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x23F0;</div>
+      <h3>नियत समय और अनुस्मारक</h3>
+      <p>एक नियत तिथि और समय निर्धारित करें, और नियत समय पर या एक दिन पहले तक याद दिलाएं - एक अधिसूचना के रूप में, या उन कार्यों के लिए अलार्म के रूप में जिन्हें छोड़ा नहीं जा सकता।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4CA;</div>
+      <h3>आँकड़े और विजेट</h3>
+      <p>आपने जो पूरा किया है उसे ट्रैक करें और त्वरित ऐड के साथ आज के कार्यों को अपनी होम स्क्रीन पर रखें।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F4E6;</div>
+      <h3>अपने कार्यों को आयात और निर्यात करें</h3>
+      <p>TickTick, Todoist, Google Tasks, या Apple Reminders से आयात करें। सभी चीज़ों का बैकअप लें और पुनर्स्थापित करें, या सीएसवी में निर्यात करें।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon" aria-hidden="true">&#x1F310;</div>
+      <h3>76 भाषाएँ</h3>
+      <p>76 भाषाओं में अनुवादित, जिनमें वे भाषाएँ भी शामिल हैं जिन्हें आमतौर पर छोड़ दिया जाता है।</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Honesty -->
+<section class="section honest-section" aria-labelledby="honest-heading">
+<div class="container">
+  <div class="section-header">
+    <p class="section-label">स्पष्ट उत्तर</p>
+    <h2 class="section-title" id="honest-heading">किसी खाते की आवश्यकता नहीं. कोई सदस्यता नहीं.</h2>
+    <p class="section-desc">देखें कि क्या शामिल है और ऐप कैसे काम करता है।</p>
+  </div>
+  <div class="honest-grid">
+    <div class="honest-item">
+      <h3>मुफ़्त, वैकल्पिक प्लस के साथ</h3>
+      <p>Andante की अधिकांश सुविधाएं निःशुल्क हैं। कोई सदस्यता नहीं है. Andante Plus के साथ आप 30 से अधिक पुस्तकें जोड़ सकते हैं और पढ़ने के उपकरण और सांख्यिकी का उपयोग कर सकते हैं। एक बार Plus Lifetime खरीदें या 60 मिनट के लिए प्लस अनलॉक करने के लिए विज्ञापन देखें। आप पहले से जोड़ी गई पुस्तकों को हमेशा पढ़ और संपादित कर सकते हैं। जब आप ऐप पर वापस लौटेंगे तो आपको एक विज्ञापन दिखाई दे सकता है। Plus Lifetime विज्ञापन हटाता है।</p>
+    </div>
+    <div class="honest-item">
+      <h3>आपके कार्य इस डिवाइस पर रहते हैं</h3>
+      <p>कार्य ऐप के निजी संग्रहण में संग्रहीत होते हैं। Android इस स्टोरेज को अन्य ऐप्स से अलग करता है, लेकिन कार्य एन्क्रिप्टेड नहीं होते हैं। क्लाउड सिंक वैकल्पिक है और वर्तमान में केवल पात्र खातों के लिए उपलब्ध है।</p>
+    </div>
+    <div class="honest-item">
+      <h3>ऐप क्या भेजता है</h3>
+      <p>क्रैश रिपोर्ट और उपयोग के आंकड़ों में आपका नाम, ईमेल पता, कार्य शीर्षक, सूची नाम और नोट्स शामिल नहीं हैं।</p>
+    </div>
+    <div class="honest-item">
+      <h3>सटीक अनुस्मारक स्थिति</h3>
+      <p>Android को अलार्म अनुस्मारक के लिए अलग अनुमति की आवश्यकता होती है। आवश्यकता पड़ने पर Andante अनुमति का अनुरोध करता है। यदि अनुमति अनुपलब्ध है, तो Andante आपको चेतावनी देता है और अनुस्मारक को सक्रिय के रूप में चिह्नित नहीं करता है।</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section" aria-labelledby="cta-heading">
+<div class="container">
+  <h2 id="cta-heading">आपका पूरा दिन, व्यवस्थित.</h2>
+  <p>बिना खाता बनाए अपनी सूची मुफ़्त में शुरू करें।</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play पर Andante प्राप्त करें
+    </a>
+    <a href="https://apps.apple.com/app/id6816678401?platform=iphone" class="btn-primary">iPhone और iPad के लिए App Store</a>
+  </div>
+</div>
+</section>
+</main>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+  <nav class="footer-links" aria-label="कानूनी">
+    <a href="/andante/privacy/en.html">Android गोपनीयता</a>
+    <a href="/andante/apple/privacy/en.html">Apple गोपनीयता</a>
+    <a href="/andante/lifetime/">Android लाइफटाइम एक्सेस</a>
+    <a href="/andante/terms/en.html">Android शर्तें</a>
+    <a href="/andante/apple/terms/en.html">Apple शर्तें</a>
+    <a href="/andante/delete-account/">खाता हटाएँ</a>
+  </nav>
+  <p>संपर्क करें: <a href="mailto:velocitycraft.app+support+andante@gmail.com">velocitycraft.app+support+andante@gmail.com</a></p>
+</div>
+</footer>
+
 </body>
 </html>

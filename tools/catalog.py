@@ -1,10 +1,10 @@
-"""Render the public directory and product summaries from tools/catalog.json.
+"""Render the public directory and full product translations from tools/catalog.json.
 Run python3 tools/update-seo.py after editing the catalog or English product pages.
 """
 from html import escape
 from pathlib import Path
 import json
-import re
+from product_pages import localized
 
 ROOT = Path(__file__).resolve().parents[1]
 ORIGIN = 'https://velocitycraft.app'
@@ -77,53 +77,34 @@ def home(lang):
 <div class="apps">{''.join(cards)}</div></main>'''
 
 
-def product(lang,app):
+def guide(lang,app):
+    if app not in GUIDES:
+        return ''
     t = TEXT[lang]
-    info = t['apps'][app]
-    name = APPS[app][0]
-    screen = guide = ''
-    if app in GUIDES:
-        edition = 'en' if lang=='de' else lang
-        screen = f'<img class="screen" src="/assets/screens/{app}-{edition.lower()}.webp" alt="{name} · {escape(info["tag"])}">'
-        guide = f'<a class="guide" href="https://blog.divib.io/product-notes/{edition}/{GUIDES[app]}/">{escape(t["guide"])}{" (EN)" if edition!=lang else ""} ↗</a>'
-    elif app=='inscape':
-        screen = '<img class="screen wide" src="/inscape/assets/01-photo-journal.jpg" alt="Inscape · Mac">'
-    tips = ''.join(f'<p>{escape(tip)}</p>' for tip in info['tips'])
-    return f'''<main class="product{' with-screen' if screen else ''}"><div>{icon(app)}
-<h1>{name}<small>{escape(info['tag'])}</small></h1>
-<p>{escape(info['desc'])}</p>{stores(app)[0]}
-<h2>{escape(t['tips'])}</h2>{tips}{guide}</div>{screen}</main>'''
+    edition = 'en' if lang=='de' else lang
+    screen = f'/assets/screens/{app}-{edition.lower()}.webp'
+    url = f'https://blog.divib.io/product-notes/{edition}/{GUIDES[app]}/'
+    label = escape(t['guide'])+(' (EN)' if edition!=lang else '')
+    tag = escape(t['apps'][app]['tag'])
+    return (f'<!--vc-lang--><aside class="vc-guide"><a href="{url}">'
+            f'<img loading="lazy" src="{screen}" alt="{APPS[app][0]} · {tag}">'
+            f'<span>{APPS[app][0]} · {label} ↗</span></a></aside><!--/vc-lang-->\n')
 
 
-def footer(lang, app):
+def footer(lang):
     t = TEXT[lang]
-    links = []
-    if app:
-        for platform, folder in [('Android',app)] + ({
-            'draftly':[('Apple','draftly/apple')],
-            'andante':[('Apple','andante/apple')],
-            'inscape':[('iOS','inscape/ios'),('Mac','inscape/mac')],
-        }.get(app,[])):
-            for kind in ('privacy','terms'):
-                directory = ROOT/folder/kind
-                key = lang.split('-')[0]
-                locale = key if (directory/(key+'.html')).is_file() else 'en'
-                if not (directory/(locale+'.html')).is_file():
-                    continue
-                label = platform+' · '+t[kind]+(' (EN)' if locale!=key else '')
-                links.append(f'<a href="/{folder}/{kind}/{locale}.html" hreflang="{locale}">{escape(label)}</a>')
-    else:
-        edition = 'en' if lang=='de' else lang
-        links.append(f'<a href="https://divib.io/?lang={edition}" dir="ltr">divib.io{" (EN)" if edition!=lang else ""} ↗</a>')
+    edition = 'en' if lang=='de' else lang
+    links = [f'<a href="https://divib.io/?lang={edition}" dir="ltr">divib.io{" (EN)" if edition!=lang else ""} ↗</a>']
     links.append(f'<a href="mailto:velocitycraft.app+support@gmail.com">{escape(t["contact"])} · <bdi>velocitycraft.app+support@gmail.com</bdi></a>')
     return '<footer>'+'\n'.join(links)+'</footer>'
 
 
 def render(lang, app, path):
     head, nav = chrome(lang,app)
-    if app and lang=='en':
-        # Preserve hand-authored long-form pages and their product metadata.
-        html = re.sub(r'<!--vc-lang-->.*?<!--/vc-lang-->\n?', '', path.read_text(), flags=re.S)
+    if app:
+        html = localized(app,lang,ORIGIN,route(lang),route(lang,app))
+        if app in GUIDES:
+            html = html.replace('<footer',guide(lang,app)+'<footer',1)
         for marker, block in [('</head>',head),('<body>\n',nav)]:
             assert html.count(marker)==1
             wrapped = '<!--vc-lang-->'+block+'<!--/vc-lang-->\n'
@@ -131,21 +112,11 @@ def render(lang, app, path):
         return html
     t = TEXT[lang]
     url = ORIGIN+route(lang,app)
-    schema = {'@context':'https://schema.org','@type':'WebPage' if not app else 'SoftwareApplication',
-              'name':t['title'],'url':url,'inLanguage':lang}
-    if app:
-        info = t['apps'][app]
-        name = APPS[app][0]
-        title = name+' · '+info['tag']+' | Velocity Craft'
-        desc = info['desc']
-        platforms = ['Android']+(['iOS','iPadOS'] if APPS[app][3] else [])+(['macOS'] if app=='inscape' else [])
-        schema.update(name=name,operatingSystem=platforms,downloadUrl=stores(app)[1],image=ORIGIN+'/assets/icons/'+APPS[app][1]+'.png')
-        content = product(lang,app)
-    else:
-        title,desc = t['title']+' · Android, iPhone, iPad, Mac',t['intro']
-        if lang=='en':
-            schema.update(name='Velocity Craft',**{'@type':'WebSite'})
-        content = home(lang)
+    schema = {'@context':'https://schema.org','@type':'WebPage','name':t['title'],'url':url,'inLanguage':lang}
+    title,desc = t['title']+' · Android, iPhone, iPad, Mac',t['intro']
+    if lang=='en':
+        schema.update(name='Velocity Craft',**{'@type':'WebSite'})
+    content = home(lang)
     schema['description']=desc
     return f'''<!doctype html>
 <html lang="{lang}" dir="{'rtl' if lang=='ar' else 'ltr'}">
@@ -167,7 +138,7 @@ def render(lang, app, path):
 <body>
 {nav}
 {content}
-{footer(lang,app)}
+{footer(lang)}
 </body>
 </html>
 '''
