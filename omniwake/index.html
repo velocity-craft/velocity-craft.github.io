@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OmniWake | Alarm clock for rotating shifts on Android</title>
+<title>OmniWake | Video alarm clock for Android</title>
 <link rel="canonical" href="https://velocitycraft.app/omniwake/">
-<meta name="description" content="Set alarms for rotating shifts, weekdays, or individual dates on Android. Skip one alarm on a day off and keep the rest of your schedule.">
+<meta name="description" content="Wake up to a video saved on your Android phone. Choose a different clip for each alarm, from a family greeting to a favorite concert moment.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
-<meta property="og:title" content="OmniWake | Alarm clock for rotating shifts on Android">
-<meta property="og:description" content="Set alarms for rotating shifts, weekdays, or individual dates on Android. Skip one alarm on a day off and keep the rest of your schedule.">
+<meta property="og:title" content="OmniWake | Video alarm clock for Android">
+<meta property="og:description" content="Wake up to a video saved on your Android phone. Choose a different clip for each alarm, from a family greeting to a favorite concert moment.">
 <meta property="og:url" content="https://velocitycraft.app/omniwake/">
 <meta property="og:image" content="https://velocitycraft.app/assets/icons/omniwake.png">
 <script type="application/ld+json">
@@ -19,7 +19,7 @@
   "@id": "https://velocitycraft.app/omniwake/#app",
   "name": "OmniWake",
   "url": "https://velocitycraft.app/omniwake/",
-  "description": "Set alarms for rotating shifts, weekdays, or individual dates on Android. Skip one alarm on a day off and keep the rest of your schedule.",
+  "description": "Wake up to a video saved on your Android phone. Choose a different clip for each alarm, from a family greeting to a favorite concert moment.",
   "applicationCategory": "UtilitiesApplication",
   "operatingSystem": "Android",
   "image": "https://velocitycraft.app/assets/icons/omniwake.png",
@@ -88,6 +88,17 @@ body{
 .btn-secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
 .play-icon{width:20px;height:20px}
 
+.video-intro{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:40px;align-items:center;text-align:left}
+.video-screen{width:min(100%,248px);height:auto;justify-self:center;border-radius:24px;box-shadow:0 14px 46px #0005}
+.video-intro .hero-sub{margin:0 0 24px}
+.video-intro .hero-cta{justify-content:flex-start}
+.video-note{font-size:14px;line-height:1.6;margin:16px 0 0;color:var(--fg2);max-width:440px}
+@media(max-width:700px){
+  .video-intro{grid-template-columns:1fr;text-align:center;gap:26px}
+  .video-intro .hero-cta{justify-content:center}
+  .video-note,.video-intro .hero-sub{margin-inline:auto}
+  .video-screen{width:204px}
+}
 /* ── Alarm Visual ── */
 .alarm-visual-section{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
 .alarm-showcase{
@@ -218,16 +229,20 @@ footer a:hover{color:var(--accent)}
 
 <!-- Hero -->
 <section class="hero">
-<div class="container">
-  <div class="hero-badge">Android alarm clock</div>
-  <h1>OmniWake<br><span>Set alarms for rotating shifts</span></h1>
-  <p class="hero-sub">If your shift moves through the week, repeat an alarm every few days or choose the dates you work. On a day off, skip the next ring and keep the rest of the cycle.</p>
+<div class="container video-intro">
+<div>
+  <div class="hero-badge">Video alarm clock for Android</div>
+  <h1>OmniWake<br><span>Wake up to your favorite video</span></h1>
+  <p class="hero-sub">Start the day with a good morning from your family. For a weekend run, replay the moment you crossed the finish line. Choose a video from your phone for each alarm.</p>
   <div class="hero-cta">
     <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">
       <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
       Google Play
     </a>
   </div>
+  <p class="video-note">On the free plan, video alarms use Spark earned through rewarded ads.</p>
+</div>
+<img class="video-screen" src="/assets/omniwake-video-alarm.webp" alt="OmniWake’s Video alarm menu with Pick video and Screen recording options">
 </div>
 </section>
 
@@ -288,7 +303,7 @@ footer a:hover{color:var(--accent)}
   <div class="section-header center">
     <p class="section-label">Scheduling</p>
     <h2 class="section-title">Seven Ways to Set an Alarm</h2>
-    <p class="section-desc">From a one-time wake-up to a complex yearly reminder &mdash; OmniWake handles every pattern.</p>
+    <p class="section-desc">Choose weekdays, specific dates or a repeating cycle for rotating shifts. Skip a day off without changing the rest of your schedule.</p>
   </div>
   <div class="schedule-grid">
     <div class="schedule-item">
@@ -421,7 +436,7 @@ footer a:hover{color:var(--accent)}
 <!-- CTA -->
 <section class="cta-section">
 <div class="container">
-  <h2>Wake Up on Your Terms.</h2>
+  <h2>Which video will wake you up tomorrow?</h2>
   <p>Free to download. Start with the basics and upgrade whenever you're ready.</p>
   <div class="hero-cta">
     <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">
