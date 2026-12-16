@@ -1,19 +1,229 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="hi" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OmniWake · वीडियो अलार्म | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmniWake | Android के लिए वीडियो अलार्म घड़ी</title>
 <link rel="canonical" href="https://velocitycraft.app/hi/omniwake/">
-<meta name="description" content="फ़ोन के वीडियो से सुबह की शुरुआत करें। काम के दिन परिवार का संदेश और छुट्टी में पसंदीदा कॉन्सर्ट चुनें।">
-<meta property="og:title" content="OmniWake · वीडियो अलार्म | Velocity Craft">
-<meta property="og:description" content="फ़ोन के वीडियो से सुबह की शुरुआत करें। काम के दिन परिवार का संदेश और छुट्टी में पसंदीदा कॉन्सर्ट चुनें।">
+<meta name="description" content="अपने Android फ़ोन पर सहेजे गए वीडियो के लिए जागें। पारिवारिक अभिवादन से लेकर पसंदीदा संगीत कार्यक्रम तक, प्रत्येक अलार्म के लिए एक अलग क्लिप चुनें।">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="OmniWake | Android के लिए वीडियो अलार्म घड़ी">
+<meta property="og:description" content="अपने Android फ़ोन पर सहेजे गए वीडियो के लिए जागें। पारिवारिक अभिवादन से लेकर पसंदीदा संगीत कार्यक्रम तक, प्रत्येक अलार्म के लिए एक अलग क्लिप चुनें।">
 <meta property="og:url" content="https://velocitycraft.app/hi/omniwake/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OmniWake", "url": "https://velocitycraft.app/hi/omniwake/", "inLanguage": "hi", "operatingSystem": ["Android"], "downloadUrl": ["https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake"], "image": "https://velocitycraft.app/assets/icons/omniwake.png", "description": "फ़ोन के वीडियो से सुबह की शुरुआत करें। काम के दिन परिवार का संदेश और छुट्टी में पसंदीदा कॉन्सर्ट चुनें।"}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/omniwake.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/hi/omniwake/#app",
+  "name": "OmniWake",
+  "url": "https://velocitycraft.app/hi/omniwake/",
+  "description": "अपने Android फ़ोन पर सहेजे गए वीडियो के लिए जागें। पारिवारिक अभिवादन से लेकर पसंदीदा संगीत कार्यक्रम तक, प्रत्येक अलार्म के लिए एक अलग क्लिप चुनें।",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android",
+  "image": "https://velocitycraft.app/assets/icons/omniwake.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake"
+  ],
+  "inLanguage": "hi"
+}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0A0E1A;--bg2:#0f1426;--bg3:#161d35;
+  --fg:#e8eaf2;--fg2:#9aa0bc;--fg3:#5a6080;
+  --accent:#F5A623;--accent2:#f7bc5a;--accent-soft:rgba(245,166,35,.10);
+  --border:#1e2440;--card:#111828;--card-shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+  --radius:16px;--max-w:960px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg);color:var(--fg);line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── Hero ── */
+.hero{
+  padding:88px 0 72px;text-align:center;
+  background:radial-gradient(ellipse 80% 60% at 50% -10%, rgba(245,166,35,.12) 0%, transparent 70%);
+}
+.hero-badge{
+  display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:6px 14px;border-radius:20px;margin-bottom:24px;
+  border:1px solid rgba(245,166,35,.2);
+}
+.hero h1{
+  font-size:clamp(38px,6vw,60px);font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:16px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,20px);color:var(--fg2);
+  max-width:560px;margin:0 auto 40px;line-height:1.5;
+}
+.hero-cta{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-cta a{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:15px;font-weight:600;text-decoration:none;
+  padding:14px 28px;border-radius:12px;transition:all .2s ease;
+}
+.btn-primary{background:var(--accent);color:#0A0E1A}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 4px 20px rgba(245,166,35,.3)}
+.btn-secondary{background:var(--bg3);color:var(--fg);border:1px solid var(--border)}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.play-icon{width:20px;height:20px}
+
+.video-intro{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:40px;align-items:center;text-align:left}
+.video-screen{width:min(100%,248px);height:auto;justify-self:center;border-radius:24px;box-shadow:0 14px 46px #0005}
+.video-intro .hero-sub{margin:0 0 24px}
+.video-intro .hero-cta{justify-content:flex-start}
+.video-note{font-size:14px;line-height:1.6;margin:16px 0 0;color:var(--fg2);max-width:440px}
+@media(max-width:700px){
+  .video-intro{grid-template-columns:1fr;text-align:center;gap:26px}
+  .video-intro .hero-cta{justify-content:center}
+  .video-note,.video-intro .hero-sub{margin-inline:auto}
+  .video-screen{width:204px}
+}
+/* ── Alarm Visual ── */
+.alarm-visual-section{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.alarm-showcase{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+@media(max-width:680px){.alarm-showcase{grid-template-columns:1fr;gap:32px}}
+.alarm-demo{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:20px;overflow:hidden;
+}
+.alarm-item{
+  display:flex;align-items:center;gap:14px;
+  padding:12px 0;border-bottom:1px solid var(--border);
+}
+.alarm-item:last-child{border-bottom:none}
+.alarm-dot{
+  width:10px;height:10px;border-radius:50%;flex-shrink:0;
+}
+.dot-on{background:var(--accent);box-shadow:0 0 8px rgba(245,166,35,.5)}
+.dot-off{background:var(--fg3)}
+.alarm-time{font-size:22px;font-weight:700;letter-spacing:-.02em;min-width:72px}
+.alarm-time.off{color:var(--fg3)}
+.alarm-info{flex:1;min-width:0}
+.alarm-label{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.alarm-label.off{color:var(--fg3)}
+.alarm-schedule{font-size:11px;color:var(--fg3);margin-top:2px}
+.alarm-tag{
+  font-size:10px;font-weight:600;padding:2px 8px;border-radius:8px;
+  background:var(--accent-soft);color:var(--accent);white-space:nowrap;
+}
+
+/* ── Section ── */
+.section{padding:64px 0}
+.section-label{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:8px;
+}
+.section-title{
+  font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;
+}
+.section-desc{color:var(--fg2);max-width:520px;font-size:16px;line-height:1.6}
+.section-header{margin-bottom:40px}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:0 auto}
+
+/* ── Feature Grid ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .25s ease;
+}
+.feature-card:hover{box-shadow:var(--card-shadow);border-color:rgba(245,166,35,.2);transform:translateY(-2px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  background:var(--accent-soft);
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--fg2);line-height:1.5}
+
+/* ── Schedule Types ── */
+.schedule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.schedule-item{
+  text-align:center;padding:24px 16px;border-radius:var(--radius);
+  background:var(--card);border:1px solid var(--border);transition:all .2s ease;
+}
+.schedule-item:hover{border-color:var(--accent);background:var(--accent-soft)}
+.schedule-item .icon{font-size:28px;margin-bottom:8px}
+.schedule-item .label{font-size:13px;font-weight:600}
+.schedule-item .desc{font-size:12px;color:var(--fg3);margin-top:4px}
+
+/* ── Premium (Lifetime) ── */
+.pro-section{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.pro-card{
+  background:linear-gradient(135deg,rgba(245,166,35,.08) 0%,rgba(245,166,35,.03) 100%);
+  border:1px solid rgba(245,166,35,.2);border-radius:var(--radius);
+  padding:40px;text-align:center;
+}
+.pro-badge{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:5px 12px;border-radius:16px;margin-bottom:16px;
+  border:1px solid rgba(245,166,35,.3);
+}
+.pro-card h2{font-size:clamp(22px,3.5vw,28px);font-weight:800;margin-bottom:10px}
+.pro-card p{color:var(--fg2);margin-bottom:28px;font-size:15px;max-width:480px;margin-left:auto;margin-right:auto}
+.pro-apps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.pro-app-chip{
+  font-size:13px;font-weight:600;padding:8px 18px;border-radius:10px;
+  background:var(--bg3);border:1px solid var(--border);color:var(--fg2);
+}
+.pro-app-chip.active{background:var(--accent-soft);border-color:rgba(245,166,35,.3);color:var(--accent)}
+.pro-features{
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px;
+}
+.pro-feature{font-size:13px;color:var(--fg2);display:flex;align-items:center;gap:6px}
+.pro-feature::before{content:'✓';color:var(--accent);font-weight:700}
+
+/* ── Stats Bar ── */
+.stats{border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:24px;text-align:center;padding:40px 0;
+}
+.stat-num{font-size:clamp(28px,4vw,36px);font-weight:800;color:var(--accent)}
+.stat-label{font-size:13px;color:var(--fg3);margin-top:4px}
+
+/* ── CTA ── */
+.cta-section{text-align:center;padding:80px 0}
+.cta-section h2{
+  font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:12px;
+}
+.cta-section p{color:var(--fg2);margin-bottom:32px;font-size:16px}
+.cta-section .hero-cta{margin-bottom:24px}
+
+/* ── Footer ── */
+footer{
+  border-top:1px solid var(--border);padding:32px 0;text-align:center;
+  font-size:13px;color:var(--fg3);
+}
+footer a{color:var(--fg2);text-decoration:none;margin:0 12px}
+footer a:hover{color:var(--accent)}
+.footer-links{margin-bottom:12px}
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/">
@@ -28,19 +238,247 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="भाषा चुनें"><a href="/hi/">← सभी ऐप</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="भाषा चुनें"><a href="/hi/">← सभी ऐप</a>
 <details><summary aria-label="भाषा चुनें · हिन्दी">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-हिन्दी</summary><div class="vc-options"><a href="/omniwake/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/omniwake/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/omniwake/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/omniwake/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/omniwake/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/omniwake/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/omniwake/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/omniwake/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/omniwake/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/omniwake/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/omniwake/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/omniwake/" lang="hi" hreflang="hi" dir="auto" aria-current="page">हिन्दी</a><a href="/ar/omniwake/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product with-screen"><div><img class="app-icon" src="/assets/icons/omniwake.png" alt="" width="56" height="56">
-<h1>OmniWake<small>वीडियो अलार्म</small></h1>
-<p>फ़ोन के वीडियो से सुबह की शुरुआत करें। काम के दिन परिवार का संदेश और छुट्टी में पसंदीदा कॉन्सर्ट चुनें।</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" dir="ltr" aria-label="OmniWake · Google Play">Google Play</a></div>
-<h2>ऐसे आज़माएँ</h2><p>हर अलार्म के लिए अलग वीडियो चुनें। दौड़ने वाले दिन अपनी पिछली दौड़ पूरी करने का पल फिर देखें।</p><p>दिन या अंतराल तय करें और छुट्टी में एक अलार्म छोड़ दें। मुफ़्त प्लान में वीडियो अलार्म के लिए विज्ञापन देखकर मिले Spark चाहिए।</p><a class="guide" href="https://blog.divib.io/product-notes/hi/omniwake-video-alarm/">गाइड पढ़ें ↗</a></div><img class="screen" src="/assets/screens/omniwake-hi.webp" alt="OmniWake · वीडियो अलार्म"></main>
-<footer><a href="/omniwake/privacy/en.html" hreflang="en">Android · गोपनीयता (EN)</a>
-<a href="/omniwake/terms/en.html" hreflang="en">Android · शर्तें (EN)</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">संपर्क · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+हिन्दी</summary><div class="vc-options"><a href="/omniwake/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/omniwake/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/omniwake/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/omniwake/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/omniwake/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/omniwake/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/omniwake/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/omniwake/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/omniwake/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/omniwake/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/omniwake/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/omniwake/" lang="hi" hreflang="hi" dir="auto" aria-current="page">हिन्दी</a><a href="/ar/omniwake/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<!-- Hero -->
+<section class="hero">
+<div class="container video-intro">
+<div>
+  <div class="hero-badge">Android के लिए वीडियो अलार्म घड़ी</div>
+  <h1>OmniWake<br><span>अपने पसंदीदा वीडियो के साथ जागें</span></h1>
+  <p class="hero-sub">अपने परिवार को सुप्रभात कहते हुए एक वीडियो देखने के लिए जागें। अपनी सप्ताहांत दौड़ से पहले, उस क्षण को देखें जब आपने फिनिश लाइन पार की थी। प्रत्येक अलार्म के लिए अपने फ़ोन से एक अलग वीडियो चुनें।</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play
+    </a>
+  </div>
+  <p class="video-note">मुफ़्त योजना पर, वीडियो अलार्म पुरस्कृत विज्ञापनों के माध्यम से अर्जित Spark का उपयोग करते हैं।</p>
+</div>
+<img class="video-screen" src="/assets/omniwake-video-alarm.webp" alt="OmniWake का वीडियो अलार्म मेनू पिक वीडियो और स्क्रीन रिकॉर्डिंग विकल्पों के साथ">
+</div>
+</section>
+
+<!-- Alarm Visual -->
+<section class="section alarm-visual-section">
+<div class="container">
+  <div class="alarm-showcase">
+    <div>
+      <p class="section-label">अलार्म प्रबंधन</p>
+      <h2 class="section-title">आपके सभी अलार्म नियंत्रण में हैं</h2>
+      <p class="section-desc">फ़ोल्डर्स और टैग के साथ अपने अलार्म तुरंत ढूंढें। अलार्म को चालू या बंद करें, उसे स्नूज़ करें या कुछ टैप में उसका समय बदलें।</p>
+    </div>
+    <div class="alarm-demo" aria-hidden="true">
+      <div class="alarm-item">
+        <div class="alarm-dot dot-on"></div>
+        <div class="alarm-time">06:30</div>
+        <div class="alarm-info">
+          <div class="alarm-label">सुबह की कसरत</div>
+          <div class="alarm-schedule">सोम · बुध · शुक्र</div>
+        </div>
+        <div class="alarm-tag">जिम</div>
+      </div>
+      <div class="alarm-item">
+        <div class="alarm-dot dot-on"></div>
+        <div class="alarm-time">07:45</div>
+        <div class="alarm-info">
+          <div class="alarm-label">ऑफिस का काम</div>
+          <div class="alarm-schedule">कार्यदिवस</div>
+        </div>
+        <div class="alarm-tag">काम</div>
+      </div>
+      <div class="alarm-item">
+        <div class="alarm-dot dot-on"></div>
+        <div class="alarm-time">14:00</div>
+        <div class="alarm-info">
+          <div class="alarm-label">छोटी झपकी</div>
+          <div class="alarm-schedule">20 मिनट का टाइमर</div>
+        </div>
+        <div class="alarm-tag">झपकी</div>
+      </div>
+      <div class="alarm-item">
+        <div class="alarm-dot dot-off"></div>
+        <div class="alarm-time off">09:00</div>
+        <div class="alarm-info">
+          <div class="alarm-label off">सप्ताहांत में सोना</div>
+          <div class="alarm-schedule">शनि · रवि · बंद</div>
+        </div>
+        <div class="alarm-tag">घर</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Schedule Types -->
+<section class="section">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">शेड्यूलिंग</p>
+    <h2 class="section-title">अलार्म सेट करने के सात तरीके</h2>
+    <p class="section-desc">बदलती पारियों के लिए कार्यदिवस, विशिष्ट तिथियाँ या दोहराव वाला चक्र चुनें। अपने बाकी शेड्यूल में बदलाव किए बिना एक दिन की छुट्टी छोड़ दें।</p>
+  </div>
+  <div class="schedule-grid">
+    <div class="schedule-item">
+      <div class="icon">&#x1F552;</div>
+      <div class="label">एक बार</div>
+      <div class="desc">एकल दिनांक एवं समय</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F5D3;</div>
+      <div class="label">कार्यदिवस</div>
+      <div class="desc">कोई भी दिन चुनें</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F504;</div>
+      <div class="label">साइकिल</div>
+      <div class="desc">हर एन दिन</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F634;</div>
+      <div class="label">झपकी टाइमर</div>
+      <div class="desc">नींद की उलटी गिनती</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F4C5;</div>
+      <div class="label">कैलेंडर</div>
+      <div class="desc">विशिष्ट तिथियाँ</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x23F3;</div>
+      <div class="label">दिनांक सीमा</div>
+      <div class="desc">एक अवधि के दौरान</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F386;</div>
+      <div class="label">वार्षिक</div>
+      <div class="desc">वार्षिक कार्यक्रम</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Features Grid -->
+<section class="section" style="background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">विशेषताएं</p>
+    <h2 class="section-title">प्रत्येक नींद की दिनचर्या के लिए अलार्म</h2>
+    <p class="section-desc">शक्तिशाली उपकरण जो आपकी लय के अनुकूल होते हैं, इसके विपरीत नहीं।</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F3B5;</div>
+      <h3>कस्टम अलार्म ध्वनि</h3>
+      <p>अपनी खुद की अलार्म ध्वनि रिकॉर्ड करें, अंतर्निहित लाइब्रेरी से एक ध्वनि चुनें या अपने फोन पर चल रहे ऑडियो को रिकॉर्ड करें।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4C1;</div>
+      <h3>फ़ोल्डर और टैग</h3>
+      <p>अपने अलार्म को कार्य, व्यायाम या यात्रा जैसी गतिविधि के अनुसार व्यवस्थित करने के लिए फ़ोल्डर्स और टैग का उपयोग करें। सेकंडों में सही अलार्म ढूंढें।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x23F0;</div>
+      <h3>विश्वसनीय अलार्म</h3>
+      <p>बैटरी सेविंग मोड चालू होने पर भी OmniWake अलार्म काम करता है। जब आप अपने फ़ोन को पुनः आरंभ करते हैं, तो OmniWake स्वचालित रूप से आपके अलार्म को पुनर्स्थापित करता है।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F634;</div>
+      <h3>झपकी टाइमर</h3>
+      <p>झपकी लेने से पहले एक टाइमर सेट करें। टाइमर समाप्त होने पर OmniWake बजता है। आपको यह गणना करने की ज़रूरत नहीं है कि किस समय उठना है।</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4E6;</div>
+      <h3>बैकअप और पुनर्स्थापना</h3>
+      <p>अपने सभी अलार्म निर्यात करें और उन्हें किसी भी समय पुनर्स्थापित करें। अपना सेटअप खोए बिना फ़ोन स्विच करें.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F319;</div>
+      <h3>डार्क और फोकस्ड यूआई</h3>
+      <p>उच्च कंट्रास्ट और बड़े बटन स्क्रीन को रात में 3 बजे भी पढ़ने और उपयोग करने में आसान बनाते हैं।</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+<div class="container">
+  <div class="stats-grid">
+    <div>
+      <div class="stat-num">7</div>
+      <div class="stat-label">अनुसूची प्रकार</div>
+    </div>
+    <div>
+      <div class="stat-num">&#x221E;</div>
+      <div class="stat-label">कस्टम ध्वनियाँ (प्रो)</div>
+    </div>
+    <div>
+      <div class="stat-num">&#x221E;</div>
+      <div class="stat-label">अलार्म (प्रो)</div>
+    </div>
+    <div>
+      <div class="stat-num">1</div>
+      <div class="stat-label">एक बार खरीदें, हमेशा इस्तेमाल करें</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Premium (Lifetime, one-time) -->
+<section class="section pro-section">
+<div class="container">
+  <div class="pro-card">
+    <div class="pro-badge">OmniWake Lifetime</div>
+    <h2>उपयोग करने के लिए निःशुल्क. एक बार का उन्नयन.</h2>
+    <p>OmniWake मुफ़्त है. विज्ञापनों को हटाने और सभी प्रीमियम सुविधाओं को अनलॉक करने के लिए एक बार लाइफटाइम अपग्रेड खरीदें। कोई सदस्यता नहीं है.</p>
+    <div class="pro-features">
+      <div class="pro-feature">असीमित अलार्म</div>
+      <div class="pro-feature">कस्टम अलार्म बजता है</div>
+      <div class="pro-feature">उन्नत शेड्यूलिंग</div>
+      <div class="pro-feature">कोई विज्ञापन नहीं</div>
+      <div class="pro-feature">विश्वसनीय बैकअप और पुनर्स्थापना</div>
+    </div>
+    <div class="hero-cta">
+      <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">Google Play पर OmniWake प्राप्त करें</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+  <h2>कल कौन सा वीडियो आपको जगा देगा?</h2>
+  <p>डाउनलोड करने के लिए निःशुल्क. बुनियादी बातों से शुरुआत करें और जब भी आप तैयार हों तो अपग्रेड करें।</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play पर OmniWake प्राप्त करें
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- Footer -->
+<!--vc-lang--><aside class="vc-guide"><a href="https://blog.divib.io/product-notes/hi/omniwake-video-alarm/"><img loading="lazy" src="/assets/screens/omniwake-hi.webp" alt="OmniWake · वीडियो अलार्म"><span>OmniWake · गाइड पढ़ें ↗</span></a></aside><!--/vc-lang-->
+<footer>
+<div class="container">
+  <div class="footer-links">
+    <a href="/hi/">सभी Velocity Craft ऐप्स</a>
+    <a href="/omniwake/privacy/en.html">गोपनीयता नीति</a>
+    <a href="/omniwake/lifetime/">Android लाइफटाइम एक्सेस</a>
+    <a href="/omniwake/terms/en.html">सेवा की शर्तें</a>
+  </div>
+  <p>संपर्क करें: <a href="mailto:velocitycraft.app+support+omniwake@gmail.com">velocitycraft.app+support+omniwake@gmail.com</a></p>
+</div>
+</footer>
+
 </body>
 </html>

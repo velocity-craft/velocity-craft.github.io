@@ -1,19 +1,208 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="id" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Draftly · Catatan Markdown | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Draftly | Buat catatan di Markdown di Android, iPhone dan iPad</title>
 <link rel="canonical" href="https://velocitycraft.app/id/draftly/">
-<meta name="description" content="Tulis dalam Markdown, kelompokkan catatan per proyek, dan cari ide lewat kata kunci.">
-<meta property="og:title" content="Draftly · Catatan Markdown | Velocity Craft">
-<meta property="og:description" content="Tulis dalam Markdown, kelompokkan catatan per proyek, dan cari ide lewat kata kunci.">
+<meta name="description" content="Tulis catatan Markdown dan atur ke dalam folder di Android, iPhone, dan iPad. Impor dokumen dari File di iOS atau anotasi PDF rapat di Android.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Draftly | Buat catatan di Markdown di Android, iPhone dan iPad">
+<meta property="og:description" content="Tulis catatan Markdown dan atur ke dalam folder di Android, iPhone, dan iPad. Impor dokumen dari File di iOS atau anotasi PDF rapat di Android.">
 <meta property="og:url" content="https://velocitycraft.app/id/draftly/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Draftly", "url": "https://velocitycraft.app/id/draftly/", "inLanguage": "id", "operatingSystem": ["Android", "iOS", "iPadOS"], "downloadUrl": ["https://play.google.com/store/apps/details?id=com.draftly.app", "https://apps.apple.com/app/id6816679085?platform=iphone"], "image": "https://velocitycraft.app/assets/icons/draftly.png", "description": "Tulis dalam Markdown, kelompokkan catatan per proyek, dan cari ide lewat kata kunci."}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/draftly.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/id/draftly/#app",
+  "name": "Draftly",
+  "url": "https://velocitycraft.app/id/draftly/",
+  "description": "Tulis catatan Markdown dan atur ke dalam folder di Android, iPhone, dan iPad. Impor dokumen dari File di iOS atau anotasi PDF rapat di Android.",
+  "applicationCategory": "ProductivityApplication",
+  "operatingSystem": [
+    "Android",
+    "iOS",
+    "iPadOS"
+  ],
+  "image": "https://velocitycraft.app/assets/icons/draftly.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.draftly.app",
+    "https://apps.apple.com/app/id6816679085?platform=iphone"
+  ],
+  "inLanguage": "id"
+}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#ffffff;--bg2:#f8f9fa;--bg3:#f0f1f3;
+  --fg:#1a1a2e;--fg2:#4a4a5a;--fg3:#8a8a9a;
+  --accent:#4f6df5;--accent2:#7b8ff7;--accent-soft:rgba(79,109,245,.08);
+  --border:#e8e9ec;--card:#ffffff;--card-shadow:0 1px 3px rgba(0,0,0,.06),0 8px 24px rgba(0,0,0,.04);
+  --radius:16px;--max-w:960px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --bg:#0f0f17;--bg2:#16161f;--bg3:#1e1e2a;
+    --fg:#e4e4ec;--fg2:#a0a0b4;--fg3:#6a6a80;
+    --accent:#7b8ff7;--accent2:#9dacf9;--accent-soft:rgba(123,143,247,.1);
+    --border:#2a2a3a;--card:#1a1a26;--card-shadow:0 1px 3px rgba(0,0,0,.3),0 8px 24px rgba(0,0,0,.2);
+  }
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg);color:var(--fg);line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── Hero ── */
+.hero{
+  padding:80px 0 64px;text-align:center;
+  background:linear-gradient(180deg,var(--accent-soft) 0%,var(--bg) 100%);
+}
+.hero-badge{
+  display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:6px 14px;border-radius:20px;margin-bottom:24px;
+}
+.hero h1{
+  font-size:clamp(36px,6vw,56px);font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:16px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,20px);color:var(--fg2);
+  max-width:560px;margin:0 auto 36px;line-height:1.5;
+}
+.hero-cta{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-cta a{
+  display:inline-flex;align-items:center;justify-content:center;gap:8px;
+  font-size:15px;font-weight:600;text-decoration:none;
+  padding:14px 28px;border-radius:12px;transition:all .2s ease;
+}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px)}
+.btn-secondary{background:var(--bg3);color:var(--fg)}
+.btn-secondary:hover{background:var(--border);transform:translateY(-1px)}
+.play-icon{width:20px;height:20px}
+
+/* ── Section ── */
+.section{padding:64px 0}
+.section-label{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:8px;
+}
+.section-title{
+  font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;
+}
+.section-desc{color:var(--fg2);max-width:520px;font-size:16px;line-height:1.6}
+.section-header{margin-bottom:40px}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:0 auto}
+
+/* ── Feature Grid ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .25s ease;
+}
+.feature-card:hover{box-shadow:var(--card-shadow);transform:translateY(-2px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  background:var(--accent-soft);
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--fg2);line-height:1.5}
+
+/* ── Editor Showcase ── */
+.editor-section{background:var(--bg2)}
+.editor-showcase{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+@media(max-width:680px){.editor-showcase{grid-template-columns:1fr;gap:32px}}
+.editor-demo{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:24px;font-family:'SF Mono',Menlo,Monaco,'Courier New',monospace;
+  font-size:13px;line-height:1.8;overflow:hidden;
+}
+.editor-demo .line{display:flex;gap:8px;white-space:nowrap;overflow:hidden}
+.ed-marker{color:var(--fg3);opacity:.5}
+.ed-h1{font-size:18px;font-weight:700}
+.ed-bold{font-weight:700}
+.ed-italic{font-style:italic}
+.ed-strike{text-decoration:line-through;color:var(--fg3)}
+.ed-color{color:#E53935}
+.ed-check{color:var(--accent)}
+.ed-checked{text-decoration:line-through;color:var(--fg3)}
+.ed-link{color:var(--accent);text-decoration:underline}
+.ed-code{background:var(--bg3);padding:2px 6px;border-radius:4px;font-size:12px}
+.ed-reminder{
+  display:inline-flex;align-items:center;gap:4px;
+  background:var(--accent-soft);padding:2px 8px;border-radius:8px;font-size:12px;
+  font-family:-apple-system,sans-serif;color:var(--accent);
+}
+.syntax-list{list-style:none;display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.syntax-list li{
+  font-size:12px;padding:4px 10px;border-radius:6px;
+  background:var(--bg3);color:var(--fg2);font-weight:500;
+}
+
+/* ── Capture Ways ── */
+.capture-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px}
+.capture-item{
+  text-align:center;padding:24px 16px;border-radius:var(--radius);
+  background:var(--card);border:1px solid var(--border);transition:all .2s ease;
+}
+.capture-item:hover{border-color:var(--accent);background:var(--accent-soft)}
+.capture-item .icon{font-size:28px;margin-bottom:8px}
+.capture-item .label{font-size:13px;font-weight:600}
+.capture-item .desc{font-size:12px;color:var(--fg3);margin-top:4px}
+
+/* ── Stats Bar ── */
+.stats{
+  background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border);
+}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:24px;text-align:center;padding:40px 0;
+}
+.stat-num{font-size:clamp(28px,4vw,36px);font-weight:800;color:var(--accent)}
+.stat-label{font-size:13px;color:var(--fg3);margin-top:4px}
+
+/* ── CTA ── */
+.cta-section{text-align:center;padding:80px 0}
+.cta-section h2{
+  font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:12px;
+}
+.cta-section p{color:var(--fg2);margin-bottom:32px;font-size:16px}
+.cta-section .hero-cta{margin-bottom:24px}
+
+/* ── Footer ── */
+footer{
+  border-top:1px solid var(--border);padding:32px 0;text-align:center;
+  font-size:13px;color:var(--fg3);
+}
+footer a{color:var(--fg2);text-decoration:none;margin:0 12px}
+footer a:hover{color:var(--accent)}
+.footer-links{margin-bottom:12px}
+
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/">
@@ -28,20 +217,227 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="Pilih bahasa"><a href="/id/">← Semua aplikasi</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="Pilih bahasa"><a href="/id/">← Semua aplikasi</a>
 <details><summary aria-label="Pilih bahasa · Bahasa Indonesia">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-Bahasa Indonesia</summary><div class="vc-options"><a href="/draftly/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/draftly/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/draftly/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/draftly/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/draftly/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/draftly/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/draftly/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/draftly/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/draftly/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/draftly/" lang="id" hreflang="id" dir="auto" aria-current="page">Bahasa Indonesia</a><a href="/vi/draftly/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/draftly/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/draftly/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product"><div><img class="app-icon" src="/assets/icons/draftly.png" alt="" width="56" height="56">
-<h1>Draftly<small>Catatan Markdown</small></h1>
-<p>Tulis dalam Markdown, kelompokkan catatan per proyek, dan cari ide lewat kata kunci.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=com.draftly.app" dir="ltr" aria-label="Draftly · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6816679085?platform=iphone" dir="ltr" aria-label="Draftly · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a></div>
-<h2>Coba cara ini</h2><p>Buat catatan bertanggal untuk setiap rapat. Pisahkan keputusan dengan judul dan catat tindak lanjut dalam daftar tugas.</p><p>Cari nama klien sebelum pertemuan berikutnya untuk melanjutkan pembahasan.</p></div></main>
-<footer><a href="/draftly/privacy/en.html" hreflang="en">Android · Privasi (EN)</a>
-<a href="/draftly/terms/en.html" hreflang="en">Android · Ketentuan (EN)</a>
-<a href="/draftly/apple/privacy/en.html" hreflang="en">Apple · Privasi (EN)</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">Kontak · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+Bahasa Indonesia</summary><div class="vc-options"><a href="/draftly/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/draftly/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/draftly/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/draftly/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/draftly/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/draftly/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/draftly/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/draftly/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/draftly/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/draftly/" lang="id" hreflang="id" dir="auto" aria-current="page">Bahasa Indonesia</a><a href="/vi/draftly/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/draftly/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/draftly/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<!-- Hero -->
+<section class="hero">
+<div class="container">
+  <div class="hero-badge">Android &middot; iPhone &middot; iPad</div>
+  <h1>Draftly<br><span>Tulis dan atur catatan Markdown</span></h1>
+  <p class="hero-sub">Simpan catatan rapat dan draf panjang dalam folder. Temukan nanti dengan pencarian. Di iPhone dan iPad, ​​impor setiap dokumen dari aplikasi Files sebagai catatan terpisah. Di Android, simpan foto dan file PDF yang diberi anotasi dengan catatan Anda.</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=com.draftly.app" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play
+    </a>
+    <a href="https://apps.apple.com/app/id6816679085?platform=iphone" class="btn-primary">App Store untuk iPhone dan iPad</a>
+  </div>
+</div>
+</section>
+
+<!-- Editor Showcase -->
+<section class="section editor-section">
+<div class="container">
+  <div class="editor-showcase">
+    <div>
+      <p class="section-label">Editor Android</p>
+      <h2 class="section-title">Editor Markdown Waktu Nyata</h2>
+      <p class="section-desc">Judul, teks tebal dan miring, warna, daftar periksa, tautan, dan pengingat muncul saat Anda mengetik. Anda dapat melihat pemformatan tanpa beralih ke mode pratinjau.</p>
+      <ul class="syntax-list">
+        <li># Judul</li>
+        <li>**Teks tebal**</li>
+        <li>*Teks miring*</li>
+        <li>__Garis bawahi__</li>
+        <li>~~Dicoret~~</li>
+        <li>`Kode`</li>
+        <li>8 Warna</li>
+        <li>- [ ] Daftar periksa</li>
+        <li>[hyperlink](url)</li>
+        <li>@@Pengingat</li>
+        <li>&gt; Kutipan</li>
+        <li>1. Daftar</li>
+      </ul>
+    </div>
+    <div class="editor-demo" aria-hidden="true">
+      <div class="line"><span class="ed-marker">#</span> <span class="ed-h1">Catatan Rapat</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">**</span><span class="ed-bold">Permulaan proyek</span><span class="ed-marker">**</span> dengan tim desain</div>
+      <div class="line"><span class="ed-marker">*</span><span class="ed-italic">Fokus pada pendekatan yang mengutamakan seluler</span><span class="ed-marker">*</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">- [x]</span> <span class="ed-checked">Tinjau wireframe</span></div>
+      <div class="line"><span class="ed-marker">- [ ]</span> <span class="ed-check">Perbarui token warna</span></div>
+      <div class="line"><span class="ed-marker">- [ ]</span> <span class="ed-check">Bagikan tautan prototipe</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">{color:red}</span><span class="ed-color">Batas waktu: Jumat</span><span class="ed-marker">{/}</span></div>
+      <div class="line"><span class="ed-reminder">@@2026-04-10 14:00</span></div>
+      <div class="line">&nbsp;</div>
+      <div class="line"><span class="ed-marker">`</span><span class="ed-code">MainScreen.kt</span><span class="ed-marker">`</span> membutuhkan pemfaktoran ulang</div>
+      <div class="line">Referensi: <span class="ed-marker">[</span><span class="ed-link">Dok Desain</span><span class="ed-marker">](url)</span></div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Features Grid -->
+<section class="section">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">Fitur Android</p>
+    <h2 class="section-title">Atur catatan, foto, dan PDF</h2>
+    <p class="section-desc">Gunakan folder untuk proyek, tandai halaman dalam PDF panjang, dan simpan templat untuk catatan yang sering Anda tulis.</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4CB;</div>
+      <h3>Template Cerdas</h3>
+      <p>Templat secara otomatis memasukkan tanggal, waktu dan teks dari clipboard. Mereka juga dapat meminta informasi dari Anda. Beberapa versi seluler juga mengisi nama lokasi.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x26A1;</div>
+      <h3>Cuplikan teks</h3>
+      <p>Sematkan alamat, tanda tangan, dan frasa lain yang sering digunakan ke bilah alat editor. Masukkan dengan satu ketukan.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F5BC;</div>
+      <h3>Catatan Gambar</h3>
+      <p>Tambahkan gambar ke catatan Anda dan tulis komentar di Markdown. Buka gambar dalam layar penuh. Cubit untuk memperbesar atau geser untuk menutupnya.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x23F0;</div>
+      <h3>Pengingat Sebaris</h3>
+      <p>Ketik @@ di catatan untuk menyetel pengingat. Pengingat muncul sebagai label kecil di dalam catatan. Anda bisa tetap menggunakan aplikasi yang sama.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4C1;</div>
+      <h3>Folder &amp; Tag</h3>
+      <p>Gunakan folder, subfolder, dan tag. Tandai catatan sebagai favorit, sematkan, arsipkan, atau pindahkan ke sampah. Sesuaikan sidebar agar sesuai dengan cara Anda bekerja.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x2744;</div>
+      <h3>Penyimpanan arsip</h3>
+      <p>Pindahkan catatan lama ke ruang penyimpanan terpisah agar ruang kerja aktif Anda tetap cepat dan ringan. Akses kapan saja dengan buka kunci biometrik.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x2601;</div>
+      <h3>Cadangkan dan ekspor</h3>
+      <p>Draftly Lifetime menyertakan alat ekspor dan cadangan ke akun Dropbox Anda sendiri.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F50D;</div>
+      <h3>Fokus &amp; Temukan</h3>
+      <p>Minimalkan gangguan dengan Mode Fokus. Temukan dan ganti teks di seluruh dokumen panjang dengan Temukan &amp; Ganti.</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4E4;</div>
+      <h3>Ekspor Di Mana Saja</h3>
+      <p>Bagikan pekerjaan Anda sebagai Markdown, PDF, atau teks biasa. Catatan Anda, format Anda, pilihan Anda.</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Quick Capture -->
+<section class="section" style="background:var(--bg2)">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">Pengambilan catatan cepat</p>
+    <h2 class="section-title">Tangkap Ide Saat Terjadi</h2>
+    <p class="section-desc">Mulai catatan di Android menggunakan pintasan, suara Anda, atau templat.</p>
+  </div>
+  <div class="capture-grid">
+    <div class="capture-item">
+      <div class="icon">&#x1F4F2;</div>
+      <div class="label">Bagikan Menu</div>
+      <div class="desc">Dari aplikasi apa pun</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F3F7;</div>
+      <div class="label">Widget</div>
+      <div class="desc">Layar beranda</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x2699;</div>
+      <div class="label">Ubin pengaturan cepat</div>
+      <div class="desc">Panel pengaturan</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F514;</div>
+      <div class="label">Pemberitahuan</div>
+      <div class="desc">Jalan pintas yang terus-menerus</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F399;</div>
+      <div class="label">Suara</div>
+      <div class="desc">Pidato ke teks</div>
+    </div>
+    <div class="capture-item">
+      <div class="icon">&#x1F4CB;</div>
+      <div class="label">Templat</div>
+      <div class="desc">Mulai dengan satu ketukan</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Stats -->
+<section class="stats" aria-label="Draftly untuk Android">
+<div class="container">
+  <div class="stats-grid">
+    <div>
+      <div class="stat-num">76</div>
+      <div class="stat-label">Bahasa di Android</div>
+    </div>
+    <div>
+      <div class="stat-num">12+</div>
+      <div class="stat-label">Sintaks Markdown</div>
+    </div>
+    <div>
+      <div class="stat-num">9</div>
+      <div class="stat-label">Variabel Cerdas</div>
+    </div>
+    <div>
+      <div class="stat-num">6</div>
+      <div class="stat-label">Cara memulai catatan</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+  <h2>Mulai Menulis. Tetap Fokus.</h2>
+  <p>Aplikasi ini gratis dan tidak memerlukan akun. Catatan Anda tetap ada di perangkat kecuali Anda memilih untuk memindahkannya.</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=com.draftly.app" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Dapatkan Draftly di Google Play
+    </a>
+    <a href="https://apps.apple.com/app/id6816679085?platform=iphone" class="btn-primary">Dapatkan Draftly untuk iPhone atau iPad</a>
+  </div>
+</div>
+</section>
+
+<!-- Footer -->
+<footer>
+<div class="container">
+  <div class="footer-links">
+    <a href="/id/">Semua aplikasi Velocity Craft</a>
+    <a href="/draftly/privacy/en.html">Android Privasi</a>
+    <a href="/draftly/ios/support/en.html">Dukungan iPhone &amp; iPad</a>
+    <a href="/draftly/apple/privacy/en.html">iPhone, iPad &amp; Mac Privasi</a>
+    <a href="/draftly/lifetime/">Android Akses seumur hidup</a>
+    <a href="/draftly/terms/en.html">Ketentuan Layanan</a>
+  </div>
+  <p>Hubungi: <a href="mailto:velocitycraft.app+support+draftly@gmail.com">velocitycraft.app+support+draftly@gmail.com</a></p>
+</div>
+</footer>
+
 </body>
 </html>

@@ -50,3 +50,34 @@ for app in ['',*APPS]:
         for obj in re.findall(r'<script type="application/ld\+json">(.*?)</script>',raw,re.S):
             assert json.loads(obj)['url']==url
 print('Verified',len(TEXT)*(len(APPS)+1),'catalog pages and',len(sitemap),'sitemap URLs')
+
+# Compare against the hand-authored page, including inline demos and auxiliary links.
+from product_pages import BOOKS, messages, metadata
+from catalog import render, GUIDES
+
+required = set().union(*(messages(app) for app in APPS))
+for lang in TEXT:
+    if lang!='en':
+        book=json.loads((BOOKS/f'{lang}.json').read_text())
+        assert set(book)==required, (lang,required-set(book),set(book)-required)
+        for src,target in book.items():
+            assert target.strip() and (len(src)<18 or src!=target), (lang,src)
+            for token in re.findall(r'Draftly|Andante|OmniWake|Inscape|Klave|Jeter|Google Play|App Store|Android|iPhone|iPad|Dropbox|Spark|Mac|@@|60|30|70|76',src):
+                assert token in target,(lang,token,src)
+    for app in APPS:
+        path=ROOT/route(lang,app).lstrip('/')/'index.html'
+        raw=path.read_text()
+        assert raw==render(lang,app,path), ('stale',path)
+        base=Tags((ROOT/app/'index.html').read_text())
+        page=Tags(raw)
+        shape=lambda doc: [(tag,a.get('class')) for tag,a in doc.tags]
+        assert shape(base)==shape(page),('structure',path)
+        images=lambda doc:[a['src'] for a in doc.find('img') if not a['src'].startswith('/assets/screens/')]
+        assert images(base)==images(page),('images',path)
+        if app in GUIDES:
+            assert 'vc-guide' in raw
+        meta={a.get('property'):a.get('content') for a in page.find('meta')}
+        assert metadata(raw)==[meta['og:title'],meta['og:description']],path
+        assert meta['og:url']==ORIGIN+route(lang,app),path
+        assert len(page.find('img'))==len(base.find('img')),path
+print('Full product structure, images, metadata and',len(required),'translated strings verified for all locales')

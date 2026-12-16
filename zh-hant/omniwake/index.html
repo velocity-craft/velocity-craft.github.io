@@ -1,19 +1,229 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="zh-Hant" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>OmniWake · 影片鬧鐘 | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OmniWake | Android 影片鬧鐘</title>
 <link rel="canonical" href="https://velocitycraft.app/zh-hant/omniwake/">
-<meta name="description" content="用手機裡的影片叫醒自己。平日聽家人道早安，週末重溫喜歡的演唱會。">
-<meta property="og:title" content="OmniWake · 影片鬧鐘 | Velocity Craft">
-<meta property="og:description" content="用手機裡的影片叫醒自己。平日聽家人道早安，週末重溫喜歡的演唱會。">
+<meta name="description" content="喚醒 Android 手機上儲存的影片。為每個鬧鐘選擇不同的剪輯，從家庭問候到最喜歡的音樂會時刻。">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="OmniWake | Android 影片鬧鐘">
+<meta property="og:description" content="喚醒 Android 手機上儲存的影片。為每個鬧鐘選擇不同的剪輯，從家庭問候到最喜歡的音樂會時刻。">
 <meta property="og:url" content="https://velocitycraft.app/zh-hant/omniwake/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "OmniWake", "url": "https://velocitycraft.app/zh-hant/omniwake/", "inLanguage": "zh-Hant", "operatingSystem": ["Android"], "downloadUrl": ["https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake"], "image": "https://velocitycraft.app/assets/icons/omniwake.png", "description": "用手機裡的影片叫醒自己。平日聽家人道早安，週末重溫喜歡的演唱會。"}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/omniwake.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/zh-hant/omniwake/#app",
+  "name": "OmniWake",
+  "url": "https://velocitycraft.app/zh-hant/omniwake/",
+  "description": "喚醒 Android 手機上儲存的影片。為每個鬧鐘選擇不同的剪輯，從家庭問候到最喜歡的音樂會時刻。",
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android",
+  "image": "https://velocitycraft.app/assets/icons/omniwake.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake"
+  ],
+  "inLanguage": "zh-Hant"
+}</script>
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --bg:#0A0E1A;--bg2:#0f1426;--bg3:#161d35;
+  --fg:#e8eaf2;--fg2:#9aa0bc;--fg3:#5a6080;
+  --accent:#F5A623;--accent2:#f7bc5a;--accent-soft:rgba(245,166,35,.10);
+  --border:#1e2440;--card:#111828;--card-shadow:0 1px 3px rgba(0,0,0,.4),0 8px 24px rgba(0,0,0,.3);
+  --radius:16px;--max-w:960px;
+}
+html{scroll-behavior:smooth}
+body{
+  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
+  background:var(--bg);color:var(--fg);line-height:1.6;
+  -webkit-font-smoothing:antialiased;
+}
+
+/* ── Layout ── */
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+
+/* ── Hero ── */
+.hero{
+  padding:88px 0 72px;text-align:center;
+  background:radial-gradient(ellipse 80% 60% at 50% -10%, rgba(245,166,35,.12) 0%, transparent 70%);
+}
+.hero-badge{
+  display:inline-block;font-size:12px;font-weight:600;letter-spacing:.5px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:6px 14px;border-radius:20px;margin-bottom:24px;
+  border:1px solid rgba(245,166,35,.2);
+}
+.hero h1{
+  font-size:clamp(38px,6vw,60px);font-weight:800;letter-spacing:-.02em;
+  line-height:1.1;margin-bottom:16px;
+}
+.hero h1 span{
+  background:linear-gradient(135deg,var(--accent),var(--accent2));
+  -webkit-background-clip:text;-webkit-text-fill-color:transparent;
+  background-clip:text;
+}
+.hero-sub{
+  font-size:clamp(16px,2.5vw,20px);color:var(--fg2);
+  max-width:560px;margin:0 auto 40px;line-height:1.5;
+}
+.hero-cta{display:flex;gap:12px;justify-content:center;align-items:center;flex-wrap:wrap}
+.hero-cta a{
+  display:inline-flex;align-items:center;gap:8px;
+  font-size:15px;font-weight:600;text-decoration:none;
+  padding:14px 28px;border-radius:12px;transition:all .2s ease;
+}
+.btn-primary{background:var(--accent);color:#0A0E1A}
+.btn-primary:hover{background:var(--accent2);transform:translateY(-1px);box-shadow:0 4px 20px rgba(245,166,35,.3)}
+.btn-secondary{background:var(--bg3);color:var(--fg);border:1px solid var(--border)}
+.btn-secondary:hover{border-color:var(--accent);color:var(--accent);transform:translateY(-1px)}
+.play-icon{width:20px;height:20px}
+
+.video-intro{display:grid;grid-template-columns:minmax(0,1fr) 32%;gap:40px;align-items:center;text-align:left}
+.video-screen{width:min(100%,248px);height:auto;justify-self:center;border-radius:24px;box-shadow:0 14px 46px #0005}
+.video-intro .hero-sub{margin:0 0 24px}
+.video-intro .hero-cta{justify-content:flex-start}
+.video-note{font-size:14px;line-height:1.6;margin:16px 0 0;color:var(--fg2);max-width:440px}
+@media(max-width:700px){
+  .video-intro{grid-template-columns:1fr;text-align:center;gap:26px}
+  .video-intro .hero-cta{justify-content:center}
+  .video-note,.video-intro .hero-sub{margin-inline:auto}
+  .video-screen{width:204px}
+}
+/* ── Alarm Visual ── */
+.alarm-visual-section{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.alarm-showcase{
+  display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:center;
+}
+@media(max-width:680px){.alarm-showcase{grid-template-columns:1fr;gap:32px}}
+.alarm-demo{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:20px;overflow:hidden;
+}
+.alarm-item{
+  display:flex;align-items:center;gap:14px;
+  padding:12px 0;border-bottom:1px solid var(--border);
+}
+.alarm-item:last-child{border-bottom:none}
+.alarm-dot{
+  width:10px;height:10px;border-radius:50%;flex-shrink:0;
+}
+.dot-on{background:var(--accent);box-shadow:0 0 8px rgba(245,166,35,.5)}
+.dot-off{background:var(--fg3)}
+.alarm-time{font-size:22px;font-weight:700;letter-spacing:-.02em;min-width:72px}
+.alarm-time.off{color:var(--fg3)}
+.alarm-info{flex:1;min-width:0}
+.alarm-label{font-size:13px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.alarm-label.off{color:var(--fg3)}
+.alarm-schedule{font-size:11px;color:var(--fg3);margin-top:2px}
+.alarm-tag{
+  font-size:10px;font-weight:600;padding:2px 8px;border-radius:8px;
+  background:var(--accent-soft);color:var(--accent);white-space:nowrap;
+}
+
+/* ── Section ── */
+.section{padding:64px 0}
+.section-label{
+  font-size:12px;font-weight:700;letter-spacing:1px;text-transform:uppercase;
+  color:var(--accent);margin-bottom:8px;
+}
+.section-title{
+  font-size:clamp(24px,4vw,32px);font-weight:700;letter-spacing:-.01em;margin-bottom:12px;
+}
+.section-desc{color:var(--fg2);max-width:520px;font-size:16px;line-height:1.6}
+.section-header{margin-bottom:40px}
+.section-header.center{text-align:center}
+.section-header.center .section-desc{margin:0 auto}
+
+/* ── Feature Grid ── */
+.features-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.feature-card{
+  background:var(--card);border:1px solid var(--border);border-radius:var(--radius);
+  padding:28px;transition:all .25s ease;
+}
+.feature-card:hover{box-shadow:var(--card-shadow);border-color:rgba(245,166,35,.2);transform:translateY(-2px)}
+.feature-icon{
+  width:44px;height:44px;border-radius:12px;
+  display:flex;align-items:center;justify-content:center;
+  font-size:22px;margin-bottom:16px;
+  background:var(--accent-soft);
+}
+.feature-card h3{font-size:16px;font-weight:700;margin-bottom:6px}
+.feature-card p{font-size:14px;color:var(--fg2);line-height:1.5}
+
+/* ── Schedule Types ── */
+.schedule-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));gap:12px}
+.schedule-item{
+  text-align:center;padding:24px 16px;border-radius:var(--radius);
+  background:var(--card);border:1px solid var(--border);transition:all .2s ease;
+}
+.schedule-item:hover{border-color:var(--accent);background:var(--accent-soft)}
+.schedule-item .icon{font-size:28px;margin-bottom:8px}
+.schedule-item .label{font-size:13px;font-weight:600}
+.schedule-item .desc{font-size:12px;color:var(--fg3);margin-top:4px}
+
+/* ── Premium (Lifetime) ── */
+.pro-section{background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.pro-card{
+  background:linear-gradient(135deg,rgba(245,166,35,.08) 0%,rgba(245,166,35,.03) 100%);
+  border:1px solid rgba(245,166,35,.2);border-radius:var(--radius);
+  padding:40px;text-align:center;
+}
+.pro-badge{
+  display:inline-block;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;
+  color:var(--accent);background:var(--accent-soft);
+  padding:5px 12px;border-radius:16px;margin-bottom:16px;
+  border:1px solid rgba(245,166,35,.3);
+}
+.pro-card h2{font-size:clamp(22px,3.5vw,28px);font-weight:800;margin-bottom:10px}
+.pro-card p{color:var(--fg2);margin-bottom:28px;font-size:15px;max-width:480px;margin-left:auto;margin-right:auto}
+.pro-apps{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-bottom:28px}
+.pro-app-chip{
+  font-size:13px;font-weight:600;padding:8px 18px;border-radius:10px;
+  background:var(--bg3);border:1px solid var(--border);color:var(--fg2);
+}
+.pro-app-chip.active{background:var(--accent-soft);border-color:rgba(245,166,35,.3);color:var(--accent)}
+.pro-features{
+  display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:28px;
+}
+.pro-feature{font-size:13px;color:var(--fg2);display:flex;align-items:center;gap:6px}
+.pro-feature::before{content:'✓';color:var(--accent);font-weight:700}
+
+/* ── Stats Bar ── */
+.stats{border-top:1px solid var(--border);border-bottom:1px solid var(--border)}
+.stats-grid{
+  display:grid;grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+  gap:24px;text-align:center;padding:40px 0;
+}
+.stat-num{font-size:clamp(28px,4vw,36px);font-weight:800;color:var(--accent)}
+.stat-label{font-size:13px;color:var(--fg3);margin-top:4px}
+
+/* ── CTA ── */
+.cta-section{text-align:center;padding:80px 0}
+.cta-section h2{
+  font-size:clamp(24px,4vw,36px);font-weight:800;margin-bottom:12px;
+}
+.cta-section p{color:var(--fg2);margin-bottom:32px;font-size:16px}
+.cta-section .hero-cta{margin-bottom:24px}
+
+/* ── Footer ── */
+footer{
+  border-top:1px solid var(--border);padding:32px 0;text-align:center;
+  font-size:13px;color:var(--fg3);
+}
+footer a{color:var(--fg2);text-decoration:none;margin:0 12px}
+footer a:hover{color:var(--accent)}
+.footer-links{margin-bottom:12px}
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/">
@@ -28,19 +238,247 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="選擇語言"><a href="/zh-hant/">← 全部 App</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="選擇語言"><a href="/zh-hant/">← 全部 App</a>
 <details><summary aria-label="選擇語言 · 繁體中文">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-繁體中文</summary><div class="vc-options"><a href="/omniwake/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/omniwake/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/omniwake/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/omniwake/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/omniwake/" lang="zh-Hant" hreflang="zh-Hant" dir="auto" aria-current="page">繁體中文</a><a href="/es/omniwake/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/omniwake/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/omniwake/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/omniwake/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/omniwake/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/omniwake/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/omniwake/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/omniwake/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product with-screen"><div><img class="app-icon" src="/assets/icons/omniwake.png" alt="" width="56" height="56">
-<h1>OmniWake<small>影片鬧鐘</small></h1>
-<p>用手機裡的影片叫醒自己。平日聽家人道早安，週末重溫喜歡的演唱會。</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" dir="ltr" aria-label="OmniWake · Google Play">Google Play</a></div>
-<h2>試試這樣用</h2><p>為每個鬧鐘選擇不同的影片。晨跑那天，試試播放自己衝過終點的畫面。</p><p>按星期或間隔重複，休假時只跳過下一次。免費版影片鬧鐘須透過獎勵廣告取得 Spark。</p><a class="guide" href="https://blog.divib.io/product-notes/zh-Hant/omniwake-video-alarm/">查看使用指南 ↗</a></div><img class="screen" src="/assets/screens/omniwake-zh-hant.webp" alt="OmniWake · 影片鬧鐘"></main>
-<footer><a href="/omniwake/privacy/zh.html" hreflang="zh">Android · 隱私權政策</a>
-<a href="/omniwake/terms/zh.html" hreflang="zh">Android · 使用條款</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">聯絡我們 · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+繁體中文</summary><div class="vc-options"><a href="/omniwake/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/omniwake/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/omniwake/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/omniwake/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/omniwake/" lang="zh-Hant" hreflang="zh-Hant" dir="auto" aria-current="page">繁體中文</a><a href="/es/omniwake/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/omniwake/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/omniwake/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/omniwake/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/omniwake/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/omniwake/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/omniwake/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/omniwake/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<!-- Hero -->
+<section class="hero">
+<div class="container video-intro">
+<div>
+  <div class="hero-badge">Android 影片鬧鐘</div>
+  <h1>OmniWake<br><span>讓喜歡的影片叫醒你</span></h1>
+  <p class="hero-sub">醒來後觀看家人說早安的影片。在週末跑步之前，觀看衝過終點線的那一刻。為每個鬧鐘從手機中選擇不同的影片。</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      Google Play
+    </a>
+  </div>
+  <p class="video-note">免費版的影片鬧鐘會使用 Spark，觀看獎勵廣告即可獲得 Spark。</p>
+</div>
+<img class="video-screen" src="/assets/omniwake-video-alarm.webp" alt="OmniWake 的影片鬧鐘選單，帶有選擇影片和螢幕錄製選項">
+</div>
+</section>
+
+<!-- Alarm Visual -->
+<section class="section alarm-visual-section">
+<div class="container">
+  <div class="alarm-showcase">
+    <div>
+      <p class="section-label">鬧鐘管理</p>
+      <h2 class="section-title">您的所有鬧鐘盡在掌控</h2>
+      <p class="section-desc">使用資料夾和標籤快速找到您的鬧鐘。只需輕按幾下即可打開或關閉鬧鐘、暫停鬧鐘或更改鬧鐘時間。</p>
+    </div>
+    <div class="alarm-demo" aria-hidden="true">
+      <div class="alarm-item">
+        <div class="alarm-dot dot-on"></div>
+        <div class="alarm-time">06:30</div>
+        <div class="alarm-info">
+          <div class="alarm-label">晨間鍛鍊</div>
+          <div class="alarm-schedule">週一·週三·週五</div>
+        </div>
+        <div class="alarm-tag">健身房</div>
+      </div>
+      <div class="alarm-item">
+        <div class="alarm-dot dot-on"></div>
+        <div class="alarm-time">07:45</div>
+        <div class="alarm-info">
+          <div class="alarm-label">辦公室工作</div>
+          <div class="alarm-schedule">平日</div>
+        </div>
+        <div class="alarm-tag">工作</div>
+      </div>
+      <div class="alarm-item">
+        <div class="alarm-dot dot-on"></div>
+        <div class="alarm-time">14:00</div>
+        <div class="alarm-info">
+          <div class="alarm-label">短暫的午睡</div>
+          <div class="alarm-schedule">20分鐘計時器</div>
+        </div>
+        <div class="alarm-tag">午睡</div>
+      </div>
+      <div class="alarm-item">
+        <div class="alarm-dot dot-off"></div>
+        <div class="alarm-time off">09:00</div>
+        <div class="alarm-info">
+          <div class="alarm-label off">週末睡懶覺</div>
+          <div class="alarm-schedule">週六 · 週日 · 已關閉</div>
+        </div>
+        <div class="alarm-tag">首頁</div>
+      </div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Schedule Types -->
+<section class="section">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">調度</p>
+    <h2 class="section-title">設定鬧鐘的七種方法</h2>
+    <p class="section-desc">選擇工作日、特定日期或輪班重複週期。跳過一天休息而不改變其餘的日程安排。</p>
+  </div>
+  <div class="schedule-grid">
+    <div class="schedule-item">
+      <div class="icon">&#x1F552;</div>
+      <div class="label">一次性</div>
+      <div class="desc">單一日期和時間</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F5D3;</div>
+      <div class="label">平日</div>
+      <div class="desc">選擇任何日期</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F504;</div>
+      <div class="label">循環</div>
+      <div class="desc">每N天</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F634;</div>
+      <div class="label">午睡定時器</div>
+      <div class="desc">睡眠倒數計時</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F4C5;</div>
+      <div class="label">日曆</div>
+      <div class="desc">具體日期</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x23F3;</div>
+      <div class="label">日期範圍</div>
+      <div class="desc">一段時期內</div>
+    </div>
+    <div class="schedule-item">
+      <div class="icon">&#x1F386;</div>
+      <div class="label">每年</div>
+      <div class="desc">年度活動</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Features Grid -->
+<section class="section" style="background:var(--bg2);border-top:1px solid var(--border);border-bottom:1px solid var(--border)">
+<div class="container">
+  <div class="section-header center">
+    <p class="section-label">特點</p>
+    <h2 class="section-title">每個睡眠程序都有鬧鐘</h2>
+    <p class="section-desc">強大的工具可以適應您的節奏，而不是相反。</p>
+  </div>
+  <div class="features-grid">
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F3B5;</div>
+      <h3>自訂鬧鐘聲音</h3>
+      <p>錄下自己的鬧鈴聲、從內建音效庫挑選，或錄製手機正在播放的聲音。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4C1;</div>
+      <h3>資料夾和標籤</h3>
+      <p>用資料夾和標籤依工作、運動或旅行等情境整理鬧鐘，快速找到需要的鬧鐘。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x23F0;</div>
+      <h3>可靠的鬧鐘</h3>
+      <p>開啟省電模式時也能響鈴。手機重新啟動後，OmniWake 會自動還原鬧鐘。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F634;</div>
+      <h3>午睡定時器</h3>
+      <p>午睡前設定一個定時器。當定時器結束時，OmniWake 響鈴。您不必計算什麼時間起床。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F4E6;</div>
+      <h3>備份與復原</h3>
+      <p>導出所有鬧鐘並隨時恢復它們。切換手機而不會丟失您的設置。</p>
+    </div>
+    <div class="feature-card">
+      <div class="feature-icon">&#x1F319;</div>
+      <h3>黑暗且集中的用戶界面</h3>
+      <p>高對比與大按鈕方便夜間閱讀和操作，即使凌晨 3 點也能輕鬆使用。</p>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Stats -->
+<section class="stats">
+<div class="container">
+  <div class="stats-grid">
+    <div>
+      <div class="stat-num">7</div>
+      <div class="stat-label">時間表類型</div>
+    </div>
+    <div>
+      <div class="stat-num">&#x221E;</div>
+      <div class="stat-label">自定義聲音（專業版）</div>
+    </div>
+    <div>
+      <div class="stat-num">&#x221E;</div>
+      <div class="stat-label">鬧鐘（專業版）</div>
+    </div>
+    <div>
+      <div class="stat-num">1</div>
+      <div class="stat-label">一次購買，終身使用</div>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- Premium (Lifetime, one-time) -->
+<section class="section pro-section">
+<div class="container">
+  <div class="pro-card">
+    <div class="pro-badge">OmniWake Lifetime</div>
+    <h2>免費使用。一次性升級。</h2>
+    <p>OmniWake 可免費使用。一次購買終身版即可移除廣告並解鎖所有進階功能，無需訂閱。</p>
+    <div class="pro-features">
+      <div class="pro-feature">無限鬧鐘</div>
+      <div class="pro-feature">自訂鬧鐘聲音</div>
+      <div class="pro-feature">進階調度</div>
+      <div class="pro-feature">無廣告</div>
+      <div class="pro-feature">可靠的備份和恢復</div>
+    </div>
+    <div class="hero-cta">
+      <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">在 Google Play 上獲取 OmniWake</a>
+    </div>
+  </div>
+</div>
+</section>
+
+<!-- CTA -->
+<section class="cta-section">
+<div class="container">
+  <h2>明天哪個影片會叫醒你？</h2>
+  <p>免費下載。從基礎開始，並在準備好時進行升級。</p>
+  <div class="hero-cta">
+    <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" class="btn-primary">
+      <svg class="play-icon" viewBox="0 0 24 24" fill="currentColor"><path d="M3.61 1.814L13.793 12 3.61 22.186a.996.996 0 01-.61-.92V2.734c0-.384.22-.72.61-.92zm1.073-.074l11.31 6.518L12.7 11.55 4.683 1.74zM16 12l3.993 2.304-11.31 6.518L12.7 12.45 16 12zm-3.3.45l3.293 8.372-11.31-6.518L8.7 12.45z"/></svg>
+      在 Google Play 上獲取 OmniWake
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- Footer -->
+<!--vc-lang--><aside class="vc-guide"><a href="https://blog.divib.io/product-notes/zh-Hant/omniwake-video-alarm/"><img loading="lazy" src="/assets/screens/omniwake-zh-hant.webp" alt="OmniWake · 影片鬧鐘"><span>OmniWake · 查看使用指南 ↗</span></a></aside><!--/vc-lang-->
+<footer>
+<div class="container">
+  <div class="footer-links">
+    <a href="/zh-hant/">所有 Velocity Craft 應用程式</a>
+    <a href="/omniwake/privacy/zh.html">隱私權政策</a>
+    <a href="/omniwake/lifetime/">Android 終身使用</a>
+    <a href="/omniwake/terms/zh.html">服務條款</a>
+  </div>
+  <p>聯絡方式： <a href="mailto:velocitycraft.app+support+omniwake@gmail.com">velocitycraft.app+support+omniwake@gmail.com</a></p>
+</div>
+</footer>
+
 </body>
 </html>

@@ -1,19 +1,139 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Inscape · 나만의 사진 일기 | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inscape | Android, iPhone, iPad, Mac용 개인 사진 일기</title>
 <link rel="canonical" href="https://velocitycraft.app/ko/inscape/">
-<meta name="description" content="인터넷이 없어도 사진과 글로 하루를 남기세요. 날짜나 기억나는 단어로 지난 기록을 찾아볼 수 있어요.">
-<meta property="og:title" content="Inscape · 나만의 사진 일기 | Velocity Craft">
-<meta property="og:description" content="인터넷이 없어도 사진과 글로 하루를 남기세요. 날짜나 기억나는 단어로 지난 기록을 찾아볼 수 있어요.">
+<meta name="description" content="Android, iPhone, iPad 또는 Mac에 개인 일기를 보관하세요. 오프라인으로 글을 쓰고, 항목에 사진을 추가하고, 날짜나 기억하는 단어별로 지난 순간을 찾아보세요.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Inscape | Android, iPhone, iPad, Mac용 개인 사진 일기">
+<meta property="og:description" content="Android, iPhone, iPad 또는 Mac에 개인 일기를 보관하세요. 오프라인으로 글을 쓰고, 항목에 사진을 추가하고, 날짜나 기억하는 단어별로 지난 순간을 찾아보세요.">
 <meta property="og:url" content="https://velocitycraft.app/ko/inscape/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Inscape", "url": "https://velocitycraft.app/ko/inscape/", "inLanguage": "ko", "operatingSystem": ["Android", "iOS", "iPadOS", "macOS"], "downloadUrl": ["https://play.google.com/store/apps/details?id=app.velocitycraft.inscape", "https://apps.apple.com/app/id6827082985?platform=iphone", "https://apps.apple.com/app/id6827082985?platform=mac"], "image": "https://velocitycraft.app/assets/icons/inscape.png", "description": "인터넷이 없어도 사진과 글로 하루를 남기세요. 날짜나 기억나는 단어로 지난 기록을 찾아볼 수 있어요."}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/">
+<meta property="og:image" content="https://velocitycraft.app/inscape/assets/01-photo-journal.jpg">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/ko/inscape/#app",
+  "name": "Inscape",
+  "url": "https://velocitycraft.app/ko/inscape/",
+  "description": "Android, iPhone, iPad 또는 Mac에 개인 일기를 보관하세요. 오프라인으로 글을 쓰고, 항목에 사진을 추가하고, 날짜나 기억하는 단어별로 지난 순간을 찾아보세요.",
+  "applicationCategory": "LifestyleApplication",
+  "operatingSystem": [
+    "Android",
+    "iOS",
+    "iPadOS",
+    "macOS"
+  ],
+  "image": "https://velocitycraft.app/assets/icons/inscape.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=app.velocitycraft.inscape",
+    "https://apps.apple.com/app/id6827082985?platform=iphone",
+    "https://apps.apple.com/app/id6827082985?platform=mac"
+  ],
+  "inLanguage": "ko"
+}</script>
+<link rel="icon" href="/assets/icons/inscape.png">
+<!-- Screenshots show Inscape for Mac.
+     Palette follows the app icon: ink #1d1e26 and paper #faf7f0. -->
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --paper:#faf7f0;--paper2:#f2ede2;--paper3:#e9e2d3;
+  --ink:#1d1e26;--ink2:#4c4a52;--ink3:#86828a;
+  --rule:#ddd5c4;--accent:#5b5bd6;--accent-ink:#ffffff;
+  --card:#fffdf8;--shadow:0 1px 2px rgba(29,30,38,.06),0 18px 40px -18px rgba(29,30,38,.28);
+  --serif:ui-serif,"New York","Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+  --max-w:1040px;
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --paper:#15161c;--paper2:#1b1c23;--paper3:#24252e;
+    --ink:#f1ece2;--ink2:#b9b3a8;--ink3:#7d786f;
+    --rule:#2e2f39;--accent:#8c8cf0;--accent-ink:#15161c;
+    --card:#1d1e26;--shadow:0 1px 2px rgba(0,0,0,.3),0 18px 40px -18px rgba(0,0,0,.7);
+  }
+}
+html{scroll-behavior:smooth}
+body{font-family:var(--sans);background:var(--paper);color:var(--ink);line-height:1.6;-webkit-font-smoothing:antialiased}
+.container{max-width:var(--max-w);margin:0 auto;padding:0 24px}
+a{color:inherit}
+
+/* ── Masthead ── */
+.masthead{border-bottom:1px solid var(--rule)}
+.masthead .container{display:flex;align-items:center;justify-content:space-between;height:64px}
+.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;font-family:var(--serif);font-size:20px;font-weight:600}
+.wordmark img{width:32px;height:32px;border-radius:8px}
+.masthead nav a{font-size:14px;color:var(--ink2);text-decoration:none}
+.masthead nav a:hover{color:var(--ink)}
+
+/* ── Hero ── */
+.hero{padding:88px 0 0;overflow:hidden}
+.kicker{font-size:12px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--ink3);margin-bottom:24px}
+.hero h1{font-family:var(--serif);font-weight:500;font-size:clamp(44px,8vw,92px);line-height:1.02;letter-spacing:-.02em;max-width:11ch}
+.hero h1 em{font-style:italic;color:var(--accent)}
+.hero-row{display:grid;grid-template-columns:1.2fr 1fr;gap:48px;align-items:end;margin-top:32px}
+.hero-sub{font-size:clamp(17px,2.2vw,20px);color:var(--ink2);max-width:46ch}
+.cta{display:flex;flex-direction:column;align-items:flex-start;gap:12px}
+.btn{display:inline-flex;align-items:center;gap:10px;background:var(--ink);color:var(--paper);text-decoration:none;font-weight:600;font-size:15px;padding:14px 24px;border-radius:999px;transition:transform .2s ease,background-color .2s ease}
+.btn svg{width:18px;height:18px}
+.btn:hover{transform:translateY(-1px);background:var(--accent);color:var(--accent-ink)}
+.btn:focus-visible,.masthead a:focus-visible,footer a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.btn:active{transform:translateY(0)}
+.fine{font-size:13px;color:var(--ink3)}
+.hero-shot{margin-top:64px;position:relative}
+.hero-shot img{display:block;width:100%;height:auto;border-radius:14px;border:1px solid var(--rule);box-shadow:var(--shadow)}
+.hero-shot::before{content:"";position:absolute;inset:40px -24px -40px 40px;background:var(--paper2);border-radius:18px;z-index:-1}
+@media(max-width:760px){.hero-row{grid-template-columns:1fr;gap:28px}.hero{padding-top:56px}.hero-shot{margin-top:40px}}
+
+/* ── Chapters ── */
+.chapters{padding:120px 0 40px}
+.chapter{display:grid;grid-template-columns:80px 1fr 1.3fr;gap:32px;padding:44px 0;border-top:1px solid var(--rule)}
+.chapter:last-child{border-bottom:1px solid var(--rule)}
+.num{font-family:var(--serif);font-size:15px;color:var(--ink3);font-style:italic;padding-top:6px}
+.chapter h2{font-family:var(--serif);font-weight:500;font-size:clamp(26px,3.4vw,36px);line-height:1.15;letter-spacing:-.01em}
+.chapter ul{list-style:none;display:grid;gap:14px}
+.chapter li{font-size:16px;color:var(--ink2);padding-left:22px;position:relative}
+.chapter li::before{content:"";position:absolute;left:0;top:.72em;width:10px;height:1px;background:var(--ink3)}
+@media(max-width:760px){.chapter{grid-template-columns:1fr;gap:14px;padding:32px 0}}
+
+/* ── Protection ── */
+.protect{padding:96px 0;background:var(--paper2);margin-top:80px}
+.protect-grid{display:grid;grid-template-columns:1fr 1.25fr;gap:56px;align-items:center}
+.protect h2{font-family:var(--serif);font-weight:500;font-size:clamp(30px,4.4vw,48px);line-height:1.08;letter-spacing:-.015em;margin-bottom:20px}
+.protect p{color:var(--ink2);font-size:16px;margin-bottom:16px;max-width:48ch}
+.protect img{display:block;width:100%;height:auto;border-radius:12px;border:1px solid var(--rule);box-shadow:var(--shadow)}
+@media(max-width:760px){.protect-grid{grid-template-columns:1fr;gap:36px}}
+
+/* ── Straight answers ── */
+.honest{padding:104px 0}
+.honest h2{font-family:var(--serif);font-weight:500;font-size:clamp(28px,3.8vw,40px);margin-bottom:40px;letter-spacing:-.01em}
+.honest-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}
+@media(max-width:640px){.honest-grid{grid-template-columns:1fr}}
+.note{background:var(--card);border:1px solid var(--rule);border-radius:14px;padding:26px;transition:transform .2s ease,box-shadow .2s ease}
+.note:hover{transform:translateY(-2px);box-shadow:var(--shadow)}
+.note h3{font-size:15px;font-weight:700;margin-bottom:8px}
+.note p{font-size:14px;color:var(--ink2)}
+
+/* ── Closing ── */
+.closing{padding:24px 0 112px;text-align:center}
+.closing p.quote{font-family:var(--serif);font-style:italic;font-size:clamp(26px,3.6vw,38px);margin-bottom:28px}
+.closing .cta{align-items:center}
+
+footer{border-top:1px solid var(--rule);padding:32px 0;text-align:center;font-size:13px;color:var(--ink3)}
+footer nav{margin-bottom:10px}
+footer a{color:var(--ink2);text-decoration:none;margin:0 10px}
+footer a:hover{color:var(--accent)}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/">
@@ -28,21 +148,141 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="언어 선택"><a href="/ko/">← 전체 앱</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="언어 선택"><a href="/ko/">← 전체 앱</a>
 <details><summary aria-label="언어 선택 · 한국어">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-한국어</summary><div class="vc-options"><a href="/inscape/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/inscape/" lang="ko" hreflang="ko" dir="auto" aria-current="page">한국어</a><a href="/ja/inscape/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/inscape/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/inscape/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/inscape/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/inscape/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/inscape/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/inscape/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/inscape/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/inscape/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/inscape/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/inscape/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product with-screen"><div><img class="app-icon" src="/assets/icons/inscape.png" alt="" width="56" height="56">
-<h1>Inscape<small>나만의 사진 일기</small></h1>
-<p>인터넷이 없어도 사진과 글로 하루를 남기세요. 날짜나 기억나는 단어로 지난 기록을 찾아볼 수 있어요.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.inscape" dir="ltr" aria-label="Inscape · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6827082985?platform=iphone" dir="ltr" aria-label="Inscape · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a><a href="https://apps.apple.com/app/id6827082985?platform=mac" dir="ltr" aria-label="Inscape · Mac App Store">Mac App Store</a></div>
-<h2>이렇게 써 보세요</h2><p>여행 사진 한 장에 그날 들었던 말 한마디를 적어 보세요. 뒤늦게 일기를 쓰더라도 실제로 여행한 날짜에 맞춰 기록할 수 있어요.</p><p>나중에 달력에서 날짜를 고르거나 장소 이름을 검색해 그날을 다시 만나세요. 혼자 간직하고 싶은 일기는 앱 잠금으로 보호하세요.</p></div><img class="screen wide" src="/inscape/assets/01-photo-journal.jpg" alt="Inscape · Mac"></main>
-<footer><a href="/inscape/privacy/ko.html" hreflang="ko">Android · 개인정보 처리방침</a>
-<a href="/inscape/terms/ko.html" hreflang="ko">Android · 이용약관</a>
-<a href="/inscape/ios/privacy/ko.html" hreflang="ko">iOS · 개인정보 처리방침</a>
-<a href="/inscape/mac/privacy/ko.html" hreflang="ko">Mac · 개인정보 처리방침</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">문의 · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+한국어</summary><div class="vc-options"><a href="/inscape/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/inscape/" lang="ko" hreflang="ko" dir="auto" aria-current="page">한국어</a><a href="/ja/inscape/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/inscape/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/inscape/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/inscape/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/inscape/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/inscape/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/inscape/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/inscape/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/inscape/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/inscape/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/inscape/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<header class="masthead">
+  <div class="container">
+    <a class="wordmark" href="/ko/inscape/"><img src="/assets/icons/inscape.png" alt="" width="32" height="32">Inscape</a>
+    <nav aria-label="Inscape"><a href="/inscape/mac/support/ko.html">Mac 도움말 및 지원</a></nav>
+  </div>
+</header>
+
+<main>
+<section class="hero" aria-labelledby="hero-heading">
+  <div class="container">
+    <p class="kicker">나만의 일기 · Android, iPhone, iPad, Mac</p>
+    <h1 id="hero-heading">Inscape<br><em>나만의 사진 일기를 써 보세요</em></h1>
+    <div class="hero-row">
+      <p class="hero-sub">인터넷이 없는 곳에서도 몇 줄을 쓰고 그날의 사진을 더하세요. 예전 일기는 날짜를 넘겨 가며 찾거나 기억나는 단어로 검색할 수 있습니다.</p>
+      <div class="cta">
+        <a class="btn" href="https://play.google.com/store/apps/details?id=app.velocitycraft.inscape">Google Play에서 Inscape 받기</a>
+        <a class="btn" href="https://apps.apple.com/app/id6827082985?platform=iphone">iPhone 또는 iPad용 Inscape 받기</a>
+        <a class="btn" href="https://apps.apple.com/app/id6827082985?platform=mac">
+          <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.96-3.45-1.07-1.56-2.73-1.78-3.32-1.8-1.41-.14-2.76.83-3.47.83-.72 0-1.82-.81-3-.79-1.54.02-2.96.9-3.75 2.27-1.6 2.78-.41 6.89 1.15 9.14.76 1.1 1.67 2.34 2.86 2.3 1.15-.05 1.58-.74 2.97-.74 1.38 0 1.77.74 2.98.72 1.23-.02 2.01-1.12 2.76-2.23.87-1.28 1.23-2.52 1.25-2.58-.03-.01-2.4-.92-2.39-3.67zM14.1 5.86c.63-.77 1.06-1.83.94-2.89-.91.04-2.02.61-2.67 1.37-.58.67-1.1 1.76-.96 2.8 1.02.08 2.06-.52 2.69-1.28z"/></svg>
+          Mac App Store에서 다운로드
+        </a>
+        <span class="fine">4가지 플랫폼 모두에서 무료로 다운로드 가능</span>
+      </div>
+    </div>
+    <figure class="hero-shot">
+      <img src="/inscape/assets/01-photo-journal.jpg" width="1600" height="1000" alt="Mac용 Inscape에서 타임라인과 달력, 일기장 사이드바 옆으로 글 목록과 가을길 사진이 담긴 일기가 보입니다." fetchpriority="high">
+    </figure>
+  </div>
+</section>
+
+<section class="chapters" aria-label="주요 기능">
+  <div class="container">
+    <article class="chapter">
+      <span class="num">i.</span>
+      <h2>Android에서 지난 하루를 다시 만나세요</h2>
+      <ul>
+        <li>실제로 있었던 날로 일기 날짜를 맞추고 그날 찍은 사진을 첨부하세요.</li>
+        <li>‘과거의 오늘’에서 지난 해 같은 날의 기록을 돌아보세요. 다시 보고 싶은 날짜를 직접 고를 수 있습니다.</li>
+        <li>가입하지 않아도 쓸 수 있어요. 앱 잠금과 일기 전체 백업도 무료입니다.</li>
+      </ul>
+    </article>
+    <article class="chapter">
+      <span class="num">ii.</span>
+      <h2>Mac에서 오프라인으로 쓰고 파일 첨부하기</h2>
+      <ul>
+        <li>오프라인에서도 자동으로 저장되고 저장 상태가 표시됩니다.</li>
+        <li>마크다운 서식과 키보드 단축키, 집중 모드를 지원합니다.</li>
+        <li>일기에 사진과 오디오, 동영상, PDF를 첨부하세요.</li>
+        <li>예전 일을 쓰고 싶을 때는 일기 날짜를 바꿔 보세요.</li>
+      </ul>
+    </article>
+    <article class="chapter">
+      <span class="num">iii.</span>
+      <h2>Mac에서 날짜, 문구, 사진으로 일기 찾기</h2>
+      <ul>
+        <li>타임라인, 캘린더, 사진 라이브러리를 찾아보세요.</li>
+        <li>본문을 검색한 뒤 일기장이나 연도로 결과를 좁혀 보세요.</li>
+        <li>일기장과 태그, 즐겨찾기, 고정으로 글을 정리하세요.</li>
+        <li>라이트 모드와 다크 모드를 고르고 색상을 바꿀 수 있습니다.</li>
+      </ul>
+    </article>
+  </div>
+</section>
+
+<section class="protect" aria-labelledby="protect-heading">
+  <div class="container protect-grid">
+    <div>
+      <p class="kicker">iv. 안전하게 보호하세요</p>
+      <h2 id="protect-heading">Mac에서는 암호화하고, 클라우드는 내 계정으로</h2>
+      <p>기기에 저장된 일기 데이터베이스와 첨부 파일은 암호화됩니다. Touch ID나 Mac 로그인 암호로 Inscape를 여세요.</p>
+      <p>원하면 내 Dropbox 계정으로 여러 Mac을 동기화할 수 있어요. 별도 동기화 암호와 종단 간 암호화를 사용합니다. 암호화된 백업을 만들고 복원 전에 내용을 확인할 수도 있습니다.</p>
+    </div>
+    <img src="/inscape/assets/03-privacy.jpg" width="1600" height="1000" loading="lazy" alt="저널 라이브러리와 첨부 파일이 암호화되고 백업이 AES-256-GCM을 사용함을 보여주는 Inscape 개인 정보 보호 및 암호화 설정.">
+  </div>
+</section>
+
+<section class="honest" aria-labelledby="honest-heading">
+  <div class="container">
+    <h2 id="honest-heading">Mac에서 Inscape 사용하기</h2>
+    <div class="honest-grid">
+      <div class="note">
+        <h3>동기화까지 무료</h3>
+        <p>Inscape와 Dropbox 동기화 기능은 무료입니다. 동기화하려면 본인 명의의 Dropbox 계정과 여유 공간이 필요합니다.</p>
+      </div>
+      <div class="note">
+        <h3>암호는 복구할 수 없습니다</h3>
+        <p>백업 및 동기화 암호를 안전한 곳에 보관하세요. 잊어버리면 Inscape에서 복구할 수 없습니다.</p>
+      </div>
+      <div class="note">
+        <h3>내보낸 파일의 암호화 여부</h3>
+        <p>일기 본문을 마크다운으로 내보내거나 사진과 첨부 파일을 복호화한 사본으로 저장할 수 있습니다. 직접 내보낸 파일은 암호화되지 않을 수 있습니다.</p>
+      </div>
+      <div class="note">
+        <h3>동기화 한도와 이전 방법</h3>
+        <p>동기화 용량 제한과 기존 보관함을 옮기는 방법은 다음 문서에서 확인하세요. <a href="/inscape/mac/support/ko.html">도움말 및 지원</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="closing" aria-label="다운로드">
+  <div class="container">
+    <p class="quote">하루를 조용히 기록하는 공간</p>
+    <div class="cta">
+      <a class="btn" href="https://play.google.com/store/apps/details?id=app.velocitycraft.inscape">Google Play에서 Inscape 받기</a>
+      <a class="btn" href="https://apps.apple.com/app/id6827082985?platform=iphone">iPhone 또는 iPad용 Inscape 받기</a>
+      <a class="btn" href="https://apps.apple.com/app/id6827082985?platform=mac">Mac용 Inscape 받기</a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="container">
+    <nav aria-label="약관 및 정책">
+      <a href="/inscape/mac/privacy/ko.html">Mac 개인정보 처리방침</a>
+      <a href="/inscape/ios/privacy/ko.html">iPhone &amp; iPad 개인정보 처리방침</a>
+      <a href="/inscape/mac/support/ko.html">Mac 지원</a>
+      <a href="/inscape/ios/support/ko.html">iPhone 및 iPad 지원</a>
+      <a href="/inscape/mac/privacy/en.html" lang="en">Mac Privacy (EN)</a>
+      <a href="/inscape/privacy/ko.html">Android 개인정보 처리방침</a>
+      <a href="/inscape/terms/ko.html">Android 이용약관</a>
+      <a href="/inscape/delete-data/">Android 데이터 삭제</a>
+    </nav>
+    <p>문의 <a href="mailto:velocitycraft.app+inscape@gmail.com">velocitycraft.app+inscape@gmail.com</a> &middot; <a href="/ko/">Velocity Craft</a></p>
+  </div>
+</footer>
+
 </body>
 </html>

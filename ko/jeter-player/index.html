@@ -1,19 +1,374 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="ko" dir="ltr">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jeter Player · 동영상 플레이어 | Velocity Craft</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jeter Player | 원하는 장면을 북마크하는 Android 동영상 플레이어</title>
 <link rel="canonical" href="https://velocitycraft.app/ko/jeter-player/">
-<meta name="description" content="나만 볼 영상은 금고에 따로 보관하세요. 다시 보고 싶은 장면은 메모와 함께 북마크할 수 있어요.">
-<meta property="og:title" content="Jeter Player · 동영상 플레이어 | Velocity Craft">
-<meta property="og:description" content="나만 볼 영상은 금고에 따로 보관하세요. 다시 보고 싶은 장면은 메모와 함께 북마크할 수 있어요.">
+<meta name="description" content="Android 기기에 저장한 영상을 재생하고, 다시 볼 장면의 시간과 메모를 남겨 보세요. 작은 창으로 영상을 띄워 두면 필기하면서 시청할 수 있습니다.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
+<meta property="og:title" content="Jeter Player | 원하는 장면을 북마크하는 Android 동영상 플레이어">
+<meta property="og:description" content="Android 기기에 저장한 영상을 재생하고, 다시 볼 장면의 시간과 메모를 남겨 보세요. 작은 창으로 영상을 띄워 두면 필기하면서 시청할 수 있습니다.">
 <meta property="og:url" content="https://velocitycraft.app/ko/jeter-player/">
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "SoftwareApplication", "name": "Jeter Player", "url": "https://velocitycraft.app/ko/jeter-player/", "inLanguage": "ko", "operatingSystem": ["Android"], "downloadUrl": ["https://play.google.com/store/apps/details?id=com.jeter.player"], "image": "https://velocitycraft.app/assets/icons/jeter.png", "description": "나만 볼 영상은 금고에 따로 보관하세요. 다시 보고 싶은 장면은 메모와 함께 북마크할 수 있어요."}</script>
-<link rel="stylesheet" href="/assets/catalog.css">
-<link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/">
+<meta property="og:image" content="https://velocitycraft.app/assets/icons/jeter.png">
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "@id": "https://velocitycraft.app/ko/jeter-player/#app",
+  "name": "Jeter Player",
+  "url": "https://velocitycraft.app/ko/jeter-player/",
+  "description": "Android 기기에 저장한 영상을 재생하고, 다시 볼 장면의 시간과 메모를 남겨 보세요. 작은 창으로 영상을 띄워 두면 필기하면서 시청할 수 있습니다.",
+  "applicationCategory": "MultimediaApplication",
+  "operatingSystem": "Android",
+  "image": "https://velocitycraft.app/assets/icons/jeter.png",
+  "publisher": {
+    "@type": "Organization",
+    "name": "Velocity Craft",
+    "url": "https://velocitycraft.app/"
+  },
+  "downloadUrl": [
+    "https://play.google.com/store/apps/details?id=com.jeter.player"
+  ],
+  "inLanguage": "ko"
+}</script>
+<style>
+  :root {
+    --amber: #E5A000;
+    --amber-glow: rgba(229, 160, 0, 0.15);
+    --bg: #0D0D0D;
+    --bg-card: #161616;
+    --bg-card-hover: #1C1C1C;
+    --text: #F0F0F0;
+    --text-secondary: #999;
+    --text-tertiary: #666;
+    --border: #252525;
+    --radius: 16px;
+  }
+
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+
+  body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    line-height: 1.6;
+    -webkit-font-smoothing: antialiased;
+  }
+
+  /* ── Hero ── */
+  .hero {
+    min-height: 90vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 80px 24px 60px;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .hero::before {
+    content: '';
+    position: absolute;
+    top: -40%;
+    left: 50%;
+    transform: translateX(-50%);
+    width: 800px;
+    height: 800px;
+    background: radial-gradient(circle, var(--amber-glow) 0%, transparent 70%);
+    pointer-events: none;
+  }
+
+  .hero-badge {
+    display: inline-block;
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--amber);
+    border: 1px solid rgba(229, 160, 0, 0.3);
+    padding: 6px 16px;
+    border-radius: 20px;
+    margin-bottom: 32px;
+  }
+
+  .hero h1 {
+    font-size: clamp(42px, 8vw, 72px);
+    font-weight: 800;
+    letter-spacing: -2px;
+    line-height: 1.05;
+    margin-bottom: 24px;
+  }
+
+  .hero h1 .accent {
+    background: linear-gradient(135deg, var(--amber), #FFD54F);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+  }
+
+  .hero .subtitle {
+    font-size: clamp(16px, 2.5vw, 20px);
+    color: var(--text-secondary);
+    max-width: 520px;
+    margin-bottom: 40px;
+    line-height: 1.7;
+  }
+
+  .cta-group {
+    display: flex;
+    gap: 16px;
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+
+  .cta {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    border-radius: 12px;
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: transform 0.2s, box-shadow 0.2s;
+  }
+
+  .cta:hover {
+    transform: translateY(-2px);
+  }
+
+  .cta-primary {
+    background: var(--amber);
+    color: #000;
+    box-shadow: 0 4px 24px rgba(229, 160, 0, 0.3);
+  }
+
+  .cta-primary:hover {
+    box-shadow: 0 8px 32px rgba(229, 160, 0, 0.4);
+  }
+
+  .cta-secondary {
+    background: var(--bg-card);
+    color: var(--text);
+    border: 1px solid var(--border);
+  }
+
+  .cta-secondary:hover {
+    background: var(--bg-card-hover);
+  }
+
+  .cta svg {
+    width: 20px;
+    height: 20px;
+    fill: currentColor;
+  }
+
+  /* ── Features Grid ── */
+  .section {
+    padding: 80px 24px;
+    max-width: 1080px;
+    margin: 0 auto;
+  }
+
+  .section-header {
+    text-align: center;
+    margin-bottom: 56px;
+  }
+
+  .section-header h2 {
+    font-size: clamp(28px, 4vw, 40px);
+    font-weight: 700;
+    letter-spacing: -1px;
+    margin-bottom: 16px;
+  }
+
+  .section-header p {
+    color: var(--text-secondary);
+    font-size: 17px;
+    max-width: 480px;
+    margin: 0 auto;
+  }
+
+  .features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+  }
+
+  .feature-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 32px 28px;
+    transition: border-color 0.3s, background 0.3s;
+  }
+
+  .feature-card:hover {
+    border-color: rgba(229, 160, 0, 0.3);
+    background: var(--bg-card-hover);
+  }
+
+  .feature-icon {
+    font-size: 28px;
+    margin-bottom: 16px;
+    display: block;
+  }
+
+  .feature-card h3 {
+    font-size: 17px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .feature-card p {
+    font-size: 14px;
+    color: var(--text-secondary);
+    line-height: 1.7;
+  }
+
+  /* ── Highlights ── */
+  .highlights {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    margin-top: 80px;
+  }
+
+  .highlight-card {
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(229, 160, 0, 0.04) 100%);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 40px 32px;
+  }
+
+  .highlight-card .label {
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    color: var(--amber);
+    margin-bottom: 12px;
+  }
+
+  .highlight-card h3 {
+    font-size: 22px;
+    font-weight: 700;
+    margin-bottom: 12px;
+  }
+
+  .highlight-card p {
+    color: var(--text-secondary);
+    font-size: 15px;
+    line-height: 1.7;
+  }
+
+  /* ── Pro Section ── */
+  .pro-section {
+    text-align: center;
+    padding: 80px 24px;
+    margin: 0 24px;
+    background: linear-gradient(180deg, rgba(229, 160, 0, 0.06) 0%, transparent 100%);
+    border: 1px solid rgba(229, 160, 0, 0.15);
+    border-radius: 24px;
+    max-width: 720px;
+    margin: 0 auto;
+  }
+
+  .pro-section h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 16px;
+  }
+
+  .pro-section .pro-subtitle {
+    color: var(--text-secondary);
+    font-size: 16px;
+    margin-bottom: 32px;
+  }
+
+  .pro-benefits {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    justify-content: center;
+    margin-bottom: 32px;
+  }
+
+  .pro-benefits .tag {
+    background: rgba(229, 160, 0, 0.1);
+    border: 1px solid rgba(229, 160, 0, 0.2);
+    color: var(--amber);
+    font-size: 13px;
+    font-weight: 600;
+    padding: 8px 16px;
+    border-radius: 8px;
+  }
+
+  .pro-note {
+    font-size: 13px;
+    color: var(--text-tertiary);
+    margin-top: 16px;
+  }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 60px 24px 40px;
+    border-top: 1px solid var(--border);
+    margin-top: 80px;
+  }
+
+  .footer-brand {
+    font-size: 18px;
+    font-weight: 700;
+    margin-bottom: 8px;
+  }
+
+  .footer-tagline {
+    font-size: 13px;
+    color: var(--text-tertiary);
+    margin-bottom: 24px;
+  }
+
+  .footer-links {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    flex-wrap: wrap;
+    margin-bottom: 24px;
+  }
+
+  .footer-links a {
+    font-size: 13px;
+    color: var(--text-secondary);
+    text-decoration: none;
+    transition: color 0.2s;
+  }
+
+  .footer-links a:hover {
+    color: var(--amber);
+  }
+
+  .footer-copy {
+    font-size: 12px;
+    color: var(--text-tertiary);
+  }
+
+  /* ── Responsive ── */
+  @media (max-width: 640px) {
+    .hero { padding: 60px 20px 40px; min-height: 80vh; }
+    .section { padding: 60px 20px; }
+    .features-grid { grid-template-columns: 1fr; }
+    .highlights { grid-template-columns: 1fr; margin-top: 60px; }
+    .pro-section { margin: 0 16px; padding: 48px 24px; }
+    .cta-group { flex-direction: column; align-items: center; }
+    .cta { width: 100%; max-width: 280px; justify-content: center; }
+  }
+</style>
+<!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/">
 <link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/">
@@ -28,19 +383,130 @@
 <link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/">
 <link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/">
 <link rel="stylesheet" href="/assets/locales.css">
-<script defer src="/assets/locales.js"></script>
+<script defer src="/assets/locales.js"></script><!--/vc-lang-->
 </head>
 <body>
-<nav class="vc-bar" aria-label="언어 선택"><a href="/ko/">← 전체 앱</a>
+<!--vc-lang--><nav class="vc-bar" aria-label="언어 선택"><a href="/ko/">← 전체 앱</a>
 <details><summary aria-label="언어 선택 · 한국어">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
-한국어</summary><div class="vc-options"><a href="/jeter-player/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/jeter-player/" lang="ko" hreflang="ko" dir="auto" aria-current="page">한국어</a><a href="/ja/jeter-player/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/jeter-player/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/jeter-player/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/jeter-player/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/jeter-player/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/jeter-player/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/jeter-player/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/jeter-player/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/jeter-player/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/jeter-player/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/jeter-player/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
-<main class="product with-screen"><div><img class="app-icon" src="/assets/icons/jeter.png" alt="" width="56" height="56">
-<h1>Jeter Player<small>동영상 플레이어</small></h1>
-<p>나만 볼 영상은 금고에 따로 보관하세요. 다시 보고 싶은 장면은 메모와 함께 북마크할 수 있어요.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=com.jeter.player" dir="ltr" aria-label="Jeter Player · Google Play">Google Play</a></div>
-<h2>이렇게 써 보세요</h2><p>라이브러리에서 연습 영상 옆의 ⋮ 메뉴를 열고 ‘잠금 폴더로 이동’을 선택하세요. 방패 아이콘을 누르고 기기 인증을 거치면 다시 볼 수 있습니다.</p><p>영어 인터뷰에서 따라 하고 싶은 문장이 나오면 3초 전으로 돌아가 북마크하세요. 메모에 질문을 남겨 두면 다음 날 대답부터 연습할 수 있어요.</p><a class="guide" href="https://blog.divib.io/product-notes/ko/jeter-player-vault-bookmarks/">사용법 자세히 보기 ↗</a></div><img class="screen" src="/assets/screens/jeter-player-ko.webp" alt="Jeter Player · 동영상 플레이어"></main>
-<footer><a href="/jeter-player/privacy/ko.html" hreflang="ko">Android · 개인정보 처리방침</a>
-<a href="/jeter-player/terms/ko.html" hreflang="ko">Android · 이용약관</a>
-<a href="mailto:velocitycraft.app+support@gmail.com">문의 · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
+한국어</summary><div class="vc-options"><a href="/jeter-player/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/jeter-player/" lang="ko" hreflang="ko" dir="auto" aria-current="page">한국어</a><a href="/ja/jeter-player/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/jeter-player/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/jeter-player/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/jeter-player/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/jeter-player/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/jeter-player/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/jeter-player/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/jeter-player/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/jeter-player/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/jeter-player/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/jeter-player/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
+
+<!-- ── Hero ── -->
+<section class="hero">
+  <span class="hero-badge">Android 동영상 플레이어</span>
+  <h1>Jeter Player<br><span>다시 보고 싶은 장면에 북마크를 남기세요</span></h1>
+  <p class="subtitle">휴대폰 폴더에서 강의나 연습 영상을 열어 보세요. 원하는 장면의 재생 위치에 짧은 메모를 남겨 두면 홈에서 그 순간으로 바로 돌아갈 수 있습니다.</p>
+  <div class="cta-group">
+    <a href="https://play.google.com/store/apps/details?id=com.jeter.player" class="cta cta-primary">
+      <svg viewBox="0 0 24 24"><path d="M3.609 1.814L13.792 12 3.61 22.186a.996.996 0 0 1-.61-.92V2.734a1 1 0 0 1 .609-.92zm10.89 10.893l2.302 2.302-10.937 6.333 8.635-8.635zm3.199-3.199l2.302 2.302a1 1 0 0 1 0 1.38l-2.302 2.302L15.21 12l2.488-2.492zM5.864 2.658L16.8 8.99l-2.302 2.302-8.635-8.635z"/></svg>
+      Google Play
+    </a>
+  </div>
+</section>
+
+<!-- ── Features ── -->
+<section class="section">
+  <div class="section-header">
+    <h2>기기 속 영상 재생부터 북마크와 정리까지</h2>
+    <p>폴더를 둘러보고 자막을 켜 보세요. 필기할 때는 영상을 작은 창으로 띄워 둘 수 있습니다.</p>
+  </div>
+
+  <div class="features-grid">
+    <div class="feature-card">
+      <span class="feature-icon">&#9654;</span>
+      <h3>즉시 재생</h3>
+      <p>Jeter Player는 영상 정보를 기기에 저장해 둡니다. 라이브러리를 다시 열 때 모든 파일을 처음부터 읽지 않아도 됩니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#128193;</span>
+      <h3>폴더 기반 라이브러리</h3>
+      <p>동영상 폴더 접근을 허용하면 하위 폴더까지 찾아 기존 폴더 구조 그대로 보여 줍니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#128278;</span>
+      <h3>재생 중 바로 북마크</h3>
+      <p>다시 볼 장면이 나오면 재생 위치를 저장하고 메모를 남기세요. 홈 화면에 북마크가 표시돼 바로 이어 볼 수 있습니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#128274;</span>
+      <h3>개인 금고</h3>
+      <p>따로 보관할 영상은 갤러리에 보이지 않는 개인 금고로 옮기세요. 지문이나 얼굴 인식, PIN으로 잠금을 풀어야 열 수 있습니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#127916;</span>
+      <h3>작은 창으로 보기(PiP)</h3>
+      <p>다른 앱을 쓰는 동안에도 작은 창에서 영상을 볼 수 있어요. 백그라운드 재생을 켜면 화면을 꺼도 소리가 이어집니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#9995;</span>
+      <h3>손짓으로 재생 제어</h3>
+      <p>화면을 쓸어 밝기와 음량을 조절하세요. 좌우로 쓸거나 두 번 누르면 재생 위치가 바뀌고, 길게 누르면 2배속으로 재생됩니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#127760;</span>
+      <h3>자막 지원</h3>
+      <p>영상에 포함된 자막을 자동으로 표시하고 글자 크기도 조절할 수 있습니다. SRT, ASS 등 여러 형식을 지원합니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#9729;</span>
+      <h3>Dropbox 백업</h3>
+      <p>설정, 북마크, 재생 목록을 Dropbox에 백업하세요. 탭 한 번으로 새 기기에서 복원하세요. Wi-Fi 전용 옵션이 제공됩니다.</p>
+    </div>
+    <div class="feature-card">
+      <span class="feature-icon">&#127759;</span>
+      <h3>70개 이상의 언어</h3>
+      <p>70개 이상의 언어를 지원합니다. 휴대폰의 언어 설정과 별도로 Jeter Player에서 쓸 언어를 선택하세요.</p>
+    </div>
+  </div>
+
+  <!-- ── Highlights ── -->
+  <div class="highlights">
+    <div class="highlight-card">
+      <p class="label">성능</p>
+      <h3>기기 성능에 맞춰 자동 조절</h3>
+      <p>보급형 휴대폰부터 고성능 폴더블까지 기기 성능에 맞춰 미리보기 화질, 메모리 사용량, 한 번에 처리할 파일 수를 자동으로 조절합니다.</p>
+    </div>
+    <div class="highlight-card">
+      <p class="label">실험실</p>
+      <h3>먼저 써 보는 기능</h3>
+      <p>Jeter Lab에서 AI 프레임 보간, SMB와 WebDAV를 통한 NAS 스트리밍, 영상 클립 저장, Night Shift Pro를 켜서 써 보세요.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ── Pro ── -->
+<section class="section">
+  <div class="pro-section">
+    <h2>Jeter Lifetime</h2>
+    <p class="pro-subtitle">무료로 시작하고 필요할 때 한 번만 결제하세요. 구독료는 없습니다.</p>
+    <div class="pro-benefits">
+      <span class="tag">광고 없는 재생</span>
+      <span class="tag">금고 무제한 이용</span>
+      <span class="tag">백그라운드 재생</span>
+      <span class="tag">무제한 재생</span>
+      <span class="tag">백업 및 복원</span>
+    </div>
+    <a href="https://play.google.com/store/apps/details?id=com.jeter.player" class="cta cta-primary" style="display:inline-flex">
+      Google Play에서 Jeter Player 받기
+    </a>
+    <p class="pro-note">한 번 구매하면 추가 결제 없이 계속 이용할 수 있습니다.</p>
+  </div>
+</section>
+
+<!-- ── Footer ── -->
+<!--vc-lang--><aside class="vc-guide"><a href="https://blog.divib.io/product-notes/ko/jeter-player-vault-bookmarks/"><img loading="lazy" src="/assets/screens/jeter-player-ko.webp" alt="Jeter Player · 동영상 플레이어"><span>Jeter Player · 사용법 자세히 보기 ↗</span></a></aside><!--/vc-lang-->
+<footer>
+  <p class="footer-brand">Jeter Player</p>
+  <p class="footer-tagline">Velocity Craft가 정성을 담아 만들었습니다.</p>
+  <div class="footer-links">
+    <a href="/ko/">모든 Velocity Craft 앱</a>
+    <a href="/jeter-player/privacy/ko.html">개인정보처리방침</a>
+    <a href="/jeter-player/lifetime/">Android 평생 이용권</a>
+    <a href="/jeter-player/terms/ko.html">이용약관</a>
+    <a href="mailto:velocitycraft.app+support+jeter@gmail.com">문의</a>
+  </div>
+  <p class="footer-copy">© 2025 VelocityCraft. 모든 권리 보유.</p>
+</footer>
+
 </body>
 </html>
