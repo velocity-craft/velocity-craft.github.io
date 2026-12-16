@@ -1,209 +1,63 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en" dir="ltr">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Velocity Craft apps for Android, iPhone, iPad, and Mac</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Velocity Craft apps · Android, iPhone, iPad, Mac</title>
 <link rel="canonical" href="https://velocitycraft.app/">
-<meta name="description" content="Find Draftly, Andante and Inscape on the App Store and Google Play. Explore Velocity Craft apps for notes, planning, journaling, video playback and video alarms.">
+<meta name="description" content="Write notes, keep a journal, or plan your day. Find an app for Android, iPhone, iPad, or Mac.">
+<meta property="og:title" content="Velocity Craft apps · Android, iPhone, iPad, Mac">
+<meta property="og:description" content="Write notes, keep a journal, or plan your day. Find an app for Android, iPhone, iPad, or Mac.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Velocity Craft">
-<meta property="og:title" content="Velocity Craft apps for Android, iPhone, iPad, and Mac">
-<meta property="og:description" content="Find Draftly, Andante and Inscape on the App Store and Google Play. Explore Velocity Craft apps for notes, planning, journaling, video playback and video alarms.">
 <meta property="og:url" content="https://velocitycraft.app/">
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "WebSite",
-  "name": "Velocity Craft",
-  "url": "https://velocitycraft.app/"
-}
-</script>
-<style>
-*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
-:root{
-  --bg:#ffffff;--bg2:#f8f9fa;--bg3:#f0f1f3;
-  --fg:#1a1a2e;--fg2:#4a4a5a;--fg3:#8a8a9a;
-  --border:#e8e9ec;
-  --accent:#4f6df5;--accent2:#7b8ff7;--accent-soft:rgba(79,109,245,.06);
-  --card:#ffffff;--card-hover:#fafafc;
-  --card-shadow:0 1px 2px rgba(0,0,0,.04);
-  --card-shadow-hover:0 4px 20px rgba(0,0,0,.08);
-}
-@media(prefers-color-scheme:dark){
-  :root{
-    --bg:#0c0c12;--bg2:#12121a;--bg3:#1a1a26;
-    --fg:#e4e4ec;--fg2:#a0a0b4;--fg3:#6a6a80;
-    --border:#242434;
-    --accent:#7b8ff7;--accent2:#9dacf9;--accent-soft:rgba(123,143,247,.08);
-    --card:#14141e;--card-hover:#1a1a28;
-    --card-shadow:0 1px 2px rgba(0,0,0,.2);
-    --card-shadow-hover:0 4px 20px rgba(0,0,0,.4);
-  }
-}
-html{scroll-behavior:smooth}
-body{
-  font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,'Helvetica Neue',Arial,sans-serif;
-  background:var(--bg);color:var(--fg);line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-  min-height:100vh;display:flex;flex-direction:column;
-}
-
-.page{
-  flex:1;display:flex;flex-direction:column;align-items:center;justify-content:center;
-  padding:64px 24px;max-width:800px;margin:0 auto;width:100%;
-}
-
-/* ── Brand ── */
-.brand{text-align:center;margin-bottom:56px}
-.logo{
-  display:inline-flex;align-items:center;justify-content:center;
-  width:64px;height:64px;border-radius:16px;margin-bottom:20px;
-  background:linear-gradient(135deg,var(--accent),var(--accent2));
-  font-size:28px;font-weight:800;color:#fff;letter-spacing:-.02em;
-}
-.brand h1{
-  font-size:clamp(28px,5vw,40px);font-weight:800;letter-spacing:-.02em;
-  margin-bottom:8px;
-}
-.brand p{font-size:clamp(15px,2.5vw,18px);color:var(--fg2)}
-
-/* ── App Cards ── */
-.apps{
-  display:grid;grid-template-columns:1fr;gap:16px;
-  width:100%;margin-bottom:48px;
-}
-.app-card{
-  position:relative;display:grid;grid-template-columns:56px 1fr auto;align-items:center;gap:20px;
-  background:var(--card);border:1px solid var(--border);border-radius:16px;
-  padding:24px 28px;text-decoration:none;color:var(--fg);
-  box-shadow:var(--card-shadow);
-  transition:all .25s ease;
-}
-.app-card:hover{
-  background:var(--card-hover);box-shadow:var(--card-shadow-hover);
-  transform:translateY(-2px);border-color:var(--accent);
-}
-.app-icon{
-  width:56px;height:56px;border-radius:14px;
-  display:flex;align-items:center;justify-content:center;
-  font-size:26px;flex-shrink:0;object-fit:cover;
-}
-.app-icon.draftly{background:linear-gradient(135deg,#4f6df5,#7b8ff7)}
-.app-icon.jeter{background:linear-gradient(135deg,#e8453c,#ff6b5a)}
-.app-icon.omniwake{background:linear-gradient(135deg,#1a1a6e,#4040cc)}
-.app-icon.klave{background:linear-gradient(135deg,#2d6a4f,#52b788)}
-.app-icon.andante{background:linear-gradient(135deg,#1f5f74,#7fb7b3)}
-.app-icon.inscape{background:#1d1e26}
-.app-link{color:inherit;text-decoration:none}
-.app-link::after{content:"";position:absolute;inset:0;border-radius:16px}
-.platform a{display:inline-block;line-height:2;position:relative;color:inherit;text-underline-offset:2px}
-.platform a:hover{color:var(--accent)}
-.app-info h2{font-size:18px;font-weight:700;margin-bottom:4px}
-.platform{display:block;font-size:13px;color:var(--fg2);margin-top:5px}
-.app-info p{font-size:14px;color:var(--fg2);line-height:1.4}
-.app-arrow{
-  color:var(--fg3);font-size:20px;
-  transition:transform .2s ease;flex-shrink:0;
-}
-.app-card:hover .app-arrow{transform:translateX(4px);color:var(--accent)}
-
-@media(max-width:540px){
-  .app-card{grid-template-columns:48px 1fr auto;gap:14px;padding:18px 20px}
-  .app-icon{width:48px;height:48px;border-radius:12px;font-size:22px}
-  .app-info h2{font-size:16px}
-  .app-info p{font-size:13px}
-}
-
-/* ── Footer ── */
-footer{
-  text-align:center;padding:24px;font-size:13px;color:var(--fg3);
-  border-top:1px solid var(--border);
-}
-footer a{color:var(--fg2);text-decoration:none}
-footer a:hover{color:var(--accent)}
-</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "Velocity Craft", "url": "https://velocitycraft.app/", "inLanguage": "en", "description": "Write notes, keep a journal, or plan your day. Find an app for Android, iPhone, iPad, or Mac."}</script>
+<link rel="stylesheet" href="/assets/catalog.css">
+<link rel="alternate" hreflang="en" href="https://velocitycraft.app/">
+<link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/">
+<link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/">
+<link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/">
+<link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/">
+<link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/">
+<link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/">
+<link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/">
+<link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/">
+<link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/">
+<link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/">
+<link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/">
+<link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/">
+<link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/">
+<link rel="stylesheet" href="/assets/locales.css">
+<script defer src="/assets/locales.js"></script>
 </head>
 <body>
-
+<nav class="vc-bar" aria-label="Language">
+<details><summary aria-label="Language · English">
+<svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
+English</summary><div class="vc-options"><a href="/" lang="en" hreflang="en" dir="auto" aria-current="page">English</a><a href="/ko/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav>
 <main class="page">
-  <div class="brand">
-    <div class="logo">V</div>
-    <h1>Velocity Craft apps</h1>
-    <p>Write notes, keep a journal, or plan your day. Find an app for Android, iPhone, iPad, or Mac.</p>
-  </div>
-
-  <div class="apps">
-    <article class="app-card">
-      <img class="app-icon draftly" src="/assets/icons/draftly.png" alt="" width="56" height="56">
-      <div class="app-info">
-        <h2><a class="app-link" href="/draftly/">Draftly · Markdown notes</a></h2>
-        <p>Write in Markdown, organize notes in project folders, and search for an idea you want to revisit.</p>
-        <span class="platform">
-          <a href="https://play.google.com/store/apps/details?id=com.draftly.app" aria-label="Draftly for Android on Google Play">Google Play</a> ·
-          <a href="https://apps.apple.com/app/id6816679085?platform=iphone" aria-label="Draftly for iPhone and iPad on the App Store">App Store (iPhone &amp; iPad)</a>
-        </span>
-      </div>
-      <span class="app-arrow" aria-hidden="true">&rarr;</span>
-    </article>
-    <a href="/jeter-player/" class="app-card">
-      <img class="app-icon jeter" src="/assets/icons/jeter.png" alt="" width="56" height="56">
-      <div class="app-info">
-        <h2>Jeter Player · Video player</h2>
-        <p>Watch a recording from your phone, bookmark a scene, and add a memo at that exact moment.</p>
-        <span class="platform">Android</span>
-      </div>
-      <span class="app-arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <a href="/omniwake/" class="app-card">
-      <img class="app-icon omniwake" src="/assets/icons/omniwake.png" alt="" width="56" height="56">
-      <div class="app-info">
-        <h2>OmniWake · Video alarm clock</h2>
-        <p>Wake up to a video from your phone. Pick a family greeting for weekdays or a favorite concert clip for weekends.</p>
-        <span class="platform">Android</span>
-      </div>
-      <span class="app-arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <a href="/klave/" class="app-card">
-      <img class="app-icon klave" src="/assets/icons/klave.png" alt="" width="56" height="56">
-      <div class="app-info">
-        <h2>Klave · Markdown file editor</h2>
-        <p>Edit a folder of .md files on your phone, follow links between notes, or open a vault in Dropbox.</p>
-        <span class="platform">Android</span>
-      </div>
-      <span class="app-arrow" aria-hidden="true">&rarr;</span>
-    </a>
-    <article class="app-card">
-      <img class="app-icon andante" src="/assets/icons/andante.png" alt="" width="56" height="56">
-      <div class="app-info">
-        <h2><a class="app-link" href="/andante/">Andante · Daily planner</a></h2>
-        <p>See tasks beside your appointments, break projects into subtasks, and plan the next seven days.</p>
-        <span class="platform">
-          <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" aria-label="Andante for Android on Google Play">Google Play</a> ·
-          <a href="https://apps.apple.com/app/id6816678401?platform=iphone" aria-label="Andante for iPhone and iPad on the App Store">App Store (iPhone &amp; iPad)</a>
-        </span>
-      </div>
-      <span class="app-arrow" aria-hidden="true">&rarr;</span>
-    </article>
-    <article class="app-card">
-      <img class="app-icon inscape" src="/assets/icons/inscape.png" alt="" width="56" height="56">
-      <div class="app-info">
-        <h2><a class="app-link" href="/inscape/">Inscape · Private photo journal</a></h2>
-        <p>Write offline, add a photo to the day’s entry, and find it later by date or by a word you remember.</p>
-        <span class="platform">
-          <a href="https://play.google.com/store/apps/details?id=app.velocitycraft.inscape" aria-label="Inscape for Android on Google Play">Google Play</a> ·
-          <a href="https://apps.apple.com/app/id6827082985?platform=iphone" aria-label="Inscape for iPhone and iPad on the App Store">App Store (iPhone &amp; iPad)</a> ·
-          <a href="https://apps.apple.com/app/id6827082985?platform=mac" aria-label="Inscape on the Mac App Store">Mac App Store</a>
-        </span>
-      </div>
-      <span class="app-arrow" aria-hidden="true">&rarr;</span>
-    </article>
-  </div>
-</main>
-
-<footer>
-  Contact: <a href="mailto:velocitycraft.app+support@gmail.com">velocitycraft.app+support@gmail.com</a>
-</footer>
-
+<div class="brand"><div class="logo" aria-hidden="true">V</div>
+<h1>Velocity Craft apps</h1><p>Write notes, keep a journal, or plan your day. Find an app for Android, iPhone, iPad, or Mac.</p></div>
+<div class="apps"><article class="app-card"><img class="app-icon" src="/assets/icons/draftly.png" alt="" width="56" height="56">
+<div class="app-info"><h2><a class="app-link" href="/draftly/"><bdi>Draftly</bdi> · Markdown notes</a></h2>
+<p>Write in Markdown, organize notes in project folders, and search for an idea you want to revisit.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=com.draftly.app" dir="ltr" aria-label="Draftly · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6816679085?platform=iphone" dir="ltr" aria-label="Draftly · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a></div></div>
+<span class="app-arrow" aria-hidden="true">→</span></article><article class="app-card"><img class="app-icon" src="/assets/icons/jeter.png" alt="" width="56" height="56">
+<div class="app-info"><h2><a class="app-link" href="/jeter-player/"><bdi>Jeter Player</bdi> · Video player</a></h2>
+<p>Keep personal videos in the vault and bookmark a scene with a note so you can replay it later.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=com.jeter.player" dir="ltr" aria-label="Jeter Player · Google Play">Google Play</a></div></div>
+<span class="app-arrow" aria-hidden="true">→</span></article><article class="app-card"><img class="app-icon" src="/assets/icons/omniwake.png" alt="" width="56" height="56">
+<div class="app-info"><h2><a class="app-link" href="/omniwake/"><bdi>OmniWake</bdi> · Video alarm clock</a></h2>
+<p>Wake up to a video from your phone. Pick a family greeting for weekdays or a favorite concert clip for weekends.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.omniwake" dir="ltr" aria-label="OmniWake · Google Play">Google Play</a></div></div>
+<span class="app-arrow" aria-hidden="true">→</span></article><article class="app-card"><img class="app-icon" src="/assets/icons/klave.png" alt="" width="56" height="56">
+<div class="app-info"><h2><a class="app-link" href="/klave/"><bdi>Klave</bdi> · Markdown file editor</a></h2>
+<p>Edit a folder of .md files on your phone, follow links between notes, or open a vault in Dropbox.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" dir="ltr" aria-label="Klave · Google Play">Google Play</a></div></div>
+<span class="app-arrow" aria-hidden="true">→</span></article><article class="app-card"><img class="app-icon" src="/assets/icons/andante.png" alt="" width="56" height="56">
+<div class="app-info"><h2><a class="app-link" href="/andante/"><bdi>Andante</bdi> · Daily planner</a></h2>
+<p>See tasks beside your appointments, break projects into subtasks, and plan the next seven days.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.andante" dir="ltr" aria-label="Andante · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6816678401?platform=iphone" dir="ltr" aria-label="Andante · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a></div></div>
+<span class="app-arrow" aria-hidden="true">→</span></article><article class="app-card"><img class="app-icon" src="/assets/icons/inscape.png" alt="" width="56" height="56">
+<div class="app-info"><h2><a class="app-link" href="/inscape/"><bdi>Inscape</bdi> · Private photo journal</a></h2>
+<p>Write offline, add a photo to the day’s entry, and find it later by date or by a word you remember.</p><div class="platform"><a href="https://play.google.com/store/apps/details?id=app.velocitycraft.inscape" dir="ltr" aria-label="Inscape · Google Play">Google Play</a><a href="https://apps.apple.com/app/id6827082985?platform=iphone" dir="ltr" aria-label="Inscape · App Store (iPhone &amp; iPad)">App Store (iPhone &amp; iPad)</a><a href="https://apps.apple.com/app/id6827082985?platform=mac" dir="ltr" aria-label="Inscape · Mac App Store">Mac App Store</a></div></div>
+<span class="app-arrow" aria-hidden="true">→</span></article></div></main>
+<footer><a href="https://divib.io/?lang=en" dir="ltr">divib.io ↗</a>
+<a href="mailto:velocitycraft.app+support@gmail.com">Contact · <bdi>velocitycraft.app+support@gmail.com</bdi></a></footer>
 </body>
 </html>
