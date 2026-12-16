@@ -1,5 +1,8 @@
 """Generate canonical URLs and localized sitemap entries for GitHub Pages."""
 
+import sys
+sys.dont_write_bytecode = True
+from catalog import generate
 from collections import defaultdict
 from pathlib import Path
 import re
@@ -27,6 +30,7 @@ def add_canonical(path, html, url):
         path.write_text(html.replace('</title>', f'</title>\n<link rel="canonical" href="{url}">', 1))
 
 
+catalog = generate()
 pages = {}
 translations = defaultdict(dict)
 for path in sorted(ROOT.rglob('*.html')):
@@ -42,9 +46,9 @@ for path in sorted(ROOT.rglob('*.html')):
             add_canonical(path, html, url_for(english))
         continue
     url = url_for(path)
-    add_canonical(path, html, url)
     if 'mac-testflight' in path.parts or re.search(r'name=["\']robots["\'][^>]*noindex', html, re.I):
         continue
+    add_canonical(path, html, url)
     if path.relative_to(ROOT).parts[0] in UNRELEASED_APPS:
         continue
     pages[path] = url
@@ -65,7 +69,7 @@ urlset = ET.Element(f'{{{SITEMAP}}}urlset')
 for path, url in pages.items():
     entry = ET.SubElement(urlset, f'{{{SITEMAP}}}url')
     ET.SubElement(entry, f'{{{SITEMAP}}}loc').text = url
-    family = {} if path in PLATFORM_PRIVACY_DIRECTORIES else translations.get(path.parent, {})
+    family = {} if path in PLATFORM_PRIVACY_DIRECTORIES else catalog.get(path, translations.get(path.parent, {}))
     if len(family) > 1:
         for lang, href in sorted(family.items()):
             ET.SubElement(entry, f'{{{XHTML}}}link', rel='alternate', hreflang=lang, href=href)

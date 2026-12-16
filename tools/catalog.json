@@ -1,0 +1,790 @@
+{
+  "en": {
+    "name": "English",
+    "language": "Language",
+    "title": "Velocity Craft apps",
+    "intro": "Write notes, keep a journal, or plan your day. Find an app for Android, iPhone, iPad, or Mac.",
+    "all": "All apps",
+    "contact": "Contact",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "tips": "Try it",
+    "guide": "Read the guide",
+    "apps": {
+      "draftly": {
+        "tag": "Markdown notes",
+        "desc": "Write in Markdown, organize notes in project folders, and search for an idea you want to revisit.",
+        "tips": []
+      },
+      "jeter-player": {
+        "tag": "Video player",
+        "desc": "Keep personal videos in the vault and bookmark a scene with a note so you can replay it later.",
+        "tips": []
+      },
+      "omniwake": {
+        "tag": "Video alarm clock",
+        "desc": "Wake up to a video from your phone. Pick a family greeting for weekdays or a favorite concert clip for weekends.",
+        "tips": []
+      },
+      "klave": {
+        "tag": "Markdown file editor",
+        "desc": "Edit a folder of .md files on your phone, follow links between notes, or open a vault in Dropbox.",
+        "tips": []
+      },
+      "andante": {
+        "tag": "Daily planner",
+        "desc": "See tasks beside your appointments, break projects into subtasks, and plan the next seven days.",
+        "tips": []
+      },
+      "inscape": {
+        "tag": "Private photo journal",
+        "desc": "Write offline, add a photo to the day’s entry, and find it later by date or by a word you remember.",
+        "tips": []
+      }
+    }
+  },
+  "ko": {
+    "name": "한국어",
+    "language": "언어 선택",
+    "title": "Velocity Craft 앱",
+    "intro": "아이디어를 적고, 하루를 계획하고, 기억하고 싶은 순간을 남겨 보세요. Android, iPhone, iPad, Mac에서 쓸 수 있는 앱을 만나 보세요.",
+    "all": "전체 앱",
+    "contact": "문의",
+    "privacy": "개인정보 처리방침",
+    "terms": "이용약관",
+    "tips": "이렇게 써 보세요",
+    "guide": "사용법 자세히 보기",
+    "apps": {
+      "draftly": {
+        "tag": "마크다운 노트",
+        "desc": "떠오른 생각을 마크다운으로 적고 프로젝트별 폴더에 모아 두세요. 기억나는 단어 하나로 예전 노트를 찾을 수 있어요.",
+        "tips": [
+          "회의마다 새 노트를 만들고 제목에 날짜를 넣어 보세요. 결정한 일은 소제목 아래에, 다음 주에 할 일은 체크리스트에 적습니다.",
+          "다음 회의 전에는 프로젝트 폴더를 열고 거래처 이름을 검색해 보세요. 지난번에 어떤 이야기를 나눴는지 바로 이어 볼 수 있어요."
+        ]
+      },
+      "jeter-player": {
+        "tag": "동영상 플레이어",
+        "desc": "나만 볼 영상은 금고에 따로 보관하세요. 다시 보고 싶은 장면은 메모와 함께 북마크할 수 있어요.",
+        "tips": [
+          "라이브러리에서 연습 영상 옆의 ⋮ 메뉴를 열고 ‘잠금 폴더로 이동’을 선택하세요. 방패 아이콘을 누르고 기기 인증을 거치면 다시 볼 수 있습니다.",
+          "영어 인터뷰에서 따라 하고 싶은 문장이 나오면 3초 전으로 돌아가 북마크하세요. 메모에 질문을 남겨 두면 다음 날 대답부터 연습할 수 있어요."
+        ]
+      },
+      "omniwake": {
+        "tag": "동영상 알람",
+        "desc": "휴대폰에 저장한 동영상으로 아침을 시작하세요. 평일에는 가족의 인사로, 주말에는 좋아하는 공연 장면으로 눈을 떠 보세요.",
+        "tips": [
+          "알람을 만들 때 ‘동영상 알람’을 선택하고 갤러리에서 영상을 고르세요. 운동하는 날에는 지난 대회에서 결승선을 통과한 순간을 틀어 보세요.",
+          "반복 요일이나 간격을 정하고 쉬는 날에는 다음 알람만 건너뛰세요. 무료 플랜의 동영상 알람에는 보상형 광고로 모은 Spark가 필요합니다."
+        ]
+      },
+      "klave": {
+        "tag": "마크다운 파일 편집기",
+        "desc": "휴대폰이나 Dropbox에 있는 .md 파일을 바로 편집하고 노트 사이의 링크를 따라가세요.",
+        "tips": [
+          "컴퓨터에서 쓰던 마크다운 폴더를 휴대폰에서 열어 보세요. 기존 파일을 직접 수정하므로 별도의 노트 형식으로 옮길 필요가 없어요.",
+          "글을 쓰면서 제목과 목록을 넣고 미리보기에서 읽어 보세요. 업무 자료와 개인 글은 서로 다른 폴더로 나누어 오갈 수 있습니다."
+        ]
+      },
+      "andante": {
+        "tag": "일정과 할 일 관리",
+        "desc": "약속과 할 일을 함께 보고 큰 작업을 작은 단계로 나누세요. 앞으로 7일간의 계획을 한눈에 볼 수 있어요.",
+        "tips": [
+          "보고서 마감일을 정한 뒤 ‘자료 찾기’, ‘초안 쓰기’, ‘검토 요청하기’를 하위 작업으로 넣어 보세요.",
+          "다음 7일 화면에서 회의가 적은 날을 골라 초안을 쓰고, 매주 반복되는 업무에는 반복 알림을 설정하세요."
+        ]
+      },
+      "inscape": {
+        "tag": "나만의 사진 일기",
+        "desc": "인터넷이 없어도 사진과 글로 하루를 남기세요. 날짜나 기억나는 단어로 지난 기록을 찾아볼 수 있어요.",
+        "tips": [
+          "여행 사진 한 장에 그날 들었던 말 한마디를 적어 보세요. 뒤늦게 일기를 쓰더라도 실제로 여행한 날짜에 맞춰 기록할 수 있어요.",
+          "나중에 달력에서 날짜를 고르거나 장소 이름을 검색해 그날을 다시 만나세요. 혼자 간직하고 싶은 일기는 앱 잠금으로 보호하세요."
+        ]
+      }
+    }
+  },
+  "ja": {
+    "name": "日本語",
+    "language": "言語を選択",
+    "title": "Velocity Craft のアプリ",
+    "intro": "アイデアを書き留め、予定を立て、思い出を残す。Android、iPhone、iPad、Mac で使えるアプリをご紹介します。",
+    "all": "すべてのアプリ",
+    "contact": "お問い合わせ",
+    "privacy": "プライバシー",
+    "terms": "利用規約",
+    "tips": "こんな使い方も",
+    "guide": "使い方を読む",
+    "apps": {
+      "draftly": {
+        "tag": "Markdown ノート",
+        "desc": "考えを Markdown で書き、プロジェクト別に整理。覚えている言葉で以前のメモを探せます。",
+        "tips": [
+          "会議ごとに日付を付けたノートを作成。決定事項は見出しの下に、次にやることはチェックリストにまとめます。",
+          "次の打ち合わせ前に取引先の名前を検索すれば、前回の続きから話せます。"
+        ]
+      },
+      "jeter-player": {
+        "tag": "動画プレーヤー",
+        "desc": "個人的な動画は金庫へ。お気に入りの場面にはメモ付きのブックマークを残せます。",
+        "tips": [
+          "動画の横の ⋮ からロックされたフォルダーに移動し、盾のアイコンから端末認証で開きます。",
+          "英語の返答の3秒前に印を付け、質問をメモしましょう。翌日は自分で答えてから続きを再生します。"
+        ]
+      },
+      "omniwake": {
+        "tag": "動画目覚まし",
+        "desc": "平日は家族の挨拶、週末は好きなライブ映像。スマホの動画で目を覚ましましょう。",
+        "tips": [
+          "アラームごとに端末の動画を選べます。走る日にはゴールの瞬間を流してみましょう。",
+          "曜日や間隔を指定し、休日だけ次の1回をスキップ。無料プランの動画アラームにはリワード広告で得る Spark が必要です。"
+        ]
+      },
+      "klave": {
+        "tag": "Markdown ファイル編集",
+        "desc": "スマホや Dropbox の .md ファイルを直接編集し、リンクでメモを行き来できます。",
+        "tips": [
+          "パソコンで使っているフォルダーを開いて、そのまま既存のファイルに書き込めます。",
+          "見出しやリストを追加し、プレビューで仕上がりを確認。仕事と趣味でフォルダーを切り替えられます。"
+        ]
+      },
+      "andante": {
+        "tag": "予定とタスクの管理",
+        "desc": "予定とタスクを並べて確認し、大きな仕事を分けて次の7日間を計画できます。",
+        "tips": [
+          "報告書の締め切りを決め、資料集め、執筆、確認依頼をサブタスクにします。",
+          "会議の少ない日に執筆時間を確保。毎週の仕事には繰り返し通知を設定できます。"
+        ]
+      },
+      "inscape": {
+        "tag": "プライベート写真日記",
+        "desc": "オフラインで写真と言葉を残し、日付や覚えている単語で振り返れます。",
+        "tips": [
+          "旅の写真にその日聞いた言葉を添えましょう。後からでも旅行した日付で記録できます。",
+          "カレンダーや地名の検索で思い出をたどり、大切な記録はアプリロックで守れます。"
+        ]
+      }
+    }
+  },
+  "zh-Hans": {
+    "name": "简体中文",
+    "language": "选择语言",
+    "title": "Velocity Craft 应用",
+    "intro": "记下灵感，安排日程，留住值得回味的瞬间。探索适用于 Android、iPhone、iPad 和 Mac 的应用。",
+    "all": "全部应用",
+    "contact": "联系我们",
+    "privacy": "隐私政策",
+    "terms": "使用条款",
+    "tips": "试试这样用",
+    "guide": "查看使用指南",
+    "apps": {
+      "draftly": {
+        "tag": "Markdown 笔记",
+        "desc": "用 Markdown 记录想法，按项目分文件夹，凭记得的关键词找回旧笔记。",
+        "tips": [
+          "每次会议新建一条带日期的笔记，用标题整理决定，用清单列出后续任务。",
+          "下次开会前搜索客户名称，接着上次的讨论往下聊。"
+        ]
+      },
+      "jeter-player": {
+        "tag": "视频播放器",
+        "desc": "把私人视频放进保险箱，为喜欢的片段添加带备注的书签。",
+        "tips": [
+          "点视频旁的 ⋮，移到锁定文件夹。点盾牌图标，通过设备验证后即可查看。",
+          "想练英语听力？在回答前三秒加书签，把问题记下来。下次先试着自己回答。"
+        ]
+      },
+      "omniwake": {
+        "tag": "视频闹钟",
+        "desc": "用手机里的视频叫醒自己。工作日听家人道早安，周末重温喜欢的演唱会。",
+        "tips": [
+          "为每个闹钟选择不同的视频。晨跑那天，试试播放自己冲过终点的画面。",
+          "按星期或间隔重复，休息日只跳过下一次。免费版的视频闹钟需要通过激励广告获取 Spark。"
+        ]
+      },
+      "klave": {
+        "tag": "Markdown 文件编辑器",
+        "desc": "直接编辑手机或 Dropbox 里的 .md 文件，通过链接在笔记间跳转。",
+        "tips": [
+          "打开电脑上常用的文件夹，直接修改原文件，无需转换格式。",
+          "添加标题和列表后预览排版，在工作与个人文件夹间切换。"
+        ]
+      },
+      "andante": {
+        "tag": "日程和任务管理",
+        "desc": "对照日历安排待办事项，拆分大任务，规划未来七天。",
+        "tips": [
+          "设置报告截止日期，再添加收集资料、写初稿和请人审阅等子任务。",
+          "挑会议少的日子写作，给每周例行工作设置重复提醒。"
+        ]
+      },
+      "inscape": {
+        "tag": "私人照片日记",
+        "desc": "离线写日记、添加照片，按日期或关键词找回记忆。",
+        "tips": [
+          "给旅行照片配上当天听到的一句话。回来后也可以按出游日期补记。",
+          "在日历中查找或搜索地名，用应用锁保护私人记录。"
+        ]
+      }
+    }
+  },
+  "zh-Hant": {
+    "name": "繁體中文",
+    "language": "選擇語言",
+    "title": "Velocity Craft 應用程式",
+    "intro": "記下靈感、安排日程、留住值得回味的瞬間。探索適用於 Android、iPhone、iPad 和 Mac 的 App。",
+    "all": "全部 App",
+    "contact": "聯絡我們",
+    "privacy": "隱私權政策",
+    "terms": "使用條款",
+    "tips": "試試這樣用",
+    "guide": "查看使用指南",
+    "apps": {
+      "draftly": {
+        "tag": "Markdown 筆記",
+        "desc": "用 Markdown 記錄想法，按專案分資料夾，憑記得的關鍵字找回舊筆記。",
+        "tips": [
+          "每次會議新增一則附日期的筆記，用標題整理決議，用清單列出後續工作。",
+          "下次開會前搜尋客戶名稱，接著上次的討論往下聊。"
+        ]
+      },
+      "jeter-player": {
+        "tag": "影片播放器",
+        "desc": "把私人影片放進保險箱，為喜歡的片段加上附註書籤。",
+        "tips": [
+          "點影片旁的 ⋮，移到鎖定資料夾。點盾牌圖示，通過裝置驗證後即可查看。",
+          "想練英文聽力？在回答前三秒加書籤，把問題記下來。下次先試著自己回答。"
+        ]
+      },
+      "omniwake": {
+        "tag": "影片鬧鐘",
+        "desc": "用手機裡的影片叫醒自己。平日聽家人道早安，週末重溫喜歡的演唱會。",
+        "tips": [
+          "為每個鬧鐘選擇不同的影片。晨跑那天，試試播放自己衝過終點的畫面。",
+          "按星期或間隔重複，休假時只跳過下一次。免費版影片鬧鐘須透過獎勵廣告取得 Spark。"
+        ]
+      },
+      "klave": {
+        "tag": "Markdown 檔案編輯器",
+        "desc": "直接編輯手機或 Dropbox 裡的 .md 檔案，透過連結在筆記間跳轉。",
+        "tips": [
+          "開啟電腦上常用的資料夾，直接修改原始檔案，無須轉換格式。",
+          "加入標題和清單後預覽排版，在工作與個人資料夾間切換。"
+        ]
+      },
+      "andante": {
+        "tag": "行事曆與待辦事項",
+        "desc": "對照行事曆安排待辦事項，拆分大型任務，規劃未來七天。",
+        "tips": [
+          "設定報告截止日，再加入蒐集資料、寫初稿和請人審閱等子任務。",
+          "挑會議少的日子寫作，為每週例行工作設定重複提醒。"
+        ]
+      },
+      "inscape": {
+        "tag": "私人相片日記",
+        "desc": "離線寫日記、加入相片，按日期或關鍵字找回回憶。",
+        "tips": [
+          "為旅行相片配上當天聽到的一句話。回來後也能按出遊日期補記。",
+          "在行事曆中尋找或搜尋地名，用 App 鎖保護私人紀錄。"
+        ]
+      }
+    }
+  },
+  "es": {
+    "name": "Español",
+    "language": "Elegir idioma",
+    "title": "Aplicaciones de Velocity Craft",
+    "intro": "Toma notas, planifica tu día y guarda recuerdos. Encuentra tu aplicación para Android, iPhone, iPad o Mac.",
+    "all": "Todas las aplicaciones",
+    "contact": "Contacto",
+    "privacy": "Privacidad",
+    "terms": "Condiciones",
+    "tips": "Ideas para empezar",
+    "guide": "Leer la guía",
+    "apps": {
+      "draftly": {
+        "tag": "Notas en Markdown",
+        "desc": "Escribe en Markdown, organiza las notas en carpetas y encuentra ideas por palabra clave.",
+        "tips": [
+          "Crea una nota con fecha por reunión. Usa títulos para los acuerdos y una lista para las tareas.",
+          "Busca el nombre del cliente antes de volver a hablar con él y retoma la conversación."
+        ]
+      },
+      "jeter-player": {
+        "tag": "Reproductor de vídeo",
+        "desc": "Guarda vídeos privados en la caja fuerte y marca escenas con una nota para volver a verlas.",
+        "tips": [
+          "Abre ⋮ junto al vídeo y muévelo a la carpeta bloqueada. Toca el escudo y autentícate en el móvil.",
+          "Marca tres segundos antes de una respuesta en inglés. Anota la pregunta e intenta contestar antes de escucharla."
+        ]
+      },
+      "omniwake": {
+        "tag": "Alarma con vídeo",
+        "desc": "Despierta con un vídeo del móvil. Elige un saludo familiar entre semana y un concierto el fin de semana.",
+        "tips": [
+          "Asigna un vídeo a cada alarma. Para salir a correr, reproduce el momento en que cruzaste la meta.",
+          "Elige días o intervalos y omite una alarma cuando descanses. El plan gratuito usa Spark que se obtiene viendo anuncios con recompensa."
+        ]
+      },
+      "klave": {
+        "tag": "Editor de archivos Markdown",
+        "desc": "Edita archivos .md en el móvil o en Dropbox y sigue los enlaces entre notas.",
+        "tips": [
+          "Abre la carpeta que usas en el ordenador y edita los archivos originales sin convertirlos.",
+          "Añade títulos y listas, revisa la vista previa y cambia entre carpetas personales y de trabajo."
+        ]
+      },
+      "andante": {
+        "tag": "Agenda diaria",
+        "desc": "Consulta citas y tareas juntas, divide proyectos en pasos y organiza los próximos siete días.",
+        "tips": [
+          "Pon fecha al informe y crea subtareas para investigar, redactar y pedir una revisión.",
+          "Reserva un día con pocas reuniones para escribir y programa recordatorios semanales."
+        ]
+      },
+      "inscape": {
+        "tag": "Diario privado con fotos",
+        "desc": "Escribe sin conexión, añade fotos y encuentra entradas por fecha o palabra.",
+        "tips": [
+          "Guarda una frase junto a una foto de viaje. Puedes fechar la entrada el día del viaje aunque escribas después.",
+          "Busca un lugar o una fecha en el calendario y protege el diario con el bloqueo de la aplicación."
+        ]
+      }
+    }
+  },
+  "pt-BR": {
+    "name": "Português (Brasil)",
+    "language": "Escolher idioma",
+    "title": "Apps da Velocity Craft",
+    "intro": "Anote ideias, planeje o dia e guarde lembranças. Escolha um app para Android, iPhone, iPad ou Mac.",
+    "all": "Todos os apps",
+    "contact": "Contato",
+    "privacy": "Privacidade",
+    "terms": "Termos",
+    "tips": "Ideias para começar",
+    "guide": "Ver guia",
+    "apps": {
+      "draftly": {
+        "tag": "Notas em Markdown",
+        "desc": "Escreva em Markdown, organize notas por projeto e encontre ideias por palavra-chave.",
+        "tips": [
+          "Crie uma nota datada por reunião. Use títulos para decisões e listas para as próximas tarefas.",
+          "Busque o nome do cliente antes da próxima conversa para retomar os assuntos pendentes."
+        ]
+      },
+      "jeter-player": {
+        "tag": "Reprodutor de vídeo",
+        "desc": "Guarde vídeos pessoais no cofre e marque cenas favoritas com anotações.",
+        "tips": [
+          "Abra ⋮ ao lado do vídeo e mova para a pasta bloqueada. Toque no escudo e confirme sua identidade no celular.",
+          "Marque três segundos antes de uma resposta em inglês. Anote a pergunta e tente responder antes de ouvir."
+        ]
+      },
+      "omniwake": {
+        "tag": "Despertador com vídeo",
+        "desc": "Acorde com um vídeo do celular. Escolha um bom-dia da família durante a semana e um show no sábado.",
+        "tips": [
+          "Escolha um vídeo para cada alarme. No dia da corrida, reveja o momento em que cruzou a linha de chegada.",
+          "Defina dias ou intervalos e pule um alarme na folga. No plano grátis, alarmes com vídeo usam Spark obtido com anúncios recompensados."
+        ]
+      },
+      "klave": {
+        "tag": "Editor de arquivos Markdown",
+        "desc": "Edite arquivos .md no celular ou Dropbox e siga links entre notas.",
+        "tips": [
+          "Abra a pasta do computador e edite os arquivos originais sem converter nada.",
+          "Inclua títulos e listas, confira a prévia e alterne entre pastas pessoais e de trabalho."
+        ]
+      },
+      "andante": {
+        "tag": "Agenda diária",
+        "desc": "Veja tarefas ao lado dos compromissos e planeje os próximos sete dias.",
+        "tips": [
+          "Marque o prazo do relatório e crie subtarefas para pesquisa, redação e revisão.",
+          "Escolha um dia com poucas reuniões para escrever e programe lembretes recorrentes."
+        ]
+      },
+      "inscape": {
+        "tag": "Diário pessoal com fotos",
+        "desc": "Escreva offline, adicione fotos e encontre entradas pela data ou por uma palavra.",
+        "tips": [
+          "Guarde uma frase com a foto de uma viagem. Mesmo escrevendo depois, use a data em que tudo aconteceu.",
+          "Busque o lugar ou a data e use o bloqueio do app para proteger o diário."
+        ]
+      }
+    }
+  },
+  "fr": {
+    "name": "Français",
+    "language": "Choisir la langue",
+    "title": "Applications Velocity Craft",
+    "intro": "Notez une idée, organisez votre journée ou tenez un journal sur Android, iPhone, iPad et Mac.",
+    "all": "Toutes les applications",
+    "contact": "Contact",
+    "privacy": "Confidentialité",
+    "terms": "Conditions",
+    "tips": "Pour commencer",
+    "guide": "Lire le guide",
+    "apps": {
+      "draftly": {
+        "tag": "Notes en Markdown",
+        "desc": "Écrivez en Markdown, classez vos notes par projet et retrouvez une idée par mot-clé.",
+        "tips": [
+          "Créez une note datée par réunion. Utilisez les titres pour les décisions et une liste pour les tâches.",
+          "Avant le prochain appel, recherchez le nom du client pour reprendre le fil."
+        ]
+      },
+      "jeter-player": {
+        "tag": "Lecteur vidéo",
+        "desc": "Gardez vos vidéos personnelles dans le coffre et annotez vos scènes préférées avec des signets.",
+        "tips": [
+          "Dans le menu ⋮ de la vidéo, choisissez le dossier verrouillé. Touchez le bouclier et authentifiez-vous sur le téléphone.",
+          "Placez un signet trois secondes avant une réponse en anglais. Notez la question et répondez avant de reprendre la lecture."
+        ]
+      },
+      "omniwake": {
+        "tag": "Réveil vidéo",
+        "desc": "Réveillez-vous avec une vidéo de votre téléphone. Un bonjour en famille en semaine, un concert le week-end.",
+        "tips": [
+          "Choisissez une vidéo par alarme. Les jours de course, revivez votre passage sur la ligne d’arrivée.",
+          "Programmez les jours ou les intervalles et sautez une alarme le jour de repos. En version gratuite, les réveils vidéo utilisent des Spark obtenus en regardant des publicités récompensées."
+        ]
+      },
+      "klave": {
+        "tag": "Éditeur de fichiers Markdown",
+        "desc": "Modifiez vos fichiers .md sur le téléphone ou dans Dropbox et suivez les liens entre les notes.",
+        "tips": [
+          "Ouvrez votre dossier habituel et travaillez directement dans les fichiers existants sans conversion.",
+          "Ajoutez des titres et des listes, vérifiez l’aperçu et passez de vos dossiers privés aux dossiers professionnels."
+        ]
+      },
+      "andante": {
+        "tag": "Agenda quotidien",
+        "desc": "Visualisez tâches et rendez-vous ensemble et planifiez les sept prochains jours.",
+        "tips": [
+          "Fixez une échéance au rapport et créez des sous-tâches pour les recherches, la rédaction et la relecture.",
+          "Choisissez un jour calme pour écrire et programmez des rappels récurrents."
+        ]
+      },
+      "inscape": {
+        "tag": "Journal photo privé",
+        "desc": "Écrivez hors ligne, ajoutez une photo et retrouvez une entrée par date ou par mot.",
+        "tips": [
+          "Associez une phrase à une photo de voyage. Vous pouvez dater l’entrée du jour du voyage même après votre retour.",
+          "Recherchez un lieu ou une date et protégez votre journal avec le verrouillage de l’application."
+        ]
+      }
+    }
+  },
+  "de": {
+    "name": "Deutsch",
+    "language": "Sprache wählen",
+    "title": "Apps von Velocity Craft",
+    "intro": "Ideen notieren, den Tag planen und Erinnerungen festhalten. Entdecke Apps für Android, iPhone, iPad und Mac.",
+    "all": "Alle Apps",
+    "contact": "Kontakt",
+    "privacy": "Datenschutz",
+    "terms": "Nutzungsbedingungen",
+    "tips": "So geht’s",
+    "guide": "Anleitung lesen",
+    "apps": {
+      "draftly": {
+        "tag": "Markdown-Notizen",
+        "desc": "Schreibe in Markdown, sortiere Notizen nach Projekt und finde Ideen per Stichwort wieder.",
+        "tips": [
+          "Lege für jede Besprechung eine datierte Notiz an. Nutze Überschriften für Beschlüsse und eine Checkliste für Aufgaben.",
+          "Suche vor dem nächsten Anruf nach dem Kundennamen, um an das Gespräch anzuknüpfen."
+        ]
+      },
+      "jeter-player": {
+        "tag": "Videoplayer",
+        "desc": "Bewahre private Videos im Tresor auf und markiere Lieblingsszenen mit einer Notiz.",
+        "tips": [
+          "Verschiebe das Video über ⋮ in den gesperrten Ordner. Tippe auf das Schild und bestätige deine Identität am Gerät.",
+          "Setze drei Sekunden vor einer englischen Antwort ein Lesezeichen. Notiere die Frage und antworte beim nächsten Mal zuerst selbst."
+        ]
+      },
+      "omniwake": {
+        "tag": "Videowecker",
+        "desc": "Lass dich von einem Video auf deinem Handy wecken. Unter der Woche grüßt die Familie, am Wochenende läuft ein Konzert.",
+        "tips": [
+          "Wähle für jeden Alarm ein eigenes Video. An Lauftagen kannst du deinen letzten Zieleinlauf noch einmal erleben.",
+          "Lege Wochentage oder Intervalle fest und überspringe einzelne Termine. In der Gratisversion benötigen Videoalarme Spark aus Belohnungsanzeigen."
+        ]
+      },
+      "klave": {
+        "tag": "Markdown-Dateieditor",
+        "desc": "Bearbeite .md-Dateien auf dem Handy oder in Dropbox und folge Links zwischen Notizen.",
+        "tips": [
+          "Öffne den Ordner vom Computer und arbeite direkt in den bestehenden Dateien.",
+          "Füge Überschriften und Listen hinzu, prüfe die Vorschau und wechsle zwischen privaten und beruflichen Ordnern."
+        ]
+      },
+      "andante": {
+        "tag": "Tagesplaner",
+        "desc": "Sieh Termine und Aufgaben nebeneinander und plane die nächsten sieben Tage.",
+        "tips": [
+          "Setze eine Frist für den Bericht und erstelle Teilaufgaben für Recherche, Entwurf und Korrektur.",
+          "Wähle einen Tag mit wenigen Terminen zum Schreiben und richte wöchentliche Erinnerungen ein."
+        ]
+      },
+      "inscape": {
+        "tag": "Privates Fototagebuch",
+        "desc": "Schreibe offline, füge Fotos hinzu und finde Einträge über Datum oder Stichwort.",
+        "tips": [
+          "Halte einen Satz zu einem Reisefoto fest. Auch nach der Heimkehr kannst du das Datum der Reise wählen.",
+          "Suche nach dem Ort oder Tag und schütze dein Tagebuch mit der App-Sperre."
+        ]
+      }
+    }
+  },
+  "id": {
+    "name": "Bahasa Indonesia",
+    "language": "Pilih bahasa",
+    "title": "Aplikasi Velocity Craft",
+    "intro": "Catat ide, atur jadwal, dan simpan kenangan di Android, iPhone, iPad, atau Mac.",
+    "all": "Semua aplikasi",
+    "contact": "Kontak",
+    "privacy": "Privasi",
+    "terms": "Ketentuan",
+    "tips": "Coba cara ini",
+    "guide": "Baca panduan",
+    "apps": {
+      "draftly": {
+        "tag": "Catatan Markdown",
+        "desc": "Tulis dalam Markdown, kelompokkan catatan per proyek, dan cari ide lewat kata kunci.",
+        "tips": [
+          "Buat catatan bertanggal untuk setiap rapat. Pisahkan keputusan dengan judul dan catat tindak lanjut dalam daftar tugas.",
+          "Cari nama klien sebelum pertemuan berikutnya untuk melanjutkan pembahasan."
+        ]
+      },
+      "jeter-player": {
+        "tag": "Pemutar video",
+        "desc": "Simpan video pribadi di brankas dan tandai adegan favorit dengan catatan.",
+        "tips": [
+          "Buka ⋮ di samping video dan pindahkan ke folder terkunci. Ketuk perisai lalu lakukan verifikasi di ponsel.",
+          "Tandai tiga detik sebelum jawaban bahasa Inggris. Catat pertanyaannya lalu coba jawab sebelum melanjutkan video."
+        ]
+      },
+      "omniwake": {
+        "tag": "Alarm video",
+        "desc": "Bangun dengan video dari ponsel. Pilih sapaan keluarga pada hari kerja dan rekaman konser saat akhir pekan.",
+        "tips": [
+          "Pilih video berbeda untuk setiap alarm. Saat akan berlari, putar momen ketika kamu melewati garis finis.",
+          "Atur hari atau interval dan lewati satu alarm saat libur. Versi gratis menggunakan Spark dari iklan berhadiah untuk alarm video."
+        ]
+      },
+      "klave": {
+        "tag": "Editor berkas Markdown",
+        "desc": "Edit berkas .md di ponsel atau Dropbox dan ikuti tautan antarcatatan.",
+        "tips": [
+          "Buka folder dari komputer dan edit berkas asli tanpa konversi.",
+          "Tambahkan judul dan daftar, periksa pratinjau, lalu beralih antara folder pribadi dan kerja."
+        ]
+      },
+      "andante": {
+        "tag": "Agenda harian",
+        "desc": "Lihat tugas bersama jadwal dan rencanakan tujuh hari ke depan.",
+        "tips": [
+          "Tentukan tenggat laporan dan bagi menjadi riset, penulisan, serta peninjauan.",
+          "Pilih hari yang sepi rapat untuk menulis dan atur pengingat mingguan."
+        ]
+      },
+      "inscape": {
+        "tag": "Jurnal foto pribadi",
+        "desc": "Tulis secara offline, tambahkan foto, dan cari catatan lewat tanggal atau kata kunci.",
+        "tips": [
+          "Simpan satu kalimat bersama foto perjalanan. Kamu bisa memilih tanggal perjalanan setelah pulang.",
+          "Cari tempat atau tanggal dan lindungi jurnal dengan kunci aplikasi."
+        ]
+      }
+    }
+  },
+  "vi": {
+    "name": "Tiếng Việt",
+    "language": "Chọn ngôn ngữ",
+    "title": "Ứng dụng Velocity Craft",
+    "intro": "Ghi lại ý tưởng, lên lịch và lưu giữ kỷ niệm trên Android, iPhone, iPad hoặc Mac.",
+    "all": "Tất cả ứng dụng",
+    "contact": "Liên hệ",
+    "privacy": "Quyền riêng tư",
+    "terms": "Điều khoản",
+    "tips": "Gợi ý sử dụng",
+    "guide": "Xem hướng dẫn",
+    "apps": {
+      "draftly": {
+        "tag": "Ghi chú Markdown",
+        "desc": "Viết bằng Markdown, sắp xếp theo dự án và tìm lại ý tưởng bằng từ khóa.",
+        "tips": [
+          "Tạo ghi chú có ngày cho mỗi cuộc họp. Dùng tiêu đề cho các quyết định và danh sách cho việc cần làm.",
+          "Tìm tên khách hàng trước cuộc hẹn để tiếp tục câu chuyện lần trước."
+        ]
+      },
+      "jeter-player": {
+        "tag": "Trình phát video",
+        "desc": "Cất video cá nhân vào két riêng tư và đánh dấu cảnh yêu thích kèm ghi chú.",
+        "tips": [
+          "Mở ⋮ bên cạnh video và chuyển vào thư mục bị khóa. Chạm biểu tượng khiên rồi xác thực trên điện thoại.",
+          "Đánh dấu ba giây trước câu trả lời tiếng Anh. Ghi lại câu hỏi và tự trả lời trước khi xem tiếp."
+        ]
+      },
+      "omniwake": {
+        "tag": "Báo thức bằng video",
+        "desc": "Thức dậy với video trên điện thoại. Ngày thường nghe lời chào của gia đình, cuối tuần xem lại buổi hòa nhạc.",
+        "tips": [
+          "Chọn video riêng cho từng báo thức. Vào ngày chạy bộ, hãy xem lại khoảnh khắc bạn cán đích.",
+          "Chọn ngày hoặc khoảng lặp và bỏ qua một lần khi nghỉ. Bản miễn phí dùng Spark từ quảng cáo có thưởng cho báo thức video."
+        ]
+      },
+      "klave": {
+        "tag": "Trình sửa tệp Markdown",
+        "desc": "Sửa tệp .md trên điện thoại hoặc Dropbox và theo liên kết giữa các ghi chú.",
+        "tips": [
+          "Mở thư mục từ máy tính và sửa trực tiếp tệp gốc mà không cần chuyển đổi.",
+          "Thêm tiêu đề và danh sách, xem trước rồi chuyển giữa thư mục cá nhân và công việc."
+        ]
+      },
+      "andante": {
+        "tag": "Kế hoạch hằng ngày",
+        "desc": "Xem công việc cùng lịch hẹn và lên kế hoạch cho bảy ngày tới.",
+        "tips": [
+          "Đặt hạn cho báo cáo và chia thành các việc nhỏ như nghiên cứu, viết và duyệt.",
+          "Chọn ngày ít họp để viết và đặt lời nhắc lặp lại hằng tuần."
+        ]
+      },
+      "inscape": {
+        "tag": "Nhật ký ảnh riêng tư",
+        "desc": "Viết ngoại tuyến, thêm ảnh và tìm lại bài theo ngày hoặc từ khóa.",
+        "tips": [
+          "Ghi một câu bên cạnh ảnh du lịch. Dù đã về nhà, bạn vẫn có thể chọn ngày đi chơi.",
+          "Tìm theo địa điểm hoặc ngày và dùng khóa ứng dụng để bảo vệ nhật ký."
+        ]
+      }
+    }
+  },
+  "hi": {
+    "name": "हिन्दी",
+    "language": "भाषा चुनें",
+    "title": "Velocity Craft के ऐप",
+    "intro": "विचार लिखें, दिन की योजना बनाएँ और यादें सँजोएँ। Android, iPhone, iPad और Mac के लिए ऐप चुनें।",
+    "all": "सभी ऐप",
+    "contact": "संपर्क",
+    "privacy": "गोपनीयता",
+    "terms": "शर्तें",
+    "tips": "ऐसे आज़माएँ",
+    "guide": "गाइड पढ़ें",
+    "apps": {
+      "draftly": {
+        "tag": "Markdown नोट्स",
+        "desc": "Markdown में लिखें, प्रोजेक्ट के हिसाब से नोट्स रखें और किसी शब्द से पुराने विचार खोजें।",
+        "tips": [
+          "हर मीटिंग के लिए तारीख़ के साथ नोट बनाएँ। फ़ैसलों के लिए शीर्षक और अगले कामों के लिए चेकलिस्ट बनाएँ।",
+          "अगली बातचीत से पहले ग्राहक का नाम खोजकर पिछली चर्चा देख लें।"
+        ]
+      },
+      "jeter-player": {
+        "tag": "वीडियो प्लेयर",
+        "desc": "निजी वीडियो तिजोरी में रखें और पसंदीदा दृश्यों पर नोट के साथ बुकमार्क लगाएँ।",
+        "tips": [
+          "वीडियो के पास ⋮ से उसे लॉक किए गए फ़ोल्डर में ले जाएँ। ढाल पर टैप करके फ़ोन पर अपनी पहचान की पुष्टि करें।",
+          "अंग्रेज़ी में जवाब से तीन सेकंड पहले बुकमार्क लगाएँ। सवाल लिखें और अगली बार पहले खुद जवाब दें।"
+        ]
+      },
+      "omniwake": {
+        "tag": "वीडियो अलार्म",
+        "desc": "फ़ोन के वीडियो से सुबह की शुरुआत करें। काम के दिन परिवार का संदेश और छुट्टी में पसंदीदा कॉन्सर्ट चुनें।",
+        "tips": [
+          "हर अलार्म के लिए अलग वीडियो चुनें। दौड़ने वाले दिन अपनी पिछली दौड़ पूरी करने का पल फिर देखें।",
+          "दिन या अंतराल तय करें और छुट्टी में एक अलार्म छोड़ दें। मुफ़्त प्लान में वीडियो अलार्म के लिए विज्ञापन देखकर मिले Spark चाहिए।"
+        ]
+      },
+      "klave": {
+        "tag": "Markdown फ़ाइल एडिटर",
+        "desc": "फ़ोन या Dropbox पर .md फ़ाइलें संपादित करें और लिंक से दूसरे नोट खोलें।",
+        "tips": [
+          "कंप्यूटर का फ़ोल्डर खोलें और फ़ाइलों का फ़ॉर्मैट बदले बिना सीधे लिखें।",
+          "शीर्षक और सूचियाँ जोड़ें, प्रीव्यू देखें और निजी व काम के फ़ोल्डरों के बीच जाएँ।"
+        ]
+      },
+      "andante": {
+        "tag": "दिन की योजना",
+        "desc": "मुलाक़ातों के साथ काम देखें और अगले सात दिनों की योजना बनाएँ।",
+        "tips": [
+          "रिपोर्ट की तारीख़ तय करके शोध, लेखन और जाँच को छोटे कामों में बाँटें।",
+          "कम मीटिंग वाले दिन लिखें और हर हफ़्ते के कामों के लिए रिमाइंडर लगाएँ।"
+        ]
+      },
+      "inscape": {
+        "tag": "निजी फ़ोटो डायरी",
+        "desc": "ऑफ़लाइन लिखें, फ़ोटो जोड़ें और तारीख़ या किसी शब्द से यादें खोजें।",
+        "tips": [
+          "यात्रा की तस्वीर के साथ एक वाक्य लिखें। लौटने के बाद भी यात्रा की तारीख़ चुन सकते हैं।",
+          "जगह या दिन से खोजें और ऐप लॉक से डायरी सुरक्षित रखें।"
+        ]
+      }
+    }
+  },
+  "ar": {
+    "name": "العربية",
+    "language": "اختر اللغة",
+    "title": "تطبيقات Velocity Craft",
+    "intro": "دوّن أفكارك ونظّم يومك واحتفظ بذكرياتك على Android وiPhone وiPad وMac.",
+    "all": "كل التطبيقات",
+    "contact": "تواصل معنا",
+    "privacy": "الخصوصية",
+    "terms": "الشروط",
+    "tips": "جرّب هذه الأفكار",
+    "guide": "اقرأ الدليل",
+    "apps": {
+      "draftly": {
+        "tag": "ملاحظات Markdown",
+        "desc": "اكتب بتنسيق Markdown ورتّب الملاحظات حسب المشروع واعثر على الأفكار بكلمة تتذكرها.",
+        "tips": [
+          "أنشئ ملاحظة مؤرخة لكل اجتماع واستخدم العناوين للقرارات وقائمة للمهام التالية.",
+          "ابحث باسم العميل قبل اللقاء التالي لتتابع النقاش من حيث توقف."
+        ]
+      },
+      "jeter-player": {
+        "tag": "مشغّل الفيديو",
+        "desc": "احفظ مقاطعك الخاصة في الخزنة وأضف ملاحظات إلى مشاهدك المفضلة للعودة إليها.",
+        "tips": [
+          "افتح ⋮ بجانب الفيديو وانقله إلى المجلد المقفل. اضغط على الدرع وأكّد هويتك على الهاتف.",
+          "ضع إشارة قبل الإجابة الإنجليزية بثلاث ثوانٍ. دوّن السؤال وحاول الإجابة قبل متابعة المقطع."
+        ]
+      },
+      "omniwake": {
+        "tag": "منبّه الفيديو",
+        "desc": "استيقظ على فيديو من هاتفك. اختر تحية من عائلتك في أيام العمل ومقطعًا من حفل في العطلة.",
+        "tips": [
+          "اختر فيديو مختلفًا لكل منبّه. في أيام الجري استعد لحظة عبورك خط النهاية.",
+          "حدّد الأيام أو فترات التكرار وتخطَّ رنة واحدة في الإجازة. يتطلب منبّه الفيديو في الخطة المجانية رصيد Spark من إعلانات المكافآت."
+        ]
+      },
+      "klave": {
+        "tag": "محرر ملفات Markdown",
+        "desc": "عدّل ملفات ‎.md على الهاتف أو في Dropbox وانتقل بين الملاحظات عبر الروابط.",
+        "tips": [
+          "افتح مجلد الحاسوب وعدّل الملفات الأصلية مباشرة دون تحويل صيغتها.",
+          "أضف عناوين وقوائم وراجع المعاينة وبدّل بين مجلدات العمل والمجلدات الشخصية."
+        ]
+      },
+      "andante": {
+        "tag": "مخطط يومي",
+        "desc": "اعرض المهام بجانب المواعيد وخطّط للأيام السبعة المقبلة.",
+        "tips": [
+          "حدّد موعد تسليم التقرير وقسّمه إلى مهام للبحث والكتابة والمراجعة.",
+          "اختر يومًا قليل الاجتماعات للكتابة واضبط تذكيرات أسبوعية."
+        ]
+      },
+      "inscape": {
+        "tag": "يوميات مصوّرة خاصة",
+        "desc": "اكتب دون اتصال وأضف الصور وابحث عن الذكريات بالتاريخ أو بكلمة.",
+        "tips": [
+          "أضف عبارة إلى صورة من رحلة. يمكنك اختيار تاريخ الرحلة حتى بعد العودة.",
+          "ابحث عن المكان أو اليوم واحمِ يومياتك بقفل التطبيق."
+        ]
+      }
+    }
+  }
+}

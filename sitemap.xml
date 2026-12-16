@@ -122,6 +122,20 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/andante/ios/privacy/en.html</loc>
@@ -346,6 +360,244 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/terms/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/ar/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ar/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ar/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ar/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ar/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ar/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/de/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
     <loc>https://velocitycraft.app/draftly/apple/privacy/en.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/apple/privacy/en.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/draftly/apple/privacy/ko.html" />
@@ -371,6 +623,20 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/draftly/ios/privacy/en.html</loc>
@@ -619,7 +885,497 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/terms/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/es/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/es/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/es/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/es/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/es/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/es/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/es/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/fr/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/hi/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/id/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
     <loc>https://velocitycraft.app/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/inscape/delete-data/</loc>
@@ -635,6 +1391,20 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/inscape/ios/privacy/en.html</loc>
@@ -709,6 +1479,125 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/terms/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/ja/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ja/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ja/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ja/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ja/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ja/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ja/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
     <loc>https://velocitycraft.app/jeter-player/delete-account/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/delete-account/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/jeter-player/delete-account/ko.html" />
@@ -722,6 +1611,20 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/jeter-player/lifetime/</loc>
@@ -932,6 +1835,20 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/klave/lifetime/</loc>
@@ -1129,6 +2046,125 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/terms/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/ko/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ko/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ko/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ko/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ko/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ko/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/ko/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
     <loc>https://velocitycraft.app/omniwake/delete-account/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/delete-account/" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/delete-account/ko.html" />
@@ -1142,6 +2178,50 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/ios/</loc>
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/ios/ko.html</loc>
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/ios/privacy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/ios/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/ios/privacy/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/ios/privacy/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/ios/privacy/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/ios/privacy/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/ios/privacy/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/ios/privacy/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/ios/terms/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/ios/terms/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/ios/terms/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/ios/terms/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/ios/terms/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/ios/terms/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/ios/terms/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/ios/terms/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/lifetime/</loc>
@@ -1337,5 +2417,481 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://velocitycraft.app/omniwake/terms/pt.html" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://velocitycraft.app/omniwake/terms/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/terms/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/pt-br/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/vi/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hans/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/andante/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/andante/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/andante/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/andante/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/andante/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/andante/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/andante/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/andante/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/andante/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/andante/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/draftly/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/draftly/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/draftly/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/draftly/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/draftly/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/draftly/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/draftly/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/draftly/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/draftly/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/draftly/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/draftly/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/inscape/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/inscape/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/inscape/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/inscape/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/inscape/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/inscape/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/inscape/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/inscape/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/inscape/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/inscape/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/jeter-player/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/jeter-player/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/klave/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/klave/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/klave/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/klave/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/klave/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/klave/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/klave/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/klave/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/klave/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/klave/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/zh-hant/omniwake/</loc>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="es" href="https://velocitycraft.app/es/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="fr" href="https://velocitycraft.app/fr/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="hi" href="https://velocitycraft.app/hi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="id" href="https://velocitycraft.app/id/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="pt-BR" href="https://velocitycraft.app/pt-br/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="vi" href="https://velocitycraft.app/vi/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hans" href="https://velocitycraft.app/zh-hans/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="zh-Hant" href="https://velocitycraft.app/zh-hant/omniwake/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
   </url>
 </urlset>
