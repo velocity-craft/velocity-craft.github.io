@@ -32,29 +32,9 @@
   ],
   "inLanguage": "ar"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="اختر اللغة · العربية">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 العربية</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto" aria-current="page">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>حرّر ملفات Markdown الخاصة بك</span></h1>
-<p class="tagline">افتح مجلدًا يحتوي على ملفات .md على هاتفك Android. إضافة رابط wiki من مذكرة القراءة إلى المشروع. افتح الرابط في وضع المعاينة. يمكنك أيضًا استخدام هذه الملفات في برامج تحرير Markdown الأخرى.</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">احصل على Klave على Google Play</a></p>
-<h2>العمل مع قبو Markdown</h2>
-<ul class="features">
-  <li><strong>المجلد المحلي</strong><span>اختر أي مجلد عبر منتقي ملفات النظام — وستظل ملاحظاتك ملكًا لك</span></li>
-  <li><strong>محرر Markdown</strong><span>التنسيق في الوقت الفعلي، وروابط wiki، والمعاينة جنبًا إلى جنب</span></li>
-  <li><strong>مزامنة Dropbox</strong><span>قم بتوصيل Dropbox بشكل اختياري للوصول إلى الملاحظات عبر الأجهزة</span></li>
-  <li><strong>غير متصل بشكل افتراضي</strong><span>قراءة الملاحظات المحلية وكتابتها والبحث فيها دون الاتصال بالإنترنت بدون حساب.</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>ملاحظاتك.<br><em>مجلداتك.</em></h1>
+        <p>افتح مجلدًا على Android وقم بتحرير ملفات Markdown بداخله. استمر في الكتابة دون الاتصال بالإنترنت، أو قم بتوصيل Dropbox للمتابعة على جهاز آخر.</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="احصل على Klave على Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">جولة سريعة<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="خطة المشي لمسافات طويلة في عطلة نهاية الأسبوع مفتوحة في Klave مع قائمة مرجعية وروابط لمذكرتين"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">مثال إرشادي</p>
+        <h2>خطط لعطلة نهاية الأسبوع في الجبال</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>افتح مجلدًا</strong><span>اختر Field Notes في منتقي الملفات Android. Klave يطلق على هذا المجلد اسم قبو. تظهر ملفات .md الموجودة لديك على الفور.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>اكتب الطريق</strong><span>افتح Alpine weekend.md. أضف عنوانًا ليوم السبت، وقم بإنشاء قائمة مرجعية واكتب [[Packing list]] للربط بملاحظة أخرى.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>تحقق من التخطيط</strong><span>قم بالتبديل إلى Read لرؤية العناوين والاقتباس والروابط. قم بزيادة حجم الخط لهذه الملاحظة دون تغيير الملاحظات الأخرى.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>اتبع الرابط</strong><span>اضغط على Packing list لفتح الملف الثاني. تحقق مما يجب إحضاره، ثم اتبع الرابط للعودة إلى خط سير الرحلة.</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="المجلد Field Notes الذي يحتوي على أربعة ملفات Markdown">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="مصدر Markdown مع عنوان وقائمة مرجعية وأقواس مزدوجة">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="خط سير الرحلة المنسق مع رابط أزرق لقائمة التعبئة">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="قائمة التعبئة المرتبطة ورابط العودة إلى خط سير الرحلة">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">مجلدات Dropbox</p>
+        <h2>من المكتب إلى درب الجبل</h2>
+        <p class="lead">خطّط للمسار على الكمبيوتر واحفظ ملف Alpine weekend.md في Dropbox. أثناء المشي افتح الملف نفسه في Klave على هاتفك لتحديث المسار من دون إرسال نسخة لنفسك.</p>
+        <ol>
+          <li><strong>ربط Dropbox</strong><p>اختر ربط Dropbox من شاشة البداية واسمح بالوصول في Dropbox. الربط مجاني.</p></li>
+          <li><strong>اختر المجلد</strong><p>اختر مجلد Field Notes ليكون مخزن ملاحظاتك، فتظهر الملاحظات وملفات PDF والصور معًا. أضف مجلدًا آخر لفصل ملفات العمل.</p></li>
+          <li><strong>تابع الكتابة على جهاز آخر</strong><p>يحفظ Klave التغييرات في ملف Dropbox. انتظر اكتمال المزامنة قبل تعديل الملاحظة نفسها على جهاز آخر.</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="شاشة البداية في Klave لفتح مجلد محلي أو ربط Dropbox"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">الأدوات اليومية</p>
+      <h2>عندما ينمو المجلد الخاص بك</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>البحث داخل الملاحظات</h3><p>هل تتذكر الشلال ولكن نسيت اسم الملف؟ ابحث عن عبارة عبر كل ملاحظة في المخزن النشط.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>إبقاء المفضلة قريبة</h3><p>قم بتمييز قائمة التعبئة التي تعيد استخدامها في كل موسم. تعيدك الملفات الأخيرة مباشرة إلى مسودة الأمس.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>التبديل بين الخزائن</h3><p>احتفظ بملاحظات العمل والمشاريع الشخصية في مجلدات منفصلة. قم بتبديل الخزائن في القائمة الجانبية لتغيير ما تتصفحه وتبحث عنه.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>التنسيق من شريط الأدوات</h3><p>قم بإدراج القوائم وعلامات الاقتباس والأكواد والروابط دون البحث عن الرموز على لوحة مفاتيح الهاتف. قم بالعودة إلى المصدر لتحرير Markdown مباشرة.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">قبل أن تبدأ</p>
+    <h2>الملفات والوصول والتسعير</h2>
+    <details open><summary>هل يمكنني استخدام ملاحظاتي الحالية؟</summary><p>نعم. يقوم Klave بقراءة وكتابة ملفات .md العادية في المجلد الذي تختاره. التعديلات تغير الملف الأصلي. يمكنك فتحه في محرر Markdown آخر دون تصدير أي شيء.</p></details>
+    <details><summary>هل أحتاج إلى حساب؟</summary><p>تعمل المجلدات المحلية دون اتصال بالإنترنت بدون حساب Klave. Dropbox اختياري. قم بتوصيله للعمل مع مجلد سحابي وافصله في الإعدادات وقتما تشاء.</p></details>
+    <details><summary>ماذا يحدث إذا فصلت Dropbox؟</summary><p>يؤدي فصل Dropbox في إعدادات Klave إلى قطع الاتصال على هذا الجهاز فقط. تبقى ملفاتك في Dropbox. لإلغاء الوصول تمامًا، أزل Klave أيضًا من التطبيقات المرتبطة بحسابك في Dropbox.</p></details>
+    <details><summary>هل الخزنة مشفرة؟</summary><p>في Klave، المخزن هو المجلد الذي تختاره. لا تؤدي إضافة مجلد إلى تشفير ملفاته. يمكن للتطبيقات الأخرى التي يمكنها الوصول إلى نفس المجلد قراءتها.</p></details>
+    <details><summary>ماذا يمكنني أن أفعل مجانا؟</summary><p>التصفح والقراءة والتحرير والبحث مجانية. يضيف Plus أدوات مثل الإملاء الصوتي والقراءة بصوت عالٍ وتخصيص شريط الأدوات. يؤدي شراء Lifetime لمرة واحدة إلى فتح الميزات الإضافية وإزالة الإعلانات بدون اشتراك.</p></details>
+  </section>
+  <section class="finish">
+    <h2>ابدأ بمجلد لديك بالفعل.</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="احصل على Klave على Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/ar/">جميع تطبيقات Velocity Craft</a> ·
   <a href="/klave/privacy/en.html">سياسة الخصوصية</a> ·
@@ -99,5 +145,6 @@
 
 <p class="contact">الاتصال: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>

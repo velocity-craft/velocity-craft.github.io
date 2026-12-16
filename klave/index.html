@@ -33,29 +33,9 @@
   ]
 }
 </script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -78,19 +58,85 @@
 <details><summary aria-label="Language · English">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 English</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto" aria-current="page">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>Edit your own Markdown files</span></h1>
-<p class="tagline">Open a folder of .md files on your Android phone. Link a reading note to a project with a wikilink, then follow it in Preview. Your files also open in other Markdown editors.</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Get Klave on Google Play</a></p>
-<h2>Working with a Markdown vault</h2>
-<ul class="features">
-  <li><strong>Local Vault</strong><span>Pick any folder via the system file picker — your notes stay yours</span></li>
-  <li><strong>Markdown Editor</strong><span>Real-time formatting, wikilinks, and side-by-side preview</span></li>
-  <li><strong>Dropbox Sync</strong><span>Optionally connect Dropbox to access notes across devices</span></li>
-  <li><strong>Offline-First</strong><span>Read, write, and search local notes offline without an account.</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>Your notes.<br><em>Your folders.</em></h1>
+        <p>Open a folder on Android and edit the Markdown files inside. Keep writing offline, or connect Dropbox to pick up on another device.</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Get Klave on Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">Take the tour<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="A weekend hiking plan open in Klave with a checklist and links to two notes"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">A guided example</p>
+        <h2>Plan a weekend in the mountains</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>Open a folder</strong><span>Choose Field Notes in the Android file picker. Klave calls this folder a vault. Your existing .md files appear right away.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>Write the route</strong><span>Open Alpine weekend.md. Add a heading for Saturday, make a checklist and type [[Packing list]] to link to another note.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>Check the layout</strong><span>Switch to Read to see the headings, the quote and the links. Increase the font size for this note without changing the others.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>Follow the link</strong><span>Tap Packing list to open the second file. Check what to bring, then follow the link back to the itinerary.</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="The Field Notes folder with four Markdown files">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="Markdown source with a heading, checklist and double brackets">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="Formatted itinerary with a blue link to the packing list">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="The linked packing list and a link back to the itinerary">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Dropbox vaults</p>
+        <h2>From your desk to the trail</h2>
+        <p class="lead">Plan your route on a computer and save Alpine weekend.md in Dropbox. On your phone, open the same file in Klave to add a trail update. No need to send yourself a copy.</p>
+        <ol>
+          <li><strong>Connect Dropbox</strong><p>Choose Connect Dropbox on the start screen and approve access in Dropbox. The connection is free.</p></li>
+          <li><strong>Choose your folder</strong><p>Select Field Notes as a vault. Your notes, PDFs and images appear together. Add another folder to keep work separate.</p></li>
+          <li><strong>Continue on another device</strong><p>Klave saves changes to the file in Dropbox. Let it finish syncing before editing the same note on another device.</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="Klave start screen offering a local folder or a Dropbox connection"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">Everyday tools</p>
+      <h2>When your folder grows</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>Search inside notes</h3><p>Remember the waterfall but forget the filename? Search for a phrase across every note in the active vault.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>Keep favorites close</h3><p>Star a packing list you reuse every season. Recent files take you straight back to yesterday’s draft.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>Switch between vaults</h3><p>Keep work notes and personal projects in separate folders. Switch vaults in the side menu to change what you browse and search.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>Format from the toolbar</h3><p>Insert lists, quotes, code and links without hunting for symbols on a phone keyboard. Switch back to the source to edit the Markdown directly.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">Before you start</p>
+    <h2>Files, access and pricing</h2>
+    <details open><summary>Can I use my existing notes?</summary><p>Yes. Klave reads and writes ordinary .md files in the folder you choose. Edits change the original file. You can open it in another Markdown editor without exporting anything.</p></details>
+    <details><summary>Do I need an account?</summary><p>Local folders work offline without a Klave account. Dropbox is optional. Connect it to work with a cloud folder and disconnect it in Settings whenever you like.</p></details>
+    <details><summary>What happens if I disconnect Dropbox?</summary><p>Disconnecting in Klave settings removes the connection from this device. Your files stay in Dropbox. To revoke access completely, remove Klave from Connected apps in your Dropbox account.</p></details>
+    <details><summary>Is a vault encrypted?</summary><p>In Klave, a vault is a folder you choose. Adding a folder does not encrypt its files. Other apps with access to the same folder can read them.</p></details>
+    <details><summary>What can I do for free?</summary><p>Browsing, reading, editing and searching are free. Plus adds tools such as voice dictation, read aloud and toolbar customization. A one-time Lifetime purchase unlocks the extras and removes ads without a subscription.</p></details>
+  </section>
+  <section class="finish">
+    <h2>Start with a folder you already have.</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Get Klave on Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/">All Velocity Craft apps</a> ·
   <a href="/klave/privacy/en.html">Privacy Policy</a> ·
@@ -100,5 +146,6 @@ English</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="e
 
 <p class="contact">Contact: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>

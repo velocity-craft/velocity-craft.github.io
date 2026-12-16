@@ -81,3 +81,14 @@ for lang in TEXT:
         assert meta['og:url']==ORIGIN+route(lang,app),path
         assert len(page.find('img'))==len(base.find('img')),path
 print('Full product structure, images, metadata and',len(required),'translated strings verified for all locales')
+
+for lang in TEXT:
+    path = ROOT/route(lang, 'klave').lstrip('/')/'index.html'
+    page = Tags(path.read_text())
+    assert {'tour','dropbox'} <= {a.get('id') for a in page.find('section')}, path
+    steps = [a for a in page.find('button') if a.get('aria-controls') == 'demo']
+    assert [a['aria-pressed'] for a in steps] == ['true','false','false','false'],path
+    shots = [a for a in page.find('img') if a['src'].startswith('/klave/screens/')]
+    assert all(a.get('alt') for a in shots),path
+    assert {a['src'] for a in shots}=={'/klave/screens/'+name+'.webp' for name in ('folder','write','read','linked','connect')},path
+print('Klave tour steps and Dropbox guide verified for all locales')

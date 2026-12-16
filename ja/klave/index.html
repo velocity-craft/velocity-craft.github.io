@@ -32,29 +32,9 @@
   ],
   "inLanguage": "ja"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="言語を選択 · 日本語">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 日本語</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto" aria-current="page">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>手元のMarkdownファイルをそのまま編集</span></h1>
-<p class="tagline">Android 電話機で .md ファイルを含むフォルダーを開きます。読書メモからプロジェクトに Wiki リンクを追加します。リンクをプレビュー モードで開きます。これらのファイルは他の Markdown エディターでも使用できます。</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Google Play で Klave を入手</a></p>
-<h2>Markdownの保管庫を使う</h2>
-<ul class="features">
-  <li><strong>ローカルフォルダー</strong><span>システム ファイル ピッカーで任意のフォルダーを選択すると、メモは自分のものになります</span></li>
-  <li><strong>Markdownエディター</strong><span>リアルタイムの書式設定、ウィキリンク、並べてプレビュー</span></li>
-  <li><strong>Dropbox同期</strong><span>オプションで Dropbox を接続して、デバイス間でメモにアクセス</span></li>
-  <li><strong>デフォルトではオフライン</strong><span>アカウントなしでオフラインでローカル ノートの読み取り、書き込み、検索を行うことができます。</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>いつものフォルダで<br><em>そのまま書く。</em></h1>
+        <p>Androidでフォルダを開き、Markdownファイルを直接編集。オフラインでも書けます。Dropboxをつなげば、別の端末でも続きを書けます。</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Google Play で Klave を入手"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">使い方を見る<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="週末のハイキング プランが Klave で開かれ、チェックリストと 2 つのメモへのリンクが表示されます"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">使い方の例</p>
+        <h2>週末の山歩きを計画しよう</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>フォルダーを開く</strong><span>Androidのファイル選択画面で「Field Notes」を選びます。Klaveではこのフォルダを保管庫と呼びます。中の.mdファイルがすぐに表示されます。</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>行程を書く</strong><span>Alpine weekend.mdを開きます。土曜日の見出しを追加し、チェックリストを作成し、[[Packing list]] と入力して別のメモにリンクします。</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>仕上がりを確認</strong><span>「Read」に切り替えると、見出しや引用、リンクが整います。このノートだけ文字を大きくすることもできます。</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>リンク先を開く</strong><span>Packing list をタップして 2 番目のファイルを開きます。持ち物を確認し、リンクをクリックして旅程に戻ります。</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="4 つの Markdown ファイルを含む Field Notes フォルダー">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="見出し、チェックリスト、二重括弧付きの Markdown ソース">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="パッキングリストへの青いリンクが付いたフォーマット済みの旅程">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="リンクされたパッキングリストと旅程へのリンク">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Dropboxの保管庫</p>
+        <h2>机で書いた続きを、山道で</h2>
+        <p class="lead">パソコンで登山計画を書き、Alpine weekend.md を Dropbox に保存。山ではスマホの Klave で同じファイルを開き、ルートの変更を書き込めます。自分宛てにコピーを送る必要はありません。</p>
+        <ol>
+          <li><strong>Dropboxを接続する</strong><p>開始画面で「Dropbox に接続」を選び、Dropbox でアクセスを許可します。接続は無料です。</p></li>
+          <li><strong>フォルダを選ぶ</strong><p>Field Notes を保管庫にすると、ノート、PDF、画像を一緒に確認できます。仕事用には別のフォルダを追加できます。</p></li>
+          <li><strong>別の端末で続きを書く</strong><p>Klave は変更を Dropbox のファイルに保存します。同期が完了してから、別の端末で同じノートを編集してください。</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="ローカルフォルダか Dropbox を選べる Klave の開始画面"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">日常の道具</p>
+      <h2>ノートが増えても、すぐに見つかる</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>ノート内を検索する</h3><p>滝のことは覚えているのに、ファイル名を忘れてしまったのですか?アクティブなボールト内のすべてのノートでフレーズを検索します。</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>お気に入りを近くに置いておく</h3><p>シーズンごとに再利用するパッキングリストにスターを付けます。最近のファイルを使用すると、昨日の下書きに直接戻ることができます。</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>保管庫を切り替える</h3><p>仕事のメモと個人的なプロジェクトを別のフォルダーに保管します。サイド メニューでボールトを切り替えて、参照および検索する内容を変更します。</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>ツールバーからフォーマットする</h3><p>携帯電話のキーボードで記号を探すことなく、リスト、引用符、コード、リンクを挿入できます。ソースに戻って、Markdown を直接編集します。</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">始める前に</p>
+    <h2>ファイル、アクセス、価格</h2>
+    <details open><summary>既存のメモを使用できますか?</summary><p>はい。 Klave は、選択したフォルダー内の通常の .md ファイルを読み書きします。編集すると元のファイルが変更されます。何もエクスポートせずに、別の Markdown エディターで開くことができます。</p></details>
+    <details><summary>アカウントは必要ですか?</summary><p>ローカル フォルダーは、Klave アカウントがなくてもオフラインで動作します。 Dropboxはオプションです。接続してクラウド フォルダーを操作し、いつでも 設定 で接続を解除します。</p></details>
+    <details><summary>Dropboxとの接続を解除するとどうなりますか？</summary><p>Klave の設定で解除すると、この端末だけが切断されます。ファイルは Dropbox に残ります。アクセスを完全に取り消すには、Dropbox アカウントの「接続済みアプリ」からも Klave を削除してください。</p></details>
+    <details><summary>保管庫は暗号化されていますか?</summary><p>Klave では、ボールトは選択したフォルダーです。フォルダーを追加しても、そのファイルは暗号化されません。同じフォルダーにアクセスできる他のアプリは、それらを読み取ることができます。</p></details>
+    <details><summary>無料で何ができるの？</summary><p>ファイルの閲覧・編集・検索は無料です。Plusでは音声入力、読み上げ、ツールバーのカスタマイズも使えます。買い切りのLifetimeを購入すると追加機能が使え、広告が消えます。月額料金はかかりません。</p></details>
+  </section>
+  <section class="finish">
+    <h2>すでにあるフォルダーから始めます。</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Google Play で Klave を入手"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/ja/">すべての Velocity Craft アプリ</a> ·
   <a href="/klave/privacy/ja.html">プライバシーポリシー</a> ·
@@ -99,5 +145,6 @@
 
 <p class="contact">連絡先: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>

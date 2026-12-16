@@ -32,29 +32,9 @@
   ],
   "inLanguage": "vi"
 }</script>
-<style>
-  body { font-family: -apple-system, sans-serif; padding: 16px; line-height: 1.7; color: #222; background: #fff; display: flex; flex-direction: column; align-items: center; justify-content: center; min-height: 80vh; text-align: center; }
-  h1 { font-size: 28px; margin-bottom: 4px; }
-  .tagline { max-width: 55ch; font-size: 15px; color: inherit; margin-bottom: 18px; }
-  .features { list-style: none; padding: 0; width: 100%; max-width: 400px; text-align: left; margin-bottom: 32px; }
-  .features li { padding: 10px 0; font-size: 14px; border-bottom: 1px solid #eee; }
-  .features li strong { display: block; font-size: 15px; margin-bottom: 2px; }
-  .features li span { color: #666; }
-  .download { display: inline-block; padding: 9px 18px; border-radius: 8px; background: #23503f; color: white; font-weight: 600; text-decoration: none; }
-  .download:hover { text-decoration: underline; }
-  .links { font-size: 13px; color: #888; }
-  .links a { color: #555; text-decoration: none; margin: 0 8px; }
-  .links a:hover { text-decoration: underline; }
-  .contact { font-size: 13px; color: #888; margin-top: 24px; }
-  .contact a { color: #555; }
-  @media (prefers-color-scheme: dark) {
-    body { background: #1a1a1a; color: #ddd; }
-    .features li { border-bottom-color: #333; }
-    .features li span { color: #999; }
-    .links a { color: #aaa; }
-    .contact a { color: #aaa; }
-  }
-</style>
+<link rel="icon" href="/assets/icons/klave.png">
+<link rel="stylesheet" href="/klave/story.css">
+<script defer src="/klave/story.js"></script>
 <!--vc-lang--><link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/">
 <link rel="alternate" hreflang="ko" href="https://velocitycraft.app/ko/klave/">
 <link rel="alternate" hreflang="ja" href="https://velocitycraft.app/ja/klave/">
@@ -77,19 +57,85 @@
 <details><summary aria-label="Chọn ngôn ngữ · Tiếng Việt">
 <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></svg>
 Tiếng Việt</summary><div class="vc-options"><a href="/klave/" lang="en" hreflang="en" dir="auto">English</a><a href="/ko/klave/" lang="ko" hreflang="ko" dir="auto">한국어</a><a href="/ja/klave/" lang="ja" hreflang="ja" dir="auto">日本語</a><a href="/zh-hans/klave/" lang="zh-Hans" hreflang="zh-Hans" dir="auto">简体中文</a><a href="/zh-hant/klave/" lang="zh-Hant" hreflang="zh-Hant" dir="auto">繁體中文</a><a href="/es/klave/" lang="es" hreflang="es" dir="auto">Español</a><a href="/pt-br/klave/" lang="pt-BR" hreflang="pt-BR" dir="auto">Português (Brasil)</a><a href="/fr/klave/" lang="fr" hreflang="fr" dir="auto">Français</a><a href="/de/klave/" lang="de" hreflang="de" dir="auto">Deutsch</a><a href="/id/klave/" lang="id" hreflang="id" dir="auto">Bahasa Indonesia</a><a href="/vi/klave/" lang="vi" hreflang="vi" dir="auto" aria-current="page">Tiếng Việt</a><a href="/hi/klave/" lang="hi" hreflang="hi" dir="auto">हिन्दी</a><a href="/ar/klave/" lang="ar" hreflang="ar" dir="auto">العربية</a></div></details></nav><!--/vc-lang-->
-
-<h1>Klave<br><span>Chỉnh sửa tệp Markdown của bạn</span></h1>
-<p class="tagline">Mở thư mục chứa tệp .md trên điện thoại Android của bạn. Thêm liên kết wiki từ ghi chú đọc vào dự án. Mở liên kết ở chế độ xem trước. Bạn cũng có thể sử dụng các tệp này trong các trình chỉnh sửa Markdown khác.</p>
-
-<p><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave">Nhận Klave trên Google Play</a></p>
-<h2>Làm việc với vault Markdown</h2>
-<ul class="features">
-  <li><strong>Thư mục cục bộ</strong><span>Chọn bất kỳ thư mục nào thông qua bộ chọn tệp hệ thống - ghi chú của bạn vẫn là của bạn</span></li>
-  <li><strong>Trình chỉnh sửa Markdown</strong><span>Định dạng thời gian thực, liên kết wiki và xem trước song song</span></li>
-  <li><strong>Đồng bộ hóa Dropbox</strong><span>Tùy chọn kết nối Dropbox để truy cập ghi chú trên các thiết bị</span></li>
-  <li><strong>Ngoại tuyến theo mặc định</strong><span>Đọc, viết và tìm kiếm ghi chú cục bộ ngoại tuyến mà không cần tài khoản.</span></li>
-</ul>
-
+<main>
+  <section class="vista">
+    <div class="scenery" aria-hidden="true"></div>
+    <div class="spread">
+      <div class="opening">
+        <div class="brand"><img src="/assets/icons/klave.png" alt="" width="52" height="52">Klave</div>
+        <h1>Ghi chú của bạn.<br><em>Thư mục của bạn.</em></h1>
+        <p>Mở một thư mục trên Android và chỉnh sửa các tệp Markdown bên trong. Tiếp tục viết ngoại tuyến hoặc kết nối Dropbox để tiếp tục trên thiết bị khác.</p>
+        <div class="actions"><a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Nhận Klave trên Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+          <a href="#tour" class="jump">Xem hướng dẫn<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+        </div>
+      </div>
+      <div class="hero-device device"><img src="/klave/screens/read.webp" width="810" height="1650" fetchpriority="high" alt="Kế hoạch đi bộ đường dài cuối tuần mở ra trong Klave với danh sách kiểm tra và liên kết đến hai ghi chú"></div>
+    </div>
+  </section>
+  <section id="tour" class="tour">
+    <div class="spread">
+      <div class="walk">
+        <p class="label">Ví dụ có hướng dẫn</p>
+        <h2>Lên kế hoạch cuối tuần trên núi</h2>
+        <div class="steps">
+          <button type="button" aria-pressed="true" aria-controls="demo"><b>01</b><span><strong>Mở một thư mục</strong><span>Chọn Field Notes trong bộ chọn tệp Android. Klave gọi thư mục này là vault. Các tệp .md hiện có của bạn sẽ xuất hiện ngay lập tức.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>02</b><span><strong>Viết lộ trình</strong><span>Mở Alpine weekend.md. Thêm tiêu đề cho Thứ Bảy, tạo danh sách kiểm tra và nhập [[Packing list]] để liên kết đến ghi chú khác.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>03</b><span><strong>Kiểm tra bố cục</strong><span>Chuyển sang Read để xem các tiêu đề, trích dẫn và liên kết. Tăng kích thước phông chữ cho ghi chú này mà không thay đổi kích thước phông chữ khác.</span></span></button>
+          <button type="button" aria-pressed="false" aria-controls="demo"><b>04</b><span><strong>Theo liên kết</strong><span>Nhấn Packing list để mở tệp thứ hai. Kiểm tra những gì cần mang theo, sau đó theo liên kết quay lại hành trình.</span></span></button>
+        </div>
+      </div>
+      <div class="viewer" id="demo" aria-live="polite">
+        <div class="device">
+          <img src="/klave/screens/folder.webp" loading="lazy" width="810" height="1650" alt="Thư mục Field Notes có bốn tệp Markdown">
+          <img src="/klave/screens/write.webp" loading="lazy" width="810" height="1650" hidden alt="Nguồn Markdown có tiêu đề, danh sách kiểm tra và dấu ngoặc kép">
+          <img src="/klave/screens/read.webp" loading="lazy" width="810" height="1650" hidden alt="Hành trình được định dạng có liên kết màu xanh tới danh sách đóng gói">
+          <img src="/klave/screens/linked.webp" loading="lazy" width="810" height="1650" hidden alt="Danh sách đóng gói được liên kết và liên kết quay lại hành trình">
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="cloud" id="dropbox">
+    <div class="spread">
+      <div>
+        <p class="label">Thư mục Dropbox</p>
+        <h2>Từ bàn làm việc đến đường mòn</h2>
+        <p class="lead">Lên kế hoạch leo núi trên máy tính và lưu Alpine weekend.md vào Dropbox. Khi đi bộ, hãy mở chính tệp đó bằng Klave trên điện thoại để cập nhật lộ trình mà không cần gửi bản sao cho mình.</p>
+        <ol>
+          <li><strong>Kết nối Dropbox</strong><p>Chọn Kết nối Dropbox trên màn hình đầu rồi cấp quyền truy cập trong Dropbox. Kết nối này miễn phí.</p></li>
+          <li><strong>Chọn thư mục</strong><p>Chọn Field Notes làm kho ghi chú để xem ghi chú, PDF và hình ảnh cùng nhau. Thêm một thư mục khác để tách riêng công việc.</p></li>
+          <li><strong>Viết tiếp trên thiết bị khác</strong><p>Klave lưu thay đổi vào tệp trên Dropbox. Hãy chờ đồng bộ xong trước khi sửa cùng một ghi chú trên thiết bị khác.</p></li>
+        </ol>
+      </div>
+      <div class="welcome device"><img src="/klave/screens/connect.webp" width="810" height="1650" loading="lazy" alt="Màn hình đầu của Klave để mở thư mục cục bộ hoặc kết nối Dropbox"></div>
+    </div>
+  </section>
+  <section class="tools">
+    <div class="inside">
+      <p class="label">Công cụ hàng ngày</p>
+      <h2>Khi thư mục của bạn phát triển</h2>
+      <div class="grid">
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg><h3>Tìm kiếm bên trong ghi chú</h3><p>Nhớ thác nhưng quên tên file? Tìm kiếm một cụm từ trên mỗi ghi chú trong vault đang hoạt động.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m12 2 3.1 6.5 7 1-5 5 1 7-6.1-3.4-6.1 3.4 1-7-5-5 7-1Z"/></svg><h3>Giữ các mục yêu thích ở gần</h3><p>Gắn dấu sao vào danh sách đóng gói mà bạn có thể tái sử dụng vào mỗi mùa. Các tệp gần đây sẽ đưa bạn quay lại bản nháp của ngày hôm qua.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 7h20v12H2zM2 7V4h7l3 3m-6 5h6"/></svg><h3>Chuyển đổi giữa các vault</h3><p>Giữ ghi chú công việc và dự án cá nhân trong các thư mục riêng biệt. Chuyển đổi vault trong menu bên để thay đổi những gì bạn duyệt và tìm kiếm.</p></article>
+        <article><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16M4 10h10M4 15h6M4 20h5m3-1 1-3 7-7 2 2-7 7Z"/></svg><h3>Định dạng từ thanh công cụ</h3><p>Chèn danh sách, trích dẫn, mã và liên kết mà không cần tìm ký hiệu trên bàn phím điện thoại. Chuyển về nguồn để chỉnh sửa trực tiếp Markdown.</p></article>
+      </div>
+    </div>
+  </section>
+  <section class="faq inside">
+    <p class="label">Trước khi bạn bắt đầu</p>
+    <h2>Tập tin, quyền truy cập và giá cả</h2>
+    <details open><summary>Tôi có thể sử dụng ghi chú hiện có của mình không?</summary><p>Đúng. Klave đọc và ghi các tệp .md thông thường trong thư mục bạn chọn. Chỉnh sửa thay đổi tập tin gốc. Bạn có thể mở nó trong trình chỉnh sửa Markdown khác mà không cần xuất bất cứ thứ gì.</p></details>
+    <details><summary>Tôi có cần một tài khoản không?</summary><p>Các thư mục cục bộ hoạt động ngoại tuyến mà không cần tài khoản Klave. Dropbox là tùy chọn. Kết nối nó để hoạt động với thư mục đám mây và ngắt kết nối nó trong Cài đặt bất cứ khi nào bạn muốn.</p></details>
+    <details><summary>Điều gì xảy ra khi tôi ngắt kết nối Dropbox?</summary><p>Ngắt kết nối trong cài đặt Klave chỉ ảnh hưởng đến thiết bị này. Tệp vẫn nằm trong Dropbox. Để thu hồi toàn bộ quyền truy cập, hãy xóa Klave khỏi danh sách ứng dụng đã kết nối trong tài khoản Dropbox.</p></details>
+    <details><summary>Thư mục có được mã hóa không?</summary><p>Trong Klave, vault là thư mục bạn chọn. Việc thêm một thư mục không mã hóa các tập tin của nó. Các ứng dụng khác có quyền truy cập vào cùng thư mục có thể đọc chúng.</p></details>
+    <details><summary>Tôi có thể làm gì miễn phí?</summary><p>Duyệt, đọc, chỉnh sửa và tìm kiếm là miễn phí. Plus bổ sung thêm các công cụ như đọc chính tả bằng giọng nói, đọc to và tùy chỉnh thanh công cụ. Giao dịch mua Lifetime một lần sẽ mở khóa các tính năng bổ sung và xóa quảng cáo mà không cần đăng ký.</p></details>
+  </section>
+  <section class="finish">
+    <h2>Bắt đầu với một thư mục bạn đã có.</h2>
+    <a class="download" href="https://play.google.com/store/apps/details?id=app.velocitycraft.klave" aria-label="Nhận Klave trên Google Play"><svg viewBox="0 0 28 30" aria-hidden="true"><path fill="#45c5fe" d="M2 1 16 15 2 29q-1-1-1-2V3q0-1 1-2"/><path fill="#50d689" d="M2 1Q3 0 5 1l15 9-5 5Z"/><path fill="#ff5359" d="M2 29Q3 30 5 29l15-9-5-5Z"/><path fill="#ffca44" d="m20 10 6 3q3 2 0 4l-6 3-5-5Z"/></svg>Google Play</a>
+  </section>
+</main>
+<footer>
 <p class="links">
   <a href="/vi/">Tất cả ứng dụng Velocity Craft</a> ·
   <a href="/klave/privacy/en.html">Chính sách bảo mật</a> ·
@@ -99,5 +145,6 @@ Tiếng Việt</summary><div class="vc-options"><a href="/klave/" lang="en" href
 
 <p class="contact">Liên hệ: <a href="mailto:velocitycraft.app+support+klave@gmail.com">velocitycraft.app+support+klave@gmail.com</a></p>
 
+</footer>
 </body>
 </html>
