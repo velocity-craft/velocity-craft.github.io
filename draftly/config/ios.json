@@ -3,7 +3,7 @@
   "rewarded_ads_enabled": true,
   "banner_ads_enabled": true,
   "free_event_config": {
-    "enabled": true,
+    "enabled": false,
     "event_id": "2026-10"
   },
   "draftly_unity_rewarded_enabled": true
