@@ -71,9 +71,10 @@ def destination(href, lang, app, home, page):
         return home
     if href==f'/{app}/':
         return page
-    if href.endswith('/en.html'):
+    if href.endswith('/en.html') or href.endswith('/ios/'):
+        directory = href.removesuffix('en.html')
         for code in [lang, lang.split('-')[0]]:
-            candidate = href[:-7]+code+'.html'
+            candidate = directory+code+'.html'
             if (BASE/candidate[1:]).is_file():
                 return candidate
     return href
