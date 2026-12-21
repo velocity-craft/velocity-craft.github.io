@@ -312,6 +312,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/andante/terms/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/andante/terms/</loc>
+  </url>
+  <url>
     <loc>https://velocitycraft.app/andante/terms/ja.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/andante/terms/de.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/andante/terms/en.html" />
@@ -835,6 +838,9 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://velocitycraft.app/draftly/terms/pt.html" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://velocitycraft.app/draftly/terms/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/draftly/terms/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/draftly/terms/</loc>
   </url>
   <url>
     <loc>https://velocitycraft.app/draftly/terms/ja.html</loc>
@@ -1461,6 +1467,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/privacy/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/inscape/privacy/</loc>
+  </url>
+  <url>
     <loc>https://velocitycraft.app/inscape/privacy/ko.html</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/privacy/en.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/inscape/privacy/ko.html" />
@@ -1471,6 +1480,9 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/inscape/terms/en.html" />
     <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/inscape/terms/ko.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/inscape/terms/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/inscape/terms/</loc>
   </url>
   <url>
     <loc>https://velocitycraft.app/inscape/terms/ko.html</loc>
@@ -1678,6 +1690,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/privacy/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/jeter-player/privacy/</loc>
+  </url>
+  <url>
     <loc>https://velocitycraft.app/jeter-player/privacy/ja.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/jeter-player/privacy/de.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/jeter-player/privacy/en.html" />
@@ -1772,6 +1787,9 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://velocitycraft.app/jeter-player/terms/pt.html" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://velocitycraft.app/jeter-player/terms/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/jeter-player/terms/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/jeter-player/terms/</loc>
   </url>
   <url>
     <loc>https://velocitycraft.app/jeter-player/terms/ja.html</loc>
@@ -1902,6 +1920,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/privacy/en.html" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/klave/privacy/</loc>
+  </url>
+  <url>
     <loc>https://velocitycraft.app/klave/privacy/ja.html</loc>
     <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/klave/privacy/de.html" />
     <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/klave/privacy/en.html" />
@@ -1996,6 +2017,9 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://velocitycraft.app/klave/terms/pt.html" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://velocitycraft.app/klave/terms/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/klave/terms/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/klave/terms/</loc>
   </url>
   <url>
     <loc>https://velocitycraft.app/klave/terms/ja.html</loc>
@@ -2195,9 +2219,15 @@
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/ios/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/ios/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/ios/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/ios/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/ios/ko.html</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://velocitycraft.app/omniwake/ios/" />
+    <xhtml:link rel="alternate" hreflang="ko" href="https://velocitycraft.app/omniwake/ios/ko.html" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/ios/" />
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/ios/privacy/</loc>
@@ -2273,6 +2303,9 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://velocitycraft.app/omniwake/privacy/pt.html" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://velocitycraft.app/omniwake/privacy/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/privacy/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/privacy/</loc>
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/privacy/ja.html</loc>
@@ -2369,6 +2402,9 @@
     <xhtml:link rel="alternate" hreflang="pt" href="https://velocitycraft.app/omniwake/terms/pt.html" />
     <xhtml:link rel="alternate" hreflang="zh" href="https://velocitycraft.app/omniwake/terms/zh.html" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/terms/en.html" />
+  </url>
+  <url>
+    <loc>https://velocitycraft.app/omniwake/terms/</loc>
   </url>
   <url>
     <loc>https://velocitycraft.app/omniwake/terms/ja.html</loc>
