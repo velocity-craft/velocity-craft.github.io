@@ -13,7 +13,7 @@ TEXT = json.loads((ROOT/'tools/catalog.json').read_text())
 APPS = {
     'draftly': ('Draftly', 'draftly', 'com.draftly.app', '6816679085'),
     'jeter-player': ('Jeter Player', 'jeter', 'com.jeter.player', None),
-    'omniwake': ('OmniWake', 'omniwake', 'app.velocitycraft.omniwake', None),
+    'omniwake': ('OmniWake', 'omniwake', 'app.velocitycraft.omniwake', '6846745984'),
     'klave': ('Klave', 'klave', 'app.velocitycraft.klave', None),
     'andante': ('Andante', 'andante', 'app.velocitycraft.andante', '6816678401'),
     'inscape': ('Inscape', 'inscape', 'app.velocitycraft.inscape', '6827082985'),
