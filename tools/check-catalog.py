@@ -48,7 +48,13 @@ for app in ['',*APPS]:
                 dest=ROOT/target[1:].split('#')[0].split('?')[0]
                 assert dest.exists(), (url,target)
         for obj in re.findall(r'<script type="application/ld\+json">(.*?)</script>',raw,re.S):
-            assert json.loads(obj)['url']==url
+            schema = json.loads(obj)
+            assert schema['url']==url
+            if schema['@type']=='SoftwareApplication':
+                assert schema['downloadUrl']==stores(app)[1], (url,'store links')
+                platforms = schema['operatingSystem']
+                assert ('iOS' in platforms)==bool(APPS[app][3]), (url,'iOS')
+                assert ('iPadOS' in platforms)==bool(APPS[app][3]), (url,'iPadOS')
 print('Verified',len(TEXT)*(len(APPS)+1),'catalog pages and',len(sitemap),'sitemap URLs')
 
 # Compare against the hand-authored page, including inline demos and auxiliary links.
