@@ -1,48 +1,54 @@
-// Web prices from Cloud Suite config/tiers.json. Amounts use whole currency units.
+// Fixed reference prices for the web, in major currency units. No exchange-rate or payment service is used.
+
 const plans = [
   {
     "gb": 5,
-    "download": 10,
-    "prices": {
-      "KRW": {
-        "monthly": 2500,
-        "annual": 25000
-      },
-      "USD": {
-        "monthly": 1.79,
-        "annual": 17.99
-      }
-    }
+    "download": 10
   },
   {
     "gb": 20,
-    "download": 25,
-    "prices": {
-      "KRW": {
-        "monthly": 9900,
-        "annual": 99000
-      },
-      "USD": {
-        "monthly": 7.99,
-        "annual": 79.99
-      }
-    }
+    "download": 25
   },
   {
     "gb": 50,
-    "download": 55,
-    "prices": {
-      "KRW": {
-        "monthly": 22900,
-        "annual": 229000
-      },
-      "USD": {
-        "monthly": 17.49,
-        "annual": 174.99
-      }
-    }
+    "download": 55
   }
 ];
+
+const currencies = {
+  "ARS": {"countries":["AR"],"decimals":2,"plans":{"5":{"monthly":2490,"annual":24900},"20":{"monthly":11490,"annual":114900},"50":{"monthly":24990,"annual":249900}}},
+  "AUD": {"countries":["AU"],"decimals":2,"plans":{"5":{"monthly":2.69,"annual":26.9},"20":{"monthly":11.99,"annual":119.9},"50":{"monthly":26.99,"annual":269.9}}},
+  "BRL": {"countries":["BR"],"decimals":2,"plans":{"5":{"monthly":9.49,"annual":94.9},"20":{"monthly":42.9,"annual":429},"50":{"monthly":94.9,"annual":949}}},
+  "CAD": {"countries":["CA"],"decimals":2,"plans":{"5":{"monthly":2.49,"annual":24.9},"20":{"monthly":10.99,"annual":109.9},"50":{"monthly":23.99,"annual":239.9}}},
+  "CHF": {"countries":["CH","LI"],"decimals":2,"plans":{"5":{"monthly":1.49,"annual":14.9},"20":{"monthly":6.49,"annual":64.9},"50":{"monthly":13.99,"annual":139.9}}},
+  "CLP": {"countries":["CL"],"decimals":0,"plans":{"5":{"monthly":1690,"annual":16900},"20":{"monthly":7490,"annual":74900},"50":{"monthly":16490,"annual":164900}}},
+  "CNY": {"countries":["CN"],"decimals":2,"plans":{"5":{"monthly":12,"annual":120},"20":{"monthly":55,"annual":550},"50":{"monthly":119,"annual":1190}}},
+  "COP": {"countries":["CO"],"decimals":2,"plans":{"5":{"monthly":6900,"annual":69000},"20":{"monthly":30900,"annual":309000},"50":{"monthly":66900,"annual":669000}}},
+  "CZK": {"countries":["CZ"],"decimals":2,"plans":{"5":{"monthly":39,"annual":390},"20":{"monthly":169,"annual":1690},"50":{"monthly":369,"annual":3690}}},
+  "DKK": {"countries":["DK"],"decimals":2,"plans":{"5":{"monthly":12,"annual":120},"20":{"monthly":52,"annual":520},"50":{"monthly":115,"annual":1150}}},
+  "EUR": {"countries":["AT","BE","BG","HR","CY","EE","FI","FR","DE","GR","IE","IT","LV","LT","LU","MT","NL","PT","SK","SI","ES"],"decimals":2,"plans":{"5":{"monthly":1.59,"annual":15.9},"20":{"monthly":6.99,"annual":69.9},"50":{"monthly":15.49,"annual":154.9}}},
+  "GBP": {"countries":["GB"],"decimals":2,"plans":{"5":{"monthly":1.39,"annual":13.9},"20":{"monthly":5.99,"annual":59.9},"50":{"monthly":13.49,"annual":134.9}}},
+  "HKD": {"countries":["HK"],"decimals":2,"plans":{"5":{"monthly":14,"annual":140},"20":{"monthly":62,"annual":620},"50":{"monthly":138,"annual":1380}}},
+  "HUF": {"countries":["HU"],"decimals":2,"plans":{"5":{"monthly":620,"annual":6200},"20":{"monthly":2790,"annual":27900},"50":{"monthly":5990,"annual":59900}}},
+  "ILS": {"countries":["IL"],"decimals":2,"plans":{"5":{"monthly":5.9,"annual":59},"20":{"monthly":25.9,"annual":259},"50":{"monthly":55.9,"annual":559}}},
+  "INR": {"countries":["IN"],"decimals":2,"plans":{"5":{"monthly":149,"annual":1490},"20":{"monthly":669,"annual":6690},"50":{"monthly":1499,"annual":14990}}},
+  "JPY": {"countries":["JP"],"decimals":0,"plans":{"5":{"monthly":260,"annual":2600},"20":{"monthly":1180,"annual":11800},"50":{"monthly":2580,"annual":25800}}},
+  "KRW": {"countries":["KR"],"decimals":0,"plans":{"5":{"monthly":2500,"annual":25000},"20":{"monthly":9900,"annual":99000},"50":{"monthly":22900,"annual":229000}}},
+  "MXN": {"countries":["MX"],"decimals":2,"plans":{"5":{"monthly":32,"annual":320},"20":{"monthly":149,"annual":1490},"50":{"monthly":319,"annual":3190}}},
+  "NOK": {"countries":["NO"],"decimals":2,"plans":{"5":{"monthly":19,"annual":190},"20":{"monthly":85,"annual":850},"50":{"monthly":189,"annual":1890}}},
+  "NZD": {"countries":["NZ"],"decimals":2,"plans":{"5":{"monthly":2.99,"annual":29.9},"20":{"monthly":13.49,"annual":134.9},"50":{"monthly":29.99,"annual":299.9}}},
+  "PEN": {"countries":["PE"],"decimals":2,"plans":{"5":{"monthly":5.99,"annual":59.9},"20":{"monthly":26.9,"annual":269},"50":{"monthly":59.9,"annual":599}}},
+  "PLN": {"countries":["PL"],"decimals":2,"plans":{"5":{"monthly":6.49,"annual":64.9},"20":{"monthly":28.99,"annual":289.9},"50":{"monthly":64.99,"annual":649.9}}},
+  "SEK": {"countries":["SE"],"decimals":2,"plans":{"5":{"monthly":17,"annual":170},"20":{"monthly":79,"annual":790},"50":{"monthly":169,"annual":1690}}},
+  "SGD": {"countries":["SG"],"decimals":2,"plans":{"5":{"monthly":2.29,"annual":22.9},"20":{"monthly":10.49,"annual":104.9},"50":{"monthly":22.99,"annual":229.9}}},
+  "THB": {"countries":["TH"],"decimals":2,"plans":{"5":{"monthly":59,"annual":590},"20":{"monthly":259,"annual":2590},"50":{"monthly":569,"annual":5690}}},
+  "TRY": {"countries":["TR"],"decimals":2,"plans":{"5":{"monthly":79,"annual":790},"20":{"monthly":349,"annual":3490},"50":{"monthly":769,"annual":7690}}},
+  "TWD": {"countries":["TW"],"decimals":2,"plans":{"5":{"monthly":55,"annual":550},"20":{"monthly":249,"annual":2490},"50":{"monthly":549,"annual":5490}}},
+  "UAH": {"countries":["UA"],"decimals":2,"plans":{"5":{"monthly":75,"annual":750},"20":{"monthly":339,"annual":3390},"50":{"monthly":749,"annual":7490}}},
+  "USD": {"countries":["US"],"decimals":2,"plans":{"5":{"monthly":1.79,"annual":17.99},"20":{"monthly":7.99,"annual":79.99},"50":{"monthly":17.49,"annual":174.99}}},
+  "VND": {"countries":["VN"],"decimals":0,"plans":{"5":{"monthly":46000,"annual":460000},"20":{"monthly":209000,"annual":2090000},"50":{"monthly":459000,"annual":4590000}}},
+  "ZAR": {"countries":["ZA"],"decimals":2,"plans":{"5":{"monthly":29.99,"annual":299.9},"20":{"monthly":134.99,"annual":1349.9},"50":{"monthly":299.99,"annual":2999.9}}}
+};
 
 const translations = {
   "en": {
@@ -53,7 +59,7 @@ const translations = {
     "expiry": "What happens when my subscription ends?",
     "ownership": "Access to Lifetime features and Plus Pass through VelocityCraft One ends with your subscription. Any Lifetime purchase you made separately stays valid in that app.",
     "preview": "Coming soon",
-    "notice": "These are planned web prices. Subscriptions are not available yet.",
+    "notice": "These web prices are for reference only. Subscriptions are not available yet.",
     "currency": "Currency",
     "monthly": "Monthly",
     "annual": "Yearly",
@@ -65,7 +71,7 @@ const translations = {
     "shared": "Shared across all six apps",
     "coverage": "What gets backed up?",
     "details": "Only supported records that have synced are included. Original videos and device-only files stay on your device. Restoring keeps items added later.",
-    "tax": "Currency and taxes may vary by region.",
+    "tax": "Final prices, currencies and taxes may vary by country or region.",
     "support": "Contact support",
     "price": "Web pricing",
     "names": [
@@ -85,7 +91,7 @@ const translations = {
     "expiry": "구독이 끝나면 어떻게 되나요?",
     "ownership": "구독이 끝나면 VelocityCraft One으로 이용하던 Lifetime 기능과 Plus Pass 혜택도 종료돼요. 앱에서 별도로 구매한 Lifetime은 해당 앱에서 계속 사용할 수 있어요.",
     "preview": "출시 예정",
-    "notice": "웹에서 제공할 예정인 가격입니다. 아직 구독을 신청할 수 없습니다.",
+    "notice": "웹 구독료는 참고용이며, 아직 구독을 신청할 수 없습니다.",
     "currency": "통화",
     "monthly": "월간",
     "annual": "연간",
@@ -97,7 +103,7 @@ const translations = {
     "shared": "앱 6개가 함께 쓰는 저장 공간",
     "coverage": "어떤 데이터가 백업되나요?",
     "details": "백업을 지원하는 항목 중 동기화를 마친 것만 저장됩니다. 원본 동영상과 기기 전용 파일은 기기에만 남아요. 이전 날짜로 복원해도 그 뒤에 추가한 항목은 그대로 유지됩니다.",
-    "tax": "지역에 따라 결제 통화와 세금이 달라질 수 있습니다.",
+    "tax": "실제 가격과 결제 통화, 세금은 국가나 지역에 따라 달라질 수 있습니다.",
     "support": "고객 지원 문의",
     "price": "웹 구독료",
     "names": [
@@ -117,7 +123,7 @@ const translations = {
     "expiry": "契約期間が終わるとどうなりますか？",
     "ownership": "契約期間が終わると、VelocityCraft Oneに含まれるLifetimeの機能とPlus Passも利用できなくなります。別途購入したLifetimeは、購入したアプリで引き続き利用できます。",
     "preview": "近日公開",
-    "notice": "表示価格はウェブでの予定価格です。現在はまだお申し込みいただけません。",
+    "notice": "表示価格はウェブでの参考価格です。現在はまだお申し込みいただけません。",
     "currency": "通貨",
     "monthly": "月払い",
     "annual": "年払い",
@@ -129,7 +135,7 @@ const translations = {
     "shared": "6つのアプリで共有",
     "coverage": "何がバックアップされますか？",
     "details": "バックアップに対応し、同期が完了した項目のみが対象です。元の動画やデバイス専用のファイルは端末に残ります。復元する日付より後に追加した項目も保持されます。",
-    "tax": "地域によって通貨や税金が異なる場合があります。",
+    "tax": "実際の価格、決済通貨、税金は国や地域によって異なる場合があります。",
     "support": "サポートに問い合わせる",
     "price": "ウェブ料金",
     "names": [
@@ -149,7 +155,7 @@ const translations = {
     "expiry": "订阅到期后会怎样？",
     "ownership": "订阅到期后，VelocityCraft One 提供的 Lifetime 功能和 Plus Pass 权益也会到期。在应用内单独购买的 Lifetime 仍可在该应用中使用。",
     "preview": "即将推出",
-    "notice": "以下为网页订阅的预计价格，暂未开放订阅。",
+    "notice": "网页订阅价格仅供参考，暂未开放订阅。",
     "currency": "货币",
     "monthly": "月付",
     "annual": "年付",
@@ -161,7 +167,7 @@ const translations = {
     "shared": "六款应用共享存储空间",
     "coverage": "哪些数据会备份？",
     "details": "仅备份支持此功能且已完成同步的项目。原始视频和设备专用文件只保存在本机。恢复数据时，所选日期之后新增的项目也会保留。",
-    "tax": "结算货币和税费可能因地区而异。",
+    "tax": "实际价格、结算货币和税费可能因国家或地区而异。",
     "support": "联系支持团队",
     "price": "网页订阅价格",
     "names": [
@@ -181,7 +187,7 @@ const translations = {
     "expiry": "訂閱到期後會怎麼樣？",
     "ownership": "訂閱到期後，VelocityCraft One 提供的 Lifetime 功能和 Plus Pass 權益也會到期。若你曾在某款 App 另行購買 Lifetime，仍可在該 App 繼續使用。",
     "preview": "即將推出",
-    "notice": "以下為網頁版預計訂閱價格，目前尚未開放訂閱。",
+    "notice": "網頁版訂閱價格僅供參考，目前尚未開放訂閱。",
     "currency": "幣別",
     "monthly": "月繳",
     "annual": "年繳",
@@ -193,7 +199,7 @@ const translations = {
     "shared": "六款 App 共享儲存空間",
     "coverage": "哪些資料會備份？",
     "details": "只會備份支援此功能且已完成同步的項目。原始影片和裝置專用檔案只會保留在裝置上。還原時，所選日期之後新增的項目也會保留。",
-    "tax": "付款幣別與稅金可能因地區而異。",
+    "tax": "實際價格、付款幣別與稅金可能因國家或地區而異。",
     "support": "聯絡客服",
     "price": "網頁訂閱價格",
     "names": [
@@ -213,7 +219,7 @@ const translations = {
     "expiry": "¿Qué pasa cuando termina mi suscripción?",
     "ownership": "Al finalizar la suscripción, se acaba el acceso a las funciones de Lifetime y a Plus Pass a través de VelocityCraft One. Si compraste Lifetime por separado en una aplicación, podrás seguir usándolo en ella.",
     "preview": "Próximamente",
-    "notice": "Estos son los precios previstos para la web. Aún no puedes suscribirte.",
+    "notice": "Los precios de la web son orientativos. Aún no puedes suscribirte.",
     "currency": "Moneda",
     "monthly": "Mensual",
     "annual": "Anual",
@@ -225,7 +231,7 @@ const translations = {
     "shared": "Espacio compartido entre las seis aplicaciones",
     "coverage": "¿Qué incluye la copia de seguridad?",
     "details": "Solo se guardan los elementos compatibles que ya se han sincronizado. Los vídeos originales y los archivos locales se quedan en el dispositivo. Al restaurar, se conservan los elementos añadidos después de la fecha elegida.",
-    "tax": "La moneda y los impuestos pueden variar según la región.",
+    "tax": "El precio final, la moneda y los impuestos pueden variar según el país o la región.",
     "support": "Contactar con soporte",
     "price": "Precios en la web",
     "names": [
@@ -245,7 +251,7 @@ const translations = {
     "expiry": "O que acontece quando minha assinatura termina?",
     "ownership": "Quando a assinatura termina, o acesso aos recursos do Lifetime e ao Plus Pass pelo VelocityCraft One também termina. Se você comprou o Lifetime separadamente em um app, pode continuar usando essa compra no mesmo app.",
     "preview": "Em breve",
-    "notice": "Estes são os preços previstos para o site. As assinaturas ainda não estão disponíveis.",
+    "notice": "Os preços no site são apenas para referência. As assinaturas ainda não estão disponíveis.",
     "currency": "Moeda",
     "monthly": "Mensal",
     "annual": "Anual",
@@ -257,7 +263,7 @@ const translations = {
     "shared": "Espaço compartilhado entre os seis apps",
     "coverage": "O que entra no backup?",
     "details": "O backup inclui apenas os itens compatíveis que já foram sincronizados. Os vídeos originais e os arquivos locais ficam no dispositivo. A restauração mantém os itens adicionados após a data escolhida.",
-    "tax": "A moeda e os impostos podem variar conforme a região.",
+    "tax": "O preço final, a moeda de pagamento e os impostos podem variar de acordo com o país ou a região.",
     "support": "Falar com o suporte",
     "price": "Preços no site",
     "names": [
@@ -277,7 +283,7 @@ const translations = {
     "expiry": "Que se passe-t-il à la fin de mon abonnement ?",
     "ownership": "À la fin de votre abonnement, vous perdez l’accès aux fonctionnalités Lifetime et au Plus Pass inclus dans VelocityCraft One. Si vous avez acheté Lifetime séparément dans une application, vous le conservez dans cette application.",
     "preview": "Bientôt disponible",
-    "notice": "Voici les tarifs prévus sur le site. Les abonnements ne sont pas encore disponibles.",
+    "notice": "Les tarifs affichés sur le site sont indicatifs. Les abonnements ne sont pas encore disponibles.",
     "currency": "Devise",
     "monthly": "Mensuel",
     "annual": "Annuel",
@@ -289,7 +295,7 @@ const translations = {
     "shared": "Espace partagé entre les six applications",
     "coverage": "Quelles données sont sauvegardées ?",
     "details": "Seuls les éléments compatibles déjà synchronisés sont sauvegardés. Les vidéos originales et les fichiers locaux restent sur votre appareil. La restauration conserve les éléments ajoutés après la date choisie.",
-    "tax": "La devise et les taxes peuvent varier selon la région.",
+    "tax": "Le prix final, la devise et les taxes peuvent varier selon le pays ou la région.",
     "support": "Contacter l’assistance",
     "price": "Tarifs sur le site",
     "names": [
@@ -309,7 +315,7 @@ const translations = {
     "expiry": "Was passiert, wenn mein Abo endet?",
     "ownership": "Mit deinem Abo endet auch der Zugriff auf die Lifetime-Funktionen und den Plus Pass über VelocityCraft One. Hast du Lifetime in einer App separat gekauft, kannst du es dort weiterhin nutzen.",
     "preview": "Bald verfügbar",
-    "notice": "Das sind die geplanten Preise für den Kauf auf der Website. Du kannst noch kein Abo abschließen.",
+    "notice": "Die Webpreise dienen zur Orientierung. Du kannst noch kein Abo abschließen.",
     "currency": "Währung",
     "monthly": "Monatlich",
     "annual": "Jährlich",
@@ -321,7 +327,7 @@ const translations = {
     "shared": "Gemeinsamer Speicher für alle sechs Apps",
     "coverage": "Was wird gesichert?",
     "details": "Gesichert werden nur unterstützte Einträge, die bereits synchronisiert wurden. Originalvideos und lokale Dateien bleiben auf deinem Gerät. Bei der Wiederherstellung bleiben Einträge erhalten, die du nach dem gewählten Datum hinzugefügt hast.",
-    "tax": "Währung und Steuern können je nach Region variieren.",
+    "tax": "Endpreis, Währung und Steuern können je nach Land oder Region variieren.",
     "support": "Support kontaktieren",
     "price": "Preise auf der Website",
     "names": [
@@ -341,7 +347,7 @@ const translations = {
     "expiry": "Apa yang terjadi setelah langganan saya berakhir?",
     "ownership": "Saat langganan berakhir, akses ke fitur Lifetime dan Plus Pass melalui VelocityCraft One juga berakhir. Jika Anda membeli Lifetime secara terpisah di suatu aplikasi, Anda tetap bisa menggunakannya di aplikasi tersebut.",
     "preview": "Segera hadir",
-    "notice": "Berikut perkiraan harga di situs web. Pendaftaran langganan belum dibuka.",
+    "notice": "Harga di situs web ini hanya sebagai acuan. Pendaftaran langganan belum dibuka.",
     "currency": "Mata uang",
     "monthly": "Bulanan",
     "annual": "Tahunan",
@@ -353,7 +359,7 @@ const translations = {
     "shared": "Ruang penyimpanan bersama untuk keenam aplikasi",
     "coverage": "Apa saja yang dicadangkan?",
     "details": "Hanya item yang didukung dan sudah disinkronkan yang dicadangkan. Video asli dan file lokal tetap tersimpan di perangkat. Item yang ditambahkan setelah tanggal pilihan Anda tetap ada setelah pemulihan.",
-    "tax": "Mata uang dan pajak dapat berbeda di setiap wilayah.",
+    "tax": "Harga akhir, mata uang pembayaran, dan pajak dapat berbeda menurut negara atau wilayah.",
     "support": "Hubungi dukungan",
     "price": "Harga di situs web",
     "names": [
@@ -373,7 +379,7 @@ const translations = {
     "expiry": "Điều gì xảy ra khi gói đăng ký hết hạn?",
     "ownership": "Khi gói đăng ký hết hạn, quyền sử dụng các tính năng Lifetime và Plus Pass qua VelocityCraft One cũng kết thúc. Nếu đã mua riêng Lifetime trong một ứng dụng, bạn vẫn có thể dùng Lifetime trong ứng dụng đó.",
     "preview": "Sắp ra mắt",
-    "notice": "Đây là mức giá dự kiến trên trang web. Hiện chưa thể đăng ký.",
+    "notice": "Giá trên trang web chỉ mang tính tham khảo. Hiện chưa thể đăng ký.",
     "currency": "Đơn vị tiền tệ",
     "monthly": "Hằng tháng",
     "annual": "Hằng năm",
@@ -385,7 +391,7 @@ const translations = {
     "shared": "Dùng chung cho cả sáu ứng dụng",
     "coverage": "Những dữ liệu nào được sao lưu?",
     "details": "Chỉ những mục được hỗ trợ và đã đồng bộ mới được sao lưu. Video gốc và tệp cục bộ vẫn nằm trên thiết bị. Khi khôi phục, các mục được thêm sau ngày bạn chọn vẫn được giữ lại.",
-    "tax": "Đơn vị tiền tệ và thuế có thể khác nhau tùy khu vực.",
+    "tax": "Giá thực tế, đơn vị tiền tệ và thuế có thể khác nhau tùy theo quốc gia hoặc khu vực.",
     "support": "Liên hệ hỗ trợ",
     "price": "Giá trên trang web",
     "names": [
@@ -405,7 +411,7 @@ const translations = {
     "expiry": "सदस्यता खत्म होने पर क्या होगा?",
     "ownership": "सदस्यता खत्म होते ही VelocityCraft One के ज़रिए मिलने वाली Lifetime की सुविधाएँ और Plus Pass भी बंद हो जाते हैं। अगर आपने किसी ऐप में Lifetime अलग से खरीदा है, तो उस ऐप में इसका इस्तेमाल जारी रख सकते हैं।",
     "preview": "जल्द उपलब्ध",
-    "notice": "ये वेबसाइट के लिए प्रस्तावित कीमतें हैं। अभी सदस्यता नहीं ली जा सकती।",
+    "notice": "वेबसाइट पर दी गई कीमतें सिर्फ़ जानकारी के लिए हैं। अभी सदस्यता नहीं ली जा सकती।",
     "currency": "मुद्रा",
     "monthly": "मासिक",
     "annual": "सालाना",
@@ -417,7 +423,7 @@ const translations = {
     "shared": "सभी छह ऐप के लिए साझा स्टोरेज",
     "coverage": "किन चीज़ों का बैकअप लिया जाता है?",
     "details": "बैकअप में सिर्फ़ वे आइटम शामिल होते हैं जो इस सुविधा के अनुकूल हैं और सिंक हो चुके हैं। मूल वीडियो और लोकल फ़ाइलें आपके डिवाइस पर ही रहती हैं। डेटा वापस पाने पर चुनी हुई तारीख के बाद जोड़े गए आइटम भी बने रहते हैं।",
-    "tax": "इलाके के हिसाब से मुद्रा और टैक्स अलग हो सकते हैं।",
+    "tax": "अंतिम कीमत, भुगतान की मुद्रा और टैक्स देश या क्षेत्र के अनुसार अलग हो सकते हैं।",
     "support": "सहायता टीम से संपर्क करें",
     "price": "वेबसाइट पर कीमतें",
     "names": [
@@ -437,7 +443,7 @@ const translations = {
     "expiry": "ماذا يحدث عند انتهاء اشتراكي؟",
     "ownership": "عند انتهاء اشتراكك، ينتهي أيضًا وصولك إلى مزايا Lifetime وPlus Pass عبر VelocityCraft One. إذا اشتريت Lifetime بشكل منفصل في أحد التطبيقات، يمكنك مواصلة استخدامه في ذلك التطبيق.",
     "preview": "قريبًا",
-    "notice": "هذه هي الأسعار المقترحة للاشتراك عبر الموقع. الاشتراكات غير متاحة بعد.",
+    "notice": "أسعار الموقع المعروضة تقريبية. الاشتراكات غير متاحة بعد.",
     "currency": "العملة",
     "monthly": "شهري",
     "annual": "سنوي",
@@ -449,7 +455,7 @@ const translations = {
     "shared": "مساحة مشتركة بين التطبيقات الستة",
     "coverage": "ما البيانات التي يشملها النسخ الاحتياطي؟",
     "details": "يشمل النسخ الاحتياطي العناصر المدعومة التي تمت مزامنتها فقط. تبقى مقاطع الفيديو الأصلية والملفات المحلية على جهازك. عند الاستعادة، تظل العناصر التي أضفتها بعد التاريخ المحدد محفوظة.",
-    "tax": "قد تختلف العملة والضرائب حسب المنطقة.",
+    "tax": "قد يختلف السعر النهائي وعملة الدفع والضرائب حسب البلد أو المنطقة.",
     "support": "تواصل مع الدعم",
     "price": "الأسعار عبر الموقع",
     "names": [

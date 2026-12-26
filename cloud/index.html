@@ -60,26 +60,135 @@
             <button type="button" id="monthly" aria-pressed="false" data-copy="monthly">Monthly</button>
             <button type="button" id="annual" aria-pressed="true" data-copy="annual">Yearly</button>
           </div>
-          <select id="currency" aria-label="Currency">
-            <option>USD</option>
-            <option>KRW</option>
-          </select>
+          <select id="currency" aria-label="Currency"></select>
         </div>
       </div>
-      <p class="notice" data-copy="notice">These are planned web prices. Subscriptions are not available yet.</p>
+      <p class="notice" data-copy="notice">These web prices are for reference only. Subscriptions are not available yet.</p>
       <div id="plans" aria-live="polite" aria-atomic="true"></div>
       <noscript>
-        <table>
-          <caption>Web pricing</caption>
-          <thead><tr><th>GB</th><th>Monthly</th><th>Yearly</th></tr></thead>
-          <tbody>
-            <tr><th>5</th><td>US$1.79<br>₩2,500</td><td>US$17.99<br>₩25,000</td></tr>
-            <tr><th>20</th><td>US$7.99<br>₩9,900</td><td>US$79.99<br>₩99,000</td></tr>
-            <tr><th>50</th><td>US$17.49<br>₩22,900</td><td>US$174.99<br>₩229,000</td></tr>
-          </tbody>
-        </table>
+        <h2>Web pricing</h2>
+        <details>
+          <summary>5 GB</summary>
+          <table>
+            <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ARS</th><td>2,490.00</td><td>24,900.00</td></tr>
+              <tr><th scope="row">AUD</th><td>2.69</td><td>26.90</td></tr>
+              <tr><th scope="row">BRL</th><td>9.49</td><td>94.90</td></tr>
+              <tr><th scope="row">CAD</th><td>2.49</td><td>24.90</td></tr>
+              <tr><th scope="row">CHF</th><td>1.49</td><td>14.90</td></tr>
+              <tr><th scope="row">CLP</th><td>1,690</td><td>16,900</td></tr>
+              <tr><th scope="row">CNY</th><td>12.00</td><td>120.00</td></tr>
+              <tr><th scope="row">COP</th><td>6,900.00</td><td>69,000.00</td></tr>
+              <tr><th scope="row">CZK</th><td>39.00</td><td>390.00</td></tr>
+              <tr><th scope="row">DKK</th><td>12.00</td><td>120.00</td></tr>
+              <tr><th scope="row">EUR</th><td>1.59</td><td>15.90</td></tr>
+              <tr><th scope="row">GBP</th><td>1.39</td><td>13.90</td></tr>
+              <tr><th scope="row">HKD</th><td>14.00</td><td>140.00</td></tr>
+              <tr><th scope="row">HUF</th><td>620.00</td><td>6,200.00</td></tr>
+              <tr><th scope="row">ILS</th><td>5.90</td><td>59.00</td></tr>
+              <tr><th scope="row">INR</th><td>149.00</td><td>1,490.00</td></tr>
+              <tr><th scope="row">JPY</th><td>260</td><td>2,600</td></tr>
+              <tr><th scope="row">KRW</th><td>2,500</td><td>25,000</td></tr>
+              <tr><th scope="row">MXN</th><td>32.00</td><td>320.00</td></tr>
+              <tr><th scope="row">NOK</th><td>19.00</td><td>190.00</td></tr>
+              <tr><th scope="row">NZD</th><td>2.99</td><td>29.90</td></tr>
+              <tr><th scope="row">PEN</th><td>5.99</td><td>59.90</td></tr>
+              <tr><th scope="row">PLN</th><td>6.49</td><td>64.90</td></tr>
+              <tr><th scope="row">SEK</th><td>17.00</td><td>170.00</td></tr>
+              <tr><th scope="row">SGD</th><td>2.29</td><td>22.90</td></tr>
+              <tr><th scope="row">THB</th><td>59.00</td><td>590.00</td></tr>
+              <tr><th scope="row">TRY</th><td>79.00</td><td>790.00</td></tr>
+              <tr><th scope="row">TWD</th><td>55.00</td><td>550.00</td></tr>
+              <tr><th scope="row">UAH</th><td>75.00</td><td>750.00</td></tr>
+              <tr><th scope="row">USD</th><td>1.79</td><td>17.99</td></tr>
+              <tr><th scope="row">VND</th><td>46,000</td><td>460,000</td></tr>
+              <tr><th scope="row">ZAR</th><td>29.99</td><td>299.90</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details>
+          <summary>20 GB</summary>
+          <table>
+            <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ARS</th><td>11,490.00</td><td>114,900.00</td></tr>
+              <tr><th scope="row">AUD</th><td>11.99</td><td>119.90</td></tr>
+              <tr><th scope="row">BRL</th><td>42.90</td><td>429.00</td></tr>
+              <tr><th scope="row">CAD</th><td>10.99</td><td>109.90</td></tr>
+              <tr><th scope="row">CHF</th><td>6.49</td><td>64.90</td></tr>
+              <tr><th scope="row">CLP</th><td>7,490</td><td>74,900</td></tr>
+              <tr><th scope="row">CNY</th><td>55.00</td><td>550.00</td></tr>
+              <tr><th scope="row">COP</th><td>30,900.00</td><td>309,000.00</td></tr>
+              <tr><th scope="row">CZK</th><td>169.00</td><td>1,690.00</td></tr>
+              <tr><th scope="row">DKK</th><td>52.00</td><td>520.00</td></tr>
+              <tr><th scope="row">EUR</th><td>6.99</td><td>69.90</td></tr>
+              <tr><th scope="row">GBP</th><td>5.99</td><td>59.90</td></tr>
+              <tr><th scope="row">HKD</th><td>62.00</td><td>620.00</td></tr>
+              <tr><th scope="row">HUF</th><td>2,790.00</td><td>27,900.00</td></tr>
+              <tr><th scope="row">ILS</th><td>25.90</td><td>259.00</td></tr>
+              <tr><th scope="row">INR</th><td>669.00</td><td>6,690.00</td></tr>
+              <tr><th scope="row">JPY</th><td>1,180</td><td>11,800</td></tr>
+              <tr><th scope="row">KRW</th><td>9,900</td><td>99,000</td></tr>
+              <tr><th scope="row">MXN</th><td>149.00</td><td>1,490.00</td></tr>
+              <tr><th scope="row">NOK</th><td>85.00</td><td>850.00</td></tr>
+              <tr><th scope="row">NZD</th><td>13.49</td><td>134.90</td></tr>
+              <tr><th scope="row">PEN</th><td>26.90</td><td>269.00</td></tr>
+              <tr><th scope="row">PLN</th><td>28.99</td><td>289.90</td></tr>
+              <tr><th scope="row">SEK</th><td>79.00</td><td>790.00</td></tr>
+              <tr><th scope="row">SGD</th><td>10.49</td><td>104.90</td></tr>
+              <tr><th scope="row">THB</th><td>259.00</td><td>2,590.00</td></tr>
+              <tr><th scope="row">TRY</th><td>349.00</td><td>3,490.00</td></tr>
+              <tr><th scope="row">TWD</th><td>249.00</td><td>2,490.00</td></tr>
+              <tr><th scope="row">UAH</th><td>339.00</td><td>3,390.00</td></tr>
+              <tr><th scope="row">USD</th><td>7.99</td><td>79.99</td></tr>
+              <tr><th scope="row">VND</th><td>209,000</td><td>2,090,000</td></tr>
+              <tr><th scope="row">ZAR</th><td>134.99</td><td>1,349.90</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details>
+          <summary>50 GB</summary>
+          <table>
+            <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">ARS</th><td>24,990.00</td><td>249,900.00</td></tr>
+              <tr><th scope="row">AUD</th><td>26.99</td><td>269.90</td></tr>
+              <tr><th scope="row">BRL</th><td>94.90</td><td>949.00</td></tr>
+              <tr><th scope="row">CAD</th><td>23.99</td><td>239.90</td></tr>
+              <tr><th scope="row">CHF</th><td>13.99</td><td>139.90</td></tr>
+              <tr><th scope="row">CLP</th><td>16,490</td><td>164,900</td></tr>
+              <tr><th scope="row">CNY</th><td>119.00</td><td>1,190.00</td></tr>
+              <tr><th scope="row">COP</th><td>66,900.00</td><td>669,000.00</td></tr>
+              <tr><th scope="row">CZK</th><td>369.00</td><td>3,690.00</td></tr>
+              <tr><th scope="row">DKK</th><td>115.00</td><td>1,150.00</td></tr>
+              <tr><th scope="row">EUR</th><td>15.49</td><td>154.90</td></tr>
+              <tr><th scope="row">GBP</th><td>13.49</td><td>134.90</td></tr>
+              <tr><th scope="row">HKD</th><td>138.00</td><td>1,380.00</td></tr>
+              <tr><th scope="row">HUF</th><td>5,990.00</td><td>59,900.00</td></tr>
+              <tr><th scope="row">ILS</th><td>55.90</td><td>559.00</td></tr>
+              <tr><th scope="row">INR</th><td>1,499.00</td><td>14,990.00</td></tr>
+              <tr><th scope="row">JPY</th><td>2,580</td><td>25,800</td></tr>
+              <tr><th scope="row">KRW</th><td>22,900</td><td>229,000</td></tr>
+              <tr><th scope="row">MXN</th><td>319.00</td><td>3,190.00</td></tr>
+              <tr><th scope="row">NOK</th><td>189.00</td><td>1,890.00</td></tr>
+              <tr><th scope="row">NZD</th><td>29.99</td><td>299.90</td></tr>
+              <tr><th scope="row">PEN</th><td>59.90</td><td>599.00</td></tr>
+              <tr><th scope="row">PLN</th><td>64.99</td><td>649.90</td></tr>
+              <tr><th scope="row">SEK</th><td>169.00</td><td>1,690.00</td></tr>
+              <tr><th scope="row">SGD</th><td>22.99</td><td>229.90</td></tr>
+              <tr><th scope="row">THB</th><td>569.00</td><td>5,690.00</td></tr>
+              <tr><th scope="row">TRY</th><td>769.00</td><td>7,690.00</td></tr>
+              <tr><th scope="row">TWD</th><td>549.00</td><td>5,490.00</td></tr>
+              <tr><th scope="row">UAH</th><td>749.00</td><td>7,490.00</td></tr>
+              <tr><th scope="row">USD</th><td>17.49</td><td>174.99</td></tr>
+              <tr><th scope="row">VND</th><td>459,000</td><td>4,590,000</td></tr>
+              <tr><th scope="row">ZAR</th><td>299.99</td><td>2,999.90</td></tr>
+            </tbody>
+          </table>
+        </details>
       </noscript>
-      <p class="fine"><span id="compared" data-copy="compared" hidden>Compared with 12 monthly payments</span><span data-copy="tax">Currency and taxes may vary by region.</span></p>
+      <p class="fine"><span id="compared" data-copy="compared" hidden>Compared with 12 monthly payments</span><span data-copy="tax">Final prices, currencies and taxes may vary by country or region.</span></p>
     </section>
     <section class="coverage" aria-labelledby="end">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
