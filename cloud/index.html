@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex,nofollow,noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; base-uri 'none'; form-action 'none'; script-src 'self'; style-src 'self'; img-src 'self'">
+  <title>Cloud plans · VelocityCraft</title>
+  <link rel="canonical" href="https://velocitycraft.app/cloud/">
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./plans.js"></script>
+  <script defer src="./view.js"></script>
+</head>
+<body>
+  <header>
+    <div class="brand" dir="ltr">
+      <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="0" y="0" width="36" height="36" rx="10" fill="#405be3"/><path d="M20.7 4.5 7.6 20h9L15 31.5 28.2 15h-9Z" fill="#fff"/></svg>
+      <span>VelocityCraft <span>Cloud</span></span>
+    </div>
+    <div class="language">
+      <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg>
+      <select id="language" aria-label="Language" dir="auto">
+        <option value="en" lang="en" dir="auto">English</option>
+        <option value="ko" lang="ko" dir="auto">한국어</option>
+        <option value="ja" lang="ja" dir="auto">日本語</option>
+        <option value="zh-Hans" lang="zh-Hans" dir="auto">简体中文</option>
+        <option value="zh-Hant" lang="zh-Hant" dir="auto">繁體中文</option>
+        <option value="es" lang="es" dir="auto">Español</option>
+        <option value="pt-BR" lang="pt-BR" dir="auto">Português (Brasil)</option>
+        <option value="fr" lang="fr" dir="auto">Français</option>
+        <option value="de" lang="de" dir="auto">Deutsch</option>
+        <option value="id" lang="id" dir="auto">Bahasa Indonesia</option>
+        <option value="vi" lang="vi" dir="auto">Tiếng Việt</option>
+        <option value="hi" lang="hi" dir="auto">हिन्दी</option>
+        <option value="ar" lang="ar" dir="auto">العربية</option>
+      </select>
+    </div>
+  </header>
+  <main>
+    <section class="intro">
+      <span class="preview" data-copy="preview">Coming soon</span>
+      <h1 data-copy="tagline">One subscription for six apps</h1>
+      <p data-copy="lead">Share storage across your apps. Sync across devices and choose a date to restore a single item or all of an app’s synced data.</p>
+      <ul class="apps">
+        <li><img src="/assets/icons/draftly.png" width="34" height="34" alt=""><bdi>Draftly</bdi></li>
+        <li><img src="/assets/icons/inscape.png" width="34" height="34" alt=""><bdi>Inscape</bdi></li>
+        <li><img src="/assets/icons/andante.png" width="34" height="34" alt=""><bdi>Andante</bdi></li>
+        <li><img src="/assets/icons/omniwake.png" width="34" height="34" alt=""><bdi>OmniWake</bdi></li>
+        <li><img src="/assets/icons/jeter.png" width="34" height="34" alt=""><bdi>Jeter Player</bdi></li>
+        <li><img src="/assets/icons/klave.png" width="34" height="34" alt=""><bdi>Klave</bdi></li>
+      </ul>
+    </section>
+    <section aria-labelledby="price">
+      <div class="tools" id="tools" hidden>
+        <h2 id="price" data-copy="price">Web pricing</h2>
+        <div class="controls">
+          <div class="period" role="group" aria-labelledby="price">
+            <button type="button" id="monthly" aria-pressed="false" data-copy="monthly">Monthly</button>
+            <button type="button" id="annual" aria-pressed="true" data-copy="annual">Yearly</button>
+          </div>
+          <select id="currency" aria-label="Currency">
+            <option>USD</option>
+            <option>KRW</option>
+          </select>
+        </div>
+      </div>
+      <p class="notice" data-copy="notice">These are planned web prices. Subscriptions are not available yet.</p>
+      <div id="plans" aria-live="polite" aria-atomic="true"></div>
+      <noscript>
+        <table>
+          <caption>Web pricing</caption>
+          <thead><tr><th>GB</th><th>Monthly</th><th>Yearly</th></tr></thead>
+          <tbody>
+            <tr><th>5</th><td>US$1.79<br>₩2,500</td><td>US$17.99<br>₩25,000</td></tr>
+            <tr><th>20</th><td>US$7.99<br>₩9,900</td><td>US$79.99<br>₩99,000</td></tr>
+            <tr><th>50</th><td>US$17.49<br>₩22,900</td><td>US$174.99<br>₩229,000</td></tr>
+          </tbody>
+        </table>
+      </noscript>
+      <p class="fine"><span id="compared" data-copy="compared" hidden>Compared with 12 monthly payments</span><span data-copy="tax">Currency and taxes may vary by region.</span></p>
+    </section>
+    <section class="coverage">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M17.5 18H19a4.2 4.2 0 0 0 .3-8.4 7 7 0 0 0-13.7-.8A4.7 4.7 0 0 0 6 18h.5M12 21V11m-3.3 3.3L12 11l3.3 3.3"/></svg>
+      <div>
+        <h2 data-copy="coverage">What gets backed up?</h2>
+        <p data-copy="details">Only supported records that have synced are included. Original videos and device-only files stay on your device. Restoring keeps items added later.</p>
+      </div>
+    </section>
+  </main>
+  <footer><span data-copy="support">Contact support</span> <bdi>velocitycraft.app+support@gmail.com</bdi></footer>
+  <template id="card">
+    <article>
+      <div class="tier">
+        <div>
+          <p class="name"></p>
+          <h3><bdi class="size"></bdi> <span class="unit"></span></h3>
+        </div>
+        <svg class="stack" aria-hidden="true" width="70" height="60" viewBox="0 0 70 60">
+          <g class="third" transform="translate(0 20)"><path d="M4 17 35 3l31 14v5L35 36 4 22Z"/><path d="M4 17 35 31l31-14"/></g>
+          <g class="second" transform="translate(0 10)"><path d="M4 17 35 3l31 14v5L35 36 4 22Z"/><path d="M4 17 35 31l31-14"/></g>
+          <path d="M4 17 35 3l31 14v5L35 36 4 22Z"/>
+          <path class="top" d="M4 17 35 3l31 14-31 14Z"/>
+          <path class="shine" d="m20 17 15-7"/>
+        </svg>
+      </div>
+      <p class="cost"><bdi class="amount"></bdi> <span class="interval"></span></p>
+      <p class="saving"></p>
+      <ul class="benefits">
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 15v4c0 1 1 2 2 2h12c1 0 2-1 2-2v-4"/></svg><span class="download"></span></li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M3 11a9 9 0 1 1 2 7M3 5v6h6m3-4v6l3 2"/></svg><span class="recovery"></span></li>
+        <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span class="shared"></span></li>
+      </ul>
+    </article>
+  </template>
+</body>
+</html>
