@@ -61,12 +61,12 @@ h1 { font-size: clamp(2rem, 4.3vw, 3.25rem); margin: .75rem auto; font-weight: 7
 .apps img { border-radius: 23%; box-shadow: 0 2px 6px #14243d18; }
 .tools { gap: .75rem; flex-wrap: wrap; }
 h2 { font-size: 1.3rem; letter-spacing: -.025em; line-height: 1.3; }
-.controls { gap: .65rem; }
+.controls { gap: .65rem; flex-wrap: wrap; min-width: 0; max-width: 100%; }
 .period { background: var(--soft); padding: 3px; border-radius: 12px; }
 .period button { padding: .35rem 1rem; min-height: 38px; color: var(--mute); }
 .period button[aria-pressed="true"] { color: var(--accent); background: var(--surface); box-shadow: 0 1px 5px #14243d1c; }
 .period button:hover, select:hover { color: var(--accent); }
-#currency { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
+#currency { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; min-width: 0; max-width: min(100%, 21rem); text-overflow: ellipsis; }
 .notice { color: var(--mute); margin-block: .45rem 1.1rem; font-size: .93rem; }
 #plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
 article {
@@ -107,15 +107,20 @@ article:first-child .second, article:not(:last-child) .third { display: none; }
 .coverage p { max-width: 55rem; margin-top: .5rem; color: var(--mute); font-size: .95rem; }
 footer { padding: 1.6rem 0 2.6rem; gap: .35rem .65rem; flex-wrap: wrap; font-size: .85rem; color: var(--mute); }
 footer bdi { user-select: all; color: var(--ink); }
-table { width: 100%; text-align: center; }
-th, td { padding: .6rem; background: var(--surface); }
+details { margin-top: .75rem; }
+summary { cursor: pointer; color: var(--accent); font-weight: 600; padding: .7rem; background: var(--soft); }
+table { width: 100%; text-align: end; font-size: .9rem; font-variant-numeric: tabular-nums; }
+th, td { padding: .5rem .35rem; background: var(--surface); }
+tr > :first-child { text-align: start; }
 :lang(ar) { letter-spacing: normal; }
 @media (max-width: 54rem) {
   header, main, footer { width: min(100% - 2rem, 36rem); }
   #plans { grid-template-columns: minmax(0, 1fr); }
   .intro { margin-block: 1.85rem; }
   .intro p { font-size: 1rem; }
-  .controls { gap: .5rem; }
+  .controls { gap: .5rem; width: 100%; }
+  .period, #currency { width: 100%; max-width: 100%; }
+  .period button { flex: 1; }
   .period button { min-height: 44px; padding-inline: .8rem; }
   .cost { margin-top: .6rem; }
   article { padding: 1.35rem; }
@@ -127,9 +132,7 @@ th, td { padding: .6rem; background: var(--surface); }
   .language select { min-width: 0; font-size: .85rem; padding-inline: .2rem; }
   .language .icon { display: none; }
   .apps { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 18rem; }
-  .controls { width: 100%; justify-content: space-between; }
-  .period { flex: 1; }
-  .period button { flex: 1; padding-inline: .4rem; }
+  .period button { padding-inline: .4rem; }
   .notice { margin-top: .75rem; }
   .coverage { gap: .65rem; }
 }
