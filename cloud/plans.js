@@ -46,9 +46,12 @@ const plans = [
 
 const translations = {
   "en": {
-    "title": "Cloud plans",
+    "title": "Plans and pricing",
     "tagline": "One subscription for six apps",
-    "lead": "Share storage across your apps. Sync across devices and choose a date to restore a single item or all of an app’s synced data.",
+    "lead": "Every plan gives you Lifetime features and Plus Pass in all six apps while you’re subscribed. Sync across devices and choose a date to restore one item or all of an app’s synced data.",
+    "access": "Lifetime features and Plus Pass while subscribed",
+    "expiry": "What happens when my subscription ends?",
+    "ownership": "Access to Lifetime features and Plus Pass through VelocityCraft One ends with your subscription. Any Lifetime purchase you made separately stays valid in that app.",
     "preview": "Coming soon",
     "notice": "These are planned web prices. Subscriptions are not available yet.",
     "currency": "Currency",
@@ -75,9 +78,12 @@ const translations = {
     "unit": "GB"
   },
   "ko": {
-    "title": "Cloud 요금제",
+    "title": "요금제와 가격",
     "tagline": "구독 하나로 앱 6개를 함께",
-    "lead": "여섯 앱이 저장 공간을 함께 씁니다. 여러 기기에서 동기화하고, 날짜를 골라 필요한 항목 하나만 또는 앱에서 동기화한 데이터 전체를 복원할 수 있어요.",
+    "lead": "어떤 요금제든 구독 기간에는 앱 6개 모두에서 Lifetime 기능과 Plus Pass를 이용할 수 있어요. 여러 기기에서 동기화하고, 날짜를 골라 항목 하나만 또는 앱별로 동기화한 데이터 전체를 복원하세요.",
+    "access": "구독 기간 동안 Lifetime 기능과 Plus Pass 제공",
+    "expiry": "구독이 끝나면 어떻게 되나요?",
+    "ownership": "구독이 끝나면 VelocityCraft One으로 이용하던 Lifetime 기능과 Plus Pass 혜택도 종료돼요. 앱에서 별도로 구매한 Lifetime은 해당 앱에서 계속 사용할 수 있어요.",
     "preview": "출시 예정",
     "notice": "웹에서 제공할 예정인 가격입니다. 아직 구독을 신청할 수 없습니다.",
     "currency": "통화",
@@ -104,9 +110,12 @@ const translations = {
     "unit": "GB"
   },
   "ja": {
-    "title": "Cloud 料金プラン",
+    "title": "料金プラン",
     "tagline": "1つのプランで6つのアプリに対応",
-    "lead": "アプリ間でストレージを共有し、複数のデバイスで同期できます。日付を選んで、1項目だけでも、アプリで同期したデータをまとめてでも復元できます。",
+    "lead": "どのプランでも、契約期間中は6つすべてのアプリでLifetimeの機能とPlus Passを利用できます。複数の端末でデータを同期し、日付を選んで1件だけでも、アプリごとの同期データをまとめてでも復元できます。",
+    "access": "契約期間中はLifetimeの機能とPlus Passが使えます",
+    "expiry": "契約期間が終わるとどうなりますか？",
+    "ownership": "契約期間が終わると、VelocityCraft Oneに含まれるLifetimeの機能とPlus Passも利用できなくなります。別途購入したLifetimeは、購入したアプリで引き続き利用できます。",
     "preview": "近日公開",
     "notice": "表示価格はウェブでの予定価格です。現在はまだお申し込みいただけません。",
     "currency": "通貨",
@@ -133,9 +142,12 @@ const translations = {
     "unit": "GB"
   },
   "zh-Hans": {
-    "title": "Cloud 套餐",
+    "title": "套餐与价格",
     "tagline": "一次订阅，六款应用共享",
-    "lead": "各款应用共享存储空间，数据可在多台设备间同步。选择日期，即可恢复单个项目或某款应用的全部已同步数据。",
+    "lead": "订阅期间，无论选择哪种套餐，都可以在全部六款应用中使用 Lifetime 功能和 Plus Pass。数据可在多台设备间同步，还能按日期恢复单个项目或某款应用的全部已同步数据。",
+    "access": "订阅期间可使用 Lifetime 功能和 Plus Pass",
+    "expiry": "订阅到期后会怎样？",
+    "ownership": "订阅到期后，VelocityCraft One 提供的 Lifetime 功能和 Plus Pass 权益也会到期。在应用内单独购买的 Lifetime 仍可在该应用中使用。",
     "preview": "即将推出",
     "notice": "以下为网页订阅的预计价格，暂未开放订阅。",
     "currency": "货币",
@@ -162,9 +174,12 @@ const translations = {
     "unit": "GB"
   },
   "zh-Hant": {
-    "title": "Cloud 方案",
+    "title": "方案與價格",
     "tagline": "一次訂閱，六款 App 共享",
-    "lead": "各款 App 共享儲存空間，資料可在多部裝置間同步。選擇日期，就能還原單一項目，或某款 App 的所有已同步資料。",
+    "lead": "訂閱期間，無論選擇哪個方案，都能在全部六款 App 使用 Lifetime 功能和 Plus Pass。資料可在多部裝置間同步，還能選擇日期，還原單一項目或某款 App 的所有已同步資料。",
+    "access": "訂閱期間可使用 Lifetime 功能和 Plus Pass",
+    "expiry": "訂閱到期後會怎麼樣？",
+    "ownership": "訂閱到期後，VelocityCraft One 提供的 Lifetime 功能和 Plus Pass 權益也會到期。若你曾在某款 App 另行購買 Lifetime，仍可在該 App 繼續使用。",
     "preview": "即將推出",
     "notice": "以下為網頁版預計訂閱價格，目前尚未開放訂閱。",
     "currency": "幣別",
@@ -191,9 +206,12 @@ const translations = {
     "unit": "GB"
   },
   "es": {
-    "title": "Planes de Cloud",
+    "title": "Planes y precios",
     "tagline": "Una suscripción para seis aplicaciones",
-    "lead": "Comparte espacio entre tus aplicaciones y sincroniza tus dispositivos. Elige una fecha para recuperar un solo elemento o todos los datos sincronizados de una aplicación.",
+    "lead": "Todos los planes incluyen las funciones de Lifetime y Plus Pass en las seis aplicaciones mientras tu suscripción esté activa. Sincroniza tus dispositivos y elige una fecha para recuperar un elemento o todos los datos sincronizados de una aplicación.",
+    "access": "Funciones de Lifetime y Plus Pass durante la suscripción",
+    "expiry": "¿Qué pasa cuando termina mi suscripción?",
+    "ownership": "Al finalizar la suscripción, se acaba el acceso a las funciones de Lifetime y a Plus Pass a través de VelocityCraft One. Si compraste Lifetime por separado en una aplicación, podrás seguir usándolo en ella.",
     "preview": "Próximamente",
     "notice": "Estos son los precios previstos para la web. Aún no puedes suscribirte.",
     "currency": "Moneda",
@@ -220,9 +238,12 @@ const translations = {
     "unit": "GB"
   },
   "pt-BR": {
-    "title": "Planos do Cloud",
+    "title": "Planos e preços",
     "tagline": "Uma assinatura para seis apps",
-    "lead": "Compartilhe o espaço entre os apps e sincronize seus dispositivos. Escolha uma data para restaurar um único item ou todos os dados sincronizados de um app.",
+    "lead": "Todos os planos incluem os recursos do Lifetime e o Plus Pass nos seis apps enquanto a assinatura estiver ativa. Sincronize seus dispositivos e escolha uma data para restaurar um item ou todos os dados sincronizados de um app.",
+    "access": "Recursos do Lifetime e Plus Pass durante a assinatura",
+    "expiry": "O que acontece quando minha assinatura termina?",
+    "ownership": "Quando a assinatura termina, o acesso aos recursos do Lifetime e ao Plus Pass pelo VelocityCraft One também termina. Se você comprou o Lifetime separadamente em um app, pode continuar usando essa compra no mesmo app.",
     "preview": "Em breve",
     "notice": "Estes são os preços previstos para o site. As assinaturas ainda não estão disponíveis.",
     "currency": "Moeda",
@@ -249,9 +270,12 @@ const translations = {
     "unit": "GB"
   },
   "fr": {
-    "title": "Forfaits Cloud",
+    "title": "Formules et tarifs",
     "tagline": "Un abonnement pour six applications",
-    "lead": "Partagez l’espace de stockage entre vos applications et synchronisez vos appareils. Choisissez une date pour restaurer un seul élément ou toutes les données synchronisées d’une application.",
+    "lead": "Toutes les formules donnent accès aux fonctionnalités Lifetime et au Plus Pass dans les six applications pendant votre abonnement. Synchronisez vos appareils et choisissez une date pour restaurer un élément ou toutes les données synchronisées d’une application.",
+    "access": "Fonctionnalités Lifetime et Plus Pass pendant l’abonnement",
+    "expiry": "Que se passe-t-il à la fin de mon abonnement ?",
+    "ownership": "À la fin de votre abonnement, vous perdez l’accès aux fonctionnalités Lifetime et au Plus Pass inclus dans VelocityCraft One. Si vous avez acheté Lifetime séparément dans une application, vous le conservez dans cette application.",
     "preview": "Bientôt disponible",
     "notice": "Voici les tarifs prévus sur le site. Les abonnements ne sont pas encore disponibles.",
     "currency": "Devise",
@@ -278,9 +302,12 @@ const translations = {
     "unit": "Go"
   },
   "de": {
-    "title": "Cloud-Tarife",
+    "title": "Tarife und Preise",
     "tagline": "Ein Abo für sechs Apps",
-    "lead": "Teile den Speicherplatz unter deinen Apps auf und synchronisiere deine Geräte. Wähle ein Datum, um einen einzelnen Eintrag oder alle synchronisierten Daten einer App wiederherzustellen.",
+    "lead": "Mit jedem Tarif kannst du während deines Abos die Lifetime-Funktionen und den Plus Pass in allen sechs Apps nutzen. Synchronisiere deine Geräte und wähle ein Datum, um einen Eintrag oder alle synchronisierten Daten einer App wiederherzustellen.",
+    "access": "Lifetime-Funktionen und Plus Pass während des Abos",
+    "expiry": "Was passiert, wenn mein Abo endet?",
+    "ownership": "Mit deinem Abo endet auch der Zugriff auf die Lifetime-Funktionen und den Plus Pass über VelocityCraft One. Hast du Lifetime in einer App separat gekauft, kannst du es dort weiterhin nutzen.",
     "preview": "Bald verfügbar",
     "notice": "Das sind die geplanten Preise für den Kauf auf der Website. Du kannst noch kein Abo abschließen.",
     "currency": "Währung",
@@ -307,9 +334,12 @@ const translations = {
     "unit": "GB"
   },
   "id": {
-    "title": "Paket Cloud",
+    "title": "Paket dan harga",
     "tagline": "Satu langganan untuk enam aplikasi",
-    "lead": "Gunakan ruang penyimpanan bersama dan sinkronkan data antarperangkat. Pilih tanggal untuk memulihkan satu item atau seluruh data yang telah disinkronkan di satu aplikasi.",
+    "lead": "Semua paket memberi Anda akses ke fitur Lifetime dan Plus Pass di keenam aplikasi selama langganan aktif. Sinkronkan data antarperangkat dan pilih tanggal untuk memulihkan satu item atau semua data yang telah disinkronkan di satu aplikasi.",
+    "access": "Fitur Lifetime dan Plus Pass selama langganan aktif",
+    "expiry": "Apa yang terjadi setelah langganan saya berakhir?",
+    "ownership": "Saat langganan berakhir, akses ke fitur Lifetime dan Plus Pass melalui VelocityCraft One juga berakhir. Jika Anda membeli Lifetime secara terpisah di suatu aplikasi, Anda tetap bisa menggunakannya di aplikasi tersebut.",
     "preview": "Segera hadir",
     "notice": "Berikut perkiraan harga di situs web. Pendaftaran langganan belum dibuka.",
     "currency": "Mata uang",
@@ -336,9 +366,12 @@ const translations = {
     "unit": "GB"
   },
   "vi": {
-    "title": "Các gói Cloud",
+    "title": "Các gói và mức giá",
     "tagline": "Một gói đăng ký cho sáu ứng dụng",
-    "lead": "Dùng chung dung lượng giữa các ứng dụng và đồng bộ dữ liệu trên nhiều thiết bị. Chọn ngày để khôi phục một mục hoặc toàn bộ dữ liệu đã đồng bộ của một ứng dụng.",
+    "lead": "Với mọi gói, bạn đều có thể dùng các tính năng Lifetime và Plus Pass trên cả sáu ứng dụng trong thời gian đăng ký. Đồng bộ dữ liệu giữa các thiết bị và chọn ngày để khôi phục một mục hoặc toàn bộ dữ liệu đã đồng bộ của một ứng dụng.",
+    "access": "Tính năng Lifetime và Plus Pass trong thời gian đăng ký",
+    "expiry": "Điều gì xảy ra khi gói đăng ký hết hạn?",
+    "ownership": "Khi gói đăng ký hết hạn, quyền sử dụng các tính năng Lifetime và Plus Pass qua VelocityCraft One cũng kết thúc. Nếu đã mua riêng Lifetime trong một ứng dụng, bạn vẫn có thể dùng Lifetime trong ứng dụng đó.",
     "preview": "Sắp ra mắt",
     "notice": "Đây là mức giá dự kiến trên trang web. Hiện chưa thể đăng ký.",
     "currency": "Đơn vị tiền tệ",
@@ -365,9 +398,12 @@ const translations = {
     "unit": "GB"
   },
   "hi": {
-    "title": "Cloud प्लान",
+    "title": "प्लान और कीमतें",
     "tagline": "छह ऐप के लिए एक सदस्यता",
-    "lead": "सभी ऐप के लिए एक ही स्टोरेज इस्तेमाल करें और अपने डिवाइसों पर डेटा सिंक करें। तारीख चुनकर कोई एक आइटम या किसी ऐप का पूरा सिंक किया गया डेटा वापस पाएँ।",
+    "lead": "हर प्लान में सदस्यता चालू रहने तक सभी छह ऐप में Lifetime की सुविधाएँ और Plus Pass मिलते हैं। अपने डिवाइसों पर डेटा सिंक करें और तारीख चुनकर कोई एक आइटम या किसी ऐप का पूरा सिंक किया गया डेटा वापस पाएँ।",
+    "access": "सदस्यता के दौरान Lifetime की सुविधाएँ और Plus Pass",
+    "expiry": "सदस्यता खत्म होने पर क्या होगा?",
+    "ownership": "सदस्यता खत्म होते ही VelocityCraft One के ज़रिए मिलने वाली Lifetime की सुविधाएँ और Plus Pass भी बंद हो जाते हैं। अगर आपने किसी ऐप में Lifetime अलग से खरीदा है, तो उस ऐप में इसका इस्तेमाल जारी रख सकते हैं।",
     "preview": "जल्द उपलब्ध",
     "notice": "ये वेबसाइट के लिए प्रस्तावित कीमतें हैं। अभी सदस्यता नहीं ली जा सकती।",
     "currency": "मुद्रा",
@@ -394,9 +430,12 @@ const translations = {
     "unit": "GB"
   },
   "ar": {
-    "title": "باقات Cloud",
+    "title": "الباقات والأسعار",
     "tagline": "اشتراك واحد لستة تطبيقات",
-    "lead": "استخدم مساحة تخزين مشتركة بين تطبيقاتك وزامن بياناتك على أجهزتك. اختر تاريخًا لاستعادة عنصر واحد أو جميع البيانات التي تمت مزامنتها في تطبيق واحد.",
+    "lead": "تتيح لك جميع الباقات استخدام مزايا Lifetime وPlus Pass في التطبيقات الستة طوال مدة الاشتراك. زامن بياناتك بين أجهزتك واختر تاريخًا لاستعادة عنصر واحد أو كل البيانات التي زامنتها في أحد التطبيقات.",
+    "access": "مزايا Lifetime وPlus Pass طوال مدة الاشتراك",
+    "expiry": "ماذا يحدث عند انتهاء اشتراكي؟",
+    "ownership": "عند انتهاء اشتراكك، ينتهي أيضًا وصولك إلى مزايا Lifetime وPlus Pass عبر VelocityCraft One. إذا اشتريت Lifetime بشكل منفصل في أحد التطبيقات، يمكنك مواصلة استخدامه في ذلك التطبيق.",
     "preview": "قريبًا",
     "notice": "هذه هي الأسعار المقترحة للاشتراك عبر الموقع. الاشتراكات غير متاحة بعد.",
     "currency": "العملة",

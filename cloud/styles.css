@@ -97,9 +97,11 @@ article:first-child .second, article:not(:last-child) .third { display: none; }
 .saving:empty { display: none; }
 .benefits { display: grid; gap: .8rem; margin-top: 1.25rem; border-top: 1px solid var(--line); padding-top: 1.25rem; font-size: .91rem; }
 .benefits li { gap: .65rem; align-items: flex-start; }
+.benefits .included { font-weight: 600; text-wrap: pretty; }
 .benefits .icon { color: var(--accent); margin-top: .1rem; }
 .fine { margin-block: 1rem 2rem; display: flex; flex-wrap: wrap; justify-content: space-between; gap: .35rem 1rem; font-size: .83rem; color: var(--mute); }
 .coverage { align-items: flex-start; gap: 1rem; border-top: 1px solid var(--line); padding-top: 1.65rem; }
+.coverage + .coverage { margin-top: 1.65rem; }
 .coverage .icon { width: 1.6rem; height: 1.6rem; color: var(--accent); }
 .coverage h2 { font-size: 1.12rem; }
 .coverage p { max-width: 55rem; margin-top: .5rem; color: var(--mute); font-size: .95rem; }
