@@ -27,7 +27,8 @@
     const money = new Intl.NumberFormat(lang, {style: "currency", currency: code});
     document.documentElement.lang = lang;
     document.documentElement.dir = lang === "ar" ? "rtl" : "ltr";
-    document.title = words.title + " · VelocityCraft";
+    document.title = "VelocityCraft One · " + words.title;
+    byId("description").content = "VelocityCraft One · " + words.preview + " · " + words.lead;
     language.setAttribute("aria-label", words.language);
     currency.setAttribute("aria-label", words.currency);
     document.querySelectorAll("[data-copy]").forEach(el => { el.textContent = words[el.dataset.copy]; });
@@ -47,6 +48,7 @@
         const saved = 12 * Math.round(amounts.monthly * scale) - Math.round(amounts.annual * scale);
         write("saving", words.savings.replace("{amount}", money.format(saved / scale)));
       }
+      write("access", words.access);
       write("download", words.download.replace("{gb}", download));
       write("recovery", words.recovery);
       write("shared", words.shared);
