@@ -1,0 +1,425 @@
+// Web prices from Cloud Suite config/tiers.json. Amounts use whole currency units.
+const plans = [
+  {
+    "gb": 5,
+    "download": 10,
+    "prices": {
+      "KRW": {
+        "monthly": 2500,
+        "annual": 25000
+      },
+      "USD": {
+        "monthly": 1.79,
+        "annual": 17.99
+      }
+    }
+  },
+  {
+    "gb": 20,
+    "download": 25,
+    "prices": {
+      "KRW": {
+        "monthly": 9900,
+        "annual": 99000
+      },
+      "USD": {
+        "monthly": 7.99,
+        "annual": 79.99
+      }
+    }
+  },
+  {
+    "gb": 50,
+    "download": 55,
+    "prices": {
+      "KRW": {
+        "monthly": 22900,
+        "annual": 229000
+      },
+      "USD": {
+        "monthly": 17.49,
+        "annual": 174.99
+      }
+    }
+  }
+];
+
+const translations = {
+  "en": {
+    "title": "Cloud plans",
+    "tagline": "One subscription for six apps",
+    "lead": "Share storage across your apps. Sync across devices and choose a date to restore a single item or all of an app’s synced data.",
+    "preview": "Coming soon",
+    "notice": "These are planned web prices. Subscriptions are not available yet.",
+    "currency": "Currency",
+    "monthly": "Monthly",
+    "annual": "Yearly",
+    "perMonth": "month",
+    "perYear": "year",
+    "savings": "Save {amount} a year",
+    "download": "{gb} GB of attachment downloads per month",
+    "recovery": "Up to 7 days of recovery after sync",
+    "shared": "Shared across all six apps",
+    "coverage": "What gets backed up?",
+    "details": "Only supported records that have synced are included. Original videos and device-only files stay on your device. Restoring keeps items added later.",
+    "tax": "Currency and taxes may vary by region.",
+    "support": "Contact support",
+    "price": "Web pricing",
+    "names": [
+      "Essentials",
+      "More room",
+      "Large library"
+    ],
+    "compared": "Compared with 12 monthly payments",
+    "language": "Language",
+    "unit": "GB"
+  },
+  "ko": {
+    "title": "Cloud 요금제",
+    "tagline": "구독 하나로 앱 6개를 함께",
+    "lead": "여섯 앱이 저장 공간을 함께 씁니다. 여러 기기에서 동기화하고, 날짜를 골라 필요한 항목 하나만 또는 앱에서 동기화한 데이터 전체를 복원할 수 있어요.",
+    "preview": "출시 예정",
+    "notice": "웹에서 제공할 예정인 가격입니다. 아직 구독을 신청할 수 없습니다.",
+    "currency": "통화",
+    "monthly": "월간",
+    "annual": "연간",
+    "perMonth": "월",
+    "perYear": "년",
+    "savings": "연간 {amount} 절약",
+    "download": "첨부 파일 다운로드 월 {gb} GB",
+    "recovery": "동기화 후 최대 7일간 복원 가능",
+    "shared": "앱 6개가 함께 쓰는 저장 공간",
+    "coverage": "어떤 데이터가 백업되나요?",
+    "details": "백업을 지원하는 항목 중 동기화를 마친 것만 저장됩니다. 원본 동영상과 기기 전용 파일은 기기에만 남아요. 이전 날짜로 복원해도 그 뒤에 추가한 항목은 그대로 유지됩니다.",
+    "tax": "지역에 따라 결제 통화와 세금이 달라질 수 있습니다.",
+    "support": "고객 지원 문의",
+    "price": "웹 구독료",
+    "names": [
+      "기본",
+      "넉넉한 공간",
+      "대용량"
+    ],
+    "compared": "월간 요금으로 12개월 결제할 때와 비교",
+    "language": "언어 선택",
+    "unit": "GB"
+  },
+  "ja": {
+    "title": "Cloud 料金プラン",
+    "tagline": "1つのプランで6つのアプリに対応",
+    "lead": "アプリ間でストレージを共有し、複数のデバイスで同期できます。日付を選んで、1項目だけでも、アプリで同期したデータをまとめてでも復元できます。",
+    "preview": "近日公開",
+    "notice": "表示価格はウェブでの予定価格です。現在はまだお申し込みいただけません。",
+    "currency": "通貨",
+    "monthly": "月払い",
+    "annual": "年払い",
+    "perMonth": "月",
+    "perYear": "年",
+    "savings": "年間 {amount} お得",
+    "download": "添付ファイルのダウンロードは月 {gb} GB まで",
+    "recovery": "同期後、最長7日間復元可能",
+    "shared": "6つのアプリで共有",
+    "coverage": "何がバックアップされますか？",
+    "details": "バックアップに対応し、同期が完了した項目のみが対象です。元の動画やデバイス専用のファイルは端末に残ります。復元する日付より後に追加した項目も保持されます。",
+    "tax": "地域によって通貨や税金が異なる場合があります。",
+    "support": "サポートに問い合わせる",
+    "price": "ウェブ料金",
+    "names": [
+      "ベーシック",
+      "ゆとりの容量",
+      "大容量"
+    ],
+    "compared": "月払いで12か月間利用した場合との比較",
+    "language": "言語を選択",
+    "unit": "GB"
+  },
+  "zh-Hans": {
+    "title": "Cloud 套餐",
+    "tagline": "一次订阅，六款应用共享",
+    "lead": "各款应用共享存储空间，数据可在多台设备间同步。选择日期，即可恢复单个项目或某款应用的全部已同步数据。",
+    "preview": "即将推出",
+    "notice": "以下为网页订阅的预计价格，暂未开放订阅。",
+    "currency": "货币",
+    "monthly": "月付",
+    "annual": "年付",
+    "perMonth": "月",
+    "perYear": "年",
+    "savings": "每年节省 {amount}",
+    "download": "每月可下载 {gb} GB 的附件",
+    "recovery": "同步后最长可在 7 天内恢复",
+    "shared": "六款应用共享存储空间",
+    "coverage": "哪些数据会备份？",
+    "details": "仅备份支持此功能且已完成同步的项目。原始视频和设备专用文件只保存在本机。恢复数据时，所选日期之后新增的项目也会保留。",
+    "tax": "结算货币和税费可能因地区而异。",
+    "support": "联系支持团队",
+    "price": "网页订阅价格",
+    "names": [
+      "基础版",
+      "扩容版",
+      "大容量版"
+    ],
+    "compared": "与按月支付 12 个月的费用相比",
+    "language": "选择语言",
+    "unit": "GB"
+  },
+  "zh-Hant": {
+    "title": "Cloud 方案",
+    "tagline": "一次訂閱，六款 App 共享",
+    "lead": "各款 App 共享儲存空間，資料可在多部裝置間同步。選擇日期，就能還原單一項目，或某款 App 的所有已同步資料。",
+    "preview": "即將推出",
+    "notice": "以下為網頁版預計訂閱價格，目前尚未開放訂閱。",
+    "currency": "幣別",
+    "monthly": "月繳",
+    "annual": "年繳",
+    "perMonth": "月",
+    "perYear": "年",
+    "savings": "每年省下 {amount}",
+    "download": "每月可下載 {gb} GB 的附件",
+    "recovery": "同步後最長可在 7 天內還原",
+    "shared": "六款 App 共享儲存空間",
+    "coverage": "哪些資料會備份？",
+    "details": "只會備份支援此功能且已完成同步的項目。原始影片和裝置專用檔案只會保留在裝置上。還原時，所選日期之後新增的項目也會保留。",
+    "tax": "付款幣別與稅金可能因地區而異。",
+    "support": "聯絡客服",
+    "price": "網頁訂閱價格",
+    "names": [
+      "基本方案",
+      "進階方案",
+      "大容量方案"
+    ],
+    "compared": "與月繳 12 個月的總費用相比",
+    "language": "選擇語言",
+    "unit": "GB"
+  },
+  "es": {
+    "title": "Planes de Cloud",
+    "tagline": "Una suscripción para seis aplicaciones",
+    "lead": "Comparte espacio entre tus aplicaciones y sincroniza tus dispositivos. Elige una fecha para recuperar un solo elemento o todos los datos sincronizados de una aplicación.",
+    "preview": "Próximamente",
+    "notice": "Estos son los precios previstos para la web. Aún no puedes suscribirte.",
+    "currency": "Moneda",
+    "monthly": "Mensual",
+    "annual": "Anual",
+    "perMonth": "mes",
+    "perYear": "año",
+    "savings": "Ahorra {amount} al año",
+    "download": "{gb} GB al mes para descargar archivos adjuntos",
+    "recovery": "Hasta 7 días para recuperar datos tras la sincronización",
+    "shared": "Espacio compartido entre las seis aplicaciones",
+    "coverage": "¿Qué incluye la copia de seguridad?",
+    "details": "Solo se guardan los elementos compatibles que ya se han sincronizado. Los vídeos originales y los archivos locales se quedan en el dispositivo. Al restaurar, se conservan los elementos añadidos después de la fecha elegida.",
+    "tax": "La moneda y los impuestos pueden variar según la región.",
+    "support": "Contactar con soporte",
+    "price": "Precios en la web",
+    "names": [
+      "Esencial",
+      "Más espacio",
+      "Gran capacidad"
+    ],
+    "compared": "En comparación con 12 pagos mensuales",
+    "language": "Elegir idioma",
+    "unit": "GB"
+  },
+  "pt-BR": {
+    "title": "Planos do Cloud",
+    "tagline": "Uma assinatura para seis apps",
+    "lead": "Compartilhe o espaço entre os apps e sincronize seus dispositivos. Escolha uma data para restaurar um único item ou todos os dados sincronizados de um app.",
+    "preview": "Em breve",
+    "notice": "Estes são os preços previstos para o site. As assinaturas ainda não estão disponíveis.",
+    "currency": "Moeda",
+    "monthly": "Mensal",
+    "annual": "Anual",
+    "perMonth": "mês",
+    "perYear": "ano",
+    "savings": "Economize {amount} por ano",
+    "download": "{gb} GB por mês para baixar anexos",
+    "recovery": "Até 7 dias para restaurar dados após a sincronização",
+    "shared": "Espaço compartilhado entre os seis apps",
+    "coverage": "O que entra no backup?",
+    "details": "O backup inclui apenas os itens compatíveis que já foram sincronizados. Os vídeos originais e os arquivos locais ficam no dispositivo. A restauração mantém os itens adicionados após a data escolhida.",
+    "tax": "A moeda e os impostos podem variar conforme a região.",
+    "support": "Falar com o suporte",
+    "price": "Preços no site",
+    "names": [
+      "Essencial",
+      "Mais espaço",
+      "Grande capacidade"
+    ],
+    "compared": "Em comparação com 12 mensalidades",
+    "language": "Escolher idioma",
+    "unit": "GB"
+  },
+  "fr": {
+    "title": "Forfaits Cloud",
+    "tagline": "Un abonnement pour six applications",
+    "lead": "Partagez l’espace de stockage entre vos applications et synchronisez vos appareils. Choisissez une date pour restaurer un seul élément ou toutes les données synchronisées d’une application.",
+    "preview": "Bientôt disponible",
+    "notice": "Voici les tarifs prévus sur le site. Les abonnements ne sont pas encore disponibles.",
+    "currency": "Devise",
+    "monthly": "Mensuel",
+    "annual": "Annuel",
+    "perMonth": "mois",
+    "perYear": "an",
+    "savings": "Économisez {amount} par an",
+    "download": "{gb} Go de téléchargement de pièces jointes par mois",
+    "recovery": "Jusqu’à 7 jours pour restaurer les données après la synchronisation",
+    "shared": "Espace partagé entre les six applications",
+    "coverage": "Quelles données sont sauvegardées ?",
+    "details": "Seuls les éléments compatibles déjà synchronisés sont sauvegardés. Les vidéos originales et les fichiers locaux restent sur votre appareil. La restauration conserve les éléments ajoutés après la date choisie.",
+    "tax": "La devise et les taxes peuvent varier selon la région.",
+    "support": "Contacter l’assistance",
+    "price": "Tarifs sur le site",
+    "names": [
+      "Essentiel",
+      "Plus d’espace",
+      "Grande capacité"
+    ],
+    "compared": "Par rapport à 12 mensualités",
+    "language": "Choisir la langue",
+    "unit": "Go"
+  },
+  "de": {
+    "title": "Cloud-Tarife",
+    "tagline": "Ein Abo für sechs Apps",
+    "lead": "Teile den Speicherplatz unter deinen Apps auf und synchronisiere deine Geräte. Wähle ein Datum, um einen einzelnen Eintrag oder alle synchronisierten Daten einer App wiederherzustellen.",
+    "preview": "Bald verfügbar",
+    "notice": "Das sind die geplanten Preise für den Kauf auf der Website. Du kannst noch kein Abo abschließen.",
+    "currency": "Währung",
+    "monthly": "Monatlich",
+    "annual": "Jährlich",
+    "perMonth": "Monat",
+    "perYear": "Jahr",
+    "savings": "Spare {amount} im Jahr",
+    "download": "{gb} GB pro Monat für den Download von Anhängen",
+    "recovery": "Wiederherstellung bis zu 7 Tage nach der Synchronisierung",
+    "shared": "Gemeinsamer Speicher für alle sechs Apps",
+    "coverage": "Was wird gesichert?",
+    "details": "Gesichert werden nur unterstützte Einträge, die bereits synchronisiert wurden. Originalvideos und lokale Dateien bleiben auf deinem Gerät. Bei der Wiederherstellung bleiben Einträge erhalten, die du nach dem gewählten Datum hinzugefügt hast.",
+    "tax": "Währung und Steuern können je nach Region variieren.",
+    "support": "Support kontaktieren",
+    "price": "Preise auf der Website",
+    "names": [
+      "Basis",
+      "Mehr Platz",
+      "Große Sammlung"
+    ],
+    "compared": "Im Vergleich zu 12 Monatszahlungen",
+    "language": "Sprache wählen",
+    "unit": "GB"
+  },
+  "id": {
+    "title": "Paket Cloud",
+    "tagline": "Satu langganan untuk enam aplikasi",
+    "lead": "Gunakan ruang penyimpanan bersama dan sinkronkan data antarperangkat. Pilih tanggal untuk memulihkan satu item atau seluruh data yang telah disinkronkan di satu aplikasi.",
+    "preview": "Segera hadir",
+    "notice": "Berikut perkiraan harga di situs web. Pendaftaran langganan belum dibuka.",
+    "currency": "Mata uang",
+    "monthly": "Bulanan",
+    "annual": "Tahunan",
+    "perMonth": "bulan",
+    "perYear": "tahun",
+    "savings": "Hemat {amount} per tahun",
+    "download": "Kuota unduhan lampiran {gb} GB per bulan",
+    "recovery": "Pemulihan hingga 7 hari setelah sinkronisasi",
+    "shared": "Ruang penyimpanan bersama untuk keenam aplikasi",
+    "coverage": "Apa saja yang dicadangkan?",
+    "details": "Hanya item yang didukung dan sudah disinkronkan yang dicadangkan. Video asli dan file lokal tetap tersimpan di perangkat. Item yang ditambahkan setelah tanggal pilihan Anda tetap ada setelah pemulihan.",
+    "tax": "Mata uang dan pajak dapat berbeda di setiap wilayah.",
+    "support": "Hubungi dukungan",
+    "price": "Harga di situs web",
+    "names": [
+      "Dasar",
+      "Ruang ekstra",
+      "Kapasitas besar"
+    ],
+    "compared": "Dibandingkan dengan 12 kali pembayaran bulanan",
+    "language": "Pilih bahasa",
+    "unit": "GB"
+  },
+  "vi": {
+    "title": "Các gói Cloud",
+    "tagline": "Một gói đăng ký cho sáu ứng dụng",
+    "lead": "Dùng chung dung lượng giữa các ứng dụng và đồng bộ dữ liệu trên nhiều thiết bị. Chọn ngày để khôi phục một mục hoặc toàn bộ dữ liệu đã đồng bộ của một ứng dụng.",
+    "preview": "Sắp ra mắt",
+    "notice": "Đây là mức giá dự kiến trên trang web. Hiện chưa thể đăng ký.",
+    "currency": "Đơn vị tiền tệ",
+    "monthly": "Hằng tháng",
+    "annual": "Hằng năm",
+    "perMonth": "tháng",
+    "perYear": "năm",
+    "savings": "Tiết kiệm {amount} mỗi năm",
+    "download": "Tải xuống tối đa {gb} GB tệp đính kèm mỗi tháng",
+    "recovery": "Có thể khôi phục trong tối đa 7 ngày sau khi đồng bộ",
+    "shared": "Dùng chung cho cả sáu ứng dụng",
+    "coverage": "Những dữ liệu nào được sao lưu?",
+    "details": "Chỉ những mục được hỗ trợ và đã đồng bộ mới được sao lưu. Video gốc và tệp cục bộ vẫn nằm trên thiết bị. Khi khôi phục, các mục được thêm sau ngày bạn chọn vẫn được giữ lại.",
+    "tax": "Đơn vị tiền tệ và thuế có thể khác nhau tùy khu vực.",
+    "support": "Liên hệ hỗ trợ",
+    "price": "Giá trên trang web",
+    "names": [
+      "Cơ bản",
+      "Thêm dung lượng",
+      "Dung lượng lớn"
+    ],
+    "compared": "So với 12 lần thanh toán theo tháng",
+    "language": "Chọn ngôn ngữ",
+    "unit": "GB"
+  },
+  "hi": {
+    "title": "Cloud प्लान",
+    "tagline": "छह ऐप के लिए एक सदस्यता",
+    "lead": "सभी ऐप के लिए एक ही स्टोरेज इस्तेमाल करें और अपने डिवाइसों पर डेटा सिंक करें। तारीख चुनकर कोई एक आइटम या किसी ऐप का पूरा सिंक किया गया डेटा वापस पाएँ।",
+    "preview": "जल्द उपलब्ध",
+    "notice": "ये वेबसाइट के लिए प्रस्तावित कीमतें हैं। अभी सदस्यता नहीं ली जा सकती।",
+    "currency": "मुद्रा",
+    "monthly": "मासिक",
+    "annual": "सालाना",
+    "perMonth": "माह",
+    "perYear": "वर्ष",
+    "savings": "साल में {amount} बचाएँ",
+    "download": "हर महीने {gb} GB तक के अटैचमेंट डाउनलोड करें",
+    "recovery": "सिंक के बाद 7 दिन तक डेटा वापस पा सकते हैं",
+    "shared": "सभी छह ऐप के लिए साझा स्टोरेज",
+    "coverage": "किन चीज़ों का बैकअप लिया जाता है?",
+    "details": "बैकअप में सिर्फ़ वे आइटम शामिल होते हैं जो इस सुविधा के अनुकूल हैं और सिंक हो चुके हैं। मूल वीडियो और लोकल फ़ाइलें आपके डिवाइस पर ही रहती हैं। डेटा वापस पाने पर चुनी हुई तारीख के बाद जोड़े गए आइटम भी बने रहते हैं।",
+    "tax": "इलाके के हिसाब से मुद्रा और टैक्स अलग हो सकते हैं।",
+    "support": "सहायता टीम से संपर्क करें",
+    "price": "वेबसाइट पर कीमतें",
+    "names": [
+      "बुनियादी",
+      "ज़्यादा जगह",
+      "बड़ी लाइब्रेरी"
+    ],
+    "compared": "12 मासिक भुगतानों की तुलना में",
+    "language": "भाषा चुनें",
+    "unit": "GB"
+  },
+  "ar": {
+    "title": "باقات Cloud",
+    "tagline": "اشتراك واحد لستة تطبيقات",
+    "lead": "استخدم مساحة تخزين مشتركة بين تطبيقاتك وزامن بياناتك على أجهزتك. اختر تاريخًا لاستعادة عنصر واحد أو جميع البيانات التي تمت مزامنتها في تطبيق واحد.",
+    "preview": "قريبًا",
+    "notice": "هذه هي الأسعار المقترحة للاشتراك عبر الموقع. الاشتراكات غير متاحة بعد.",
+    "currency": "العملة",
+    "monthly": "شهري",
+    "annual": "سنوي",
+    "perMonth": "شهر",
+    "perYear": "سنة",
+    "savings": "وفّر {amount} سنويًا",
+    "download": "تنزيل ما يصل إلى {gb} غيغابايت من المرفقات شهريًا",
+    "recovery": "استعادة البيانات لمدة تصل إلى 7 أيام بعد المزامنة",
+    "shared": "مساحة مشتركة بين التطبيقات الستة",
+    "coverage": "ما البيانات التي يشملها النسخ الاحتياطي؟",
+    "details": "يشمل النسخ الاحتياطي العناصر المدعومة التي تمت مزامنتها فقط. تبقى مقاطع الفيديو الأصلية والملفات المحلية على جهازك. عند الاستعادة، تظل العناصر التي أضفتها بعد التاريخ المحدد محفوظة.",
+    "tax": "قد تختلف العملة والضرائب حسب المنطقة.",
+    "support": "تواصل مع الدعم",
+    "price": "الأسعار عبر الموقع",
+    "names": [
+      "الأساسيات",
+      "مساحة إضافية",
+      "مكتبة كبيرة"
+    ],
+    "compared": "مقارنةً بسداد 12 دفعة شهرية",
+    "language": "اختر اللغة",
+    "unit": "غيغابايت"
+  }
+};
