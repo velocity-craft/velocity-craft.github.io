@@ -11,7 +11,7 @@ import xml.etree.ElementTree as ET
 
 SITEMAP = 'http://www.sitemaps.org/schemas/sitemap/0.9'
 XHTML = 'http://www.w3.org/1999/xhtml'
-UNRELEASED_APPS = {'flori', 'misbah', 'stash'}
+UNRELEASED_APPS = {'pagecoda', 'misbah', 'stash'}
 DOCUMENTS = {'privacy', 'terms', 'support', 'delete-account', 'delete-data'}
 CANONICAL = re.compile(r'<link\b[^>]*\brel=["\']canonical["\'][^>]*>', re.I)
 

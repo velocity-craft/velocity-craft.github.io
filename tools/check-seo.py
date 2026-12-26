@@ -53,7 +53,7 @@ for node in ET.parse(ROOT / 'sitemap.xml').getroot():
         path /= 'index.html'
     relative = path.relative_to(ROOT)
     assert '..' not in relative.parts and not url.endswith('/index.html'), url
-    assert relative.parts[0] not in {'flori', 'misbah', 'stash', 'get'}, url
+    assert relative.parts[0] not in {'pagecoda', 'misbah', 'stash', 'get'}, url
     assert 'mac-testflight' not in relative.parts, url
     html = path.read_text()
     scripts = re.findall(r'<script\b[^>]*>(.*?)</script>', html, re.I | re.S)
