@@ -9,9 +9,9 @@
   <title>VelocityCraft One · Plans and pricing</title>
   <meta id="description" name="description" content="VelocityCraft One · Coming soon · Every plan gives you Lifetime features and Plus Pass in all six apps while you’re subscribed. Sync across devices and choose a date to restore one item or all of an app’s synced data.">
   <link rel="canonical" href="https://velocitycraft.app/cloud/">
-  <link rel="stylesheet" href="./styles.css">
-  <script defer src="./plans.js"></script>
-  <script defer src="./view.js"></script>
+  <link rel="stylesheet" href="./styles.css?markets=1">
+  <script defer src="./plans.js?markets=1"></script>
+  <script defer src="./view.js?markets=1"></script>
 </head>
 <body>
   <header>
@@ -19,7 +19,7 @@
       <svg viewBox="0 0 36 36" width="34" height="34" aria-hidden="true"><rect x="0" y="0" width="36" height="36" rx="10" fill="#405be3"/><path d="M20.7 4.5 7.6 20h9L15 31.5 28.2 15h-9Z" fill="#fff"/></svg>
       <span>VelocityCraft <span>One</span></span>
     </div>
-    <div class="language">
+    <div class="language" hidden>
       <svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><ellipse cx="12" cy="12" rx="4" ry="9.5"/><path d="M2.5 12h19"/></svg>
       <select id="language" aria-label="Language" dir="auto">
         <option value="en" lang="en" dir="auto">English</option>
@@ -56,139 +56,612 @@
       <div class="tools" id="tools" hidden>
         <h2 id="price" data-copy="price">Web pricing</h2>
         <div class="controls">
-          <div class="period" role="group" aria-labelledby="price">
+          <div class="period" id="period" role="group" aria-labelledby="price">
             <button type="button" id="monthly" aria-pressed="false" data-copy="monthly">Monthly</button>
             <button type="button" id="annual" aria-pressed="true" data-copy="annual">Yearly</button>
           </div>
-          <select id="currency" aria-label="Currency"></select>
+          <select id="market" aria-label="Country or region"></select>
         </div>
       </div>
       <p class="notice" data-copy="notice">These web prices are for reference only. Subscriptions are not available yet.</p>
+      <p id="empty" class="notice" data-copy="empty" hidden>Prices for this billing period are under review.</p>
       <div id="plans" aria-live="polite" aria-atomic="true"></div>
       <noscript>
+        <!-- BEGIN reviewed preview -->
         <h2>Web pricing</h2>
-        <details>
-          <summary>5 GB</summary>
+        <p>50 GB pricing is under review.</p>
+        <details data-country="AR">
+          <summary>Argentina (ARS)</summary>
+          <p>These prices are estimates. Local taxes are still under review.</p>
           <table>
-            <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
             <tbody>
-              <tr><th scope="row">ARS</th><td>2,490.00</td><td>24,900.00</td></tr>
-              <tr><th scope="row">AUD</th><td>2.69</td><td>26.90</td></tr>
-              <tr><th scope="row">BRL</th><td>9.49</td><td>94.90</td></tr>
-              <tr><th scope="row">CAD</th><td>2.49</td><td>24.90</td></tr>
-              <tr><th scope="row">CHF</th><td>1.49</td><td>14.90</td></tr>
-              <tr><th scope="row">CLP</th><td>1,690</td><td>16,900</td></tr>
-              <tr><th scope="row">CNY</th><td>12.00</td><td>120.00</td></tr>
-              <tr><th scope="row">COP</th><td>6,900.00</td><td>69,000.00</td></tr>
-              <tr><th scope="row">CZK</th><td>39.00</td><td>390.00</td></tr>
-              <tr><th scope="row">DKK</th><td>12.00</td><td>120.00</td></tr>
-              <tr><th scope="row">EUR</th><td>1.59</td><td>15.90</td></tr>
-              <tr><th scope="row">GBP</th><td>1.39</td><td>13.90</td></tr>
-              <tr><th scope="row">HKD</th><td>14.00</td><td>140.00</td></tr>
-              <tr><th scope="row">HUF</th><td>620.00</td><td>6,200.00</td></tr>
-              <tr><th scope="row">ILS</th><td>5.90</td><td>59.00</td></tr>
-              <tr><th scope="row">INR</th><td>149.00</td><td>1,490.00</td></tr>
-              <tr><th scope="row">JPY</th><td>260</td><td>2,600</td></tr>
-              <tr><th scope="row">KRW</th><td>2,500</td><td>25,000</td></tr>
-              <tr><th scope="row">MXN</th><td>32.00</td><td>320.00</td></tr>
-              <tr><th scope="row">NOK</th><td>19.00</td><td>190.00</td></tr>
-              <tr><th scope="row">NZD</th><td>2.99</td><td>29.90</td></tr>
-              <tr><th scope="row">PEN</th><td>5.99</td><td>59.90</td></tr>
-              <tr><th scope="row">PLN</th><td>6.49</td><td>64.90</td></tr>
-              <tr><th scope="row">SEK</th><td>17.00</td><td>170.00</td></tr>
-              <tr><th scope="row">SGD</th><td>2.29</td><td>22.90</td></tr>
-              <tr><th scope="row">THB</th><td>59.00</td><td>590.00</td></tr>
-              <tr><th scope="row">TRY</th><td>79.00</td><td>790.00</td></tr>
-              <tr><th scope="row">TWD</th><td>55.00</td><td>550.00</td></tr>
-              <tr><th scope="row">UAH</th><td>75.00</td><td>750.00</td></tr>
-              <tr><th scope="row">USD</th><td>1.79</td><td>17.99</td></tr>
-              <tr><th scope="row">VND</th><td>46,000</td><td>460,000</td></tr>
-              <tr><th scope="row">ZAR</th><td>29.99</td><td>299.90</td></tr>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>ARS 38,300.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>ARS 114,000.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>ARS 206,000.00</td></tr>
             </tbody>
           </table>
         </details>
-        <details>
-          <summary>20 GB</summary>
+        <details data-country="AU">
+          <summary>Australia (AUD)</summary>
           <table>
-            <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
             <tbody>
-              <tr><th scope="row">ARS</th><td>11,490.00</td><td>114,900.00</td></tr>
-              <tr><th scope="row">AUD</th><td>11.99</td><td>119.90</td></tr>
-              <tr><th scope="row">BRL</th><td>42.90</td><td>429.00</td></tr>
-              <tr><th scope="row">CAD</th><td>10.99</td><td>109.90</td></tr>
-              <tr><th scope="row">CHF</th><td>6.49</td><td>64.90</td></tr>
-              <tr><th scope="row">CLP</th><td>7,490</td><td>74,900</td></tr>
-              <tr><th scope="row">CNY</th><td>55.00</td><td>550.00</td></tr>
-              <tr><th scope="row">COP</th><td>30,900.00</td><td>309,000.00</td></tr>
-              <tr><th scope="row">CZK</th><td>169.00</td><td>1,690.00</td></tr>
-              <tr><th scope="row">DKK</th><td>52.00</td><td>520.00</td></tr>
-              <tr><th scope="row">EUR</th><td>6.99</td><td>69.90</td></tr>
-              <tr><th scope="row">GBP</th><td>5.99</td><td>59.90</td></tr>
-              <tr><th scope="row">HKD</th><td>62.00</td><td>620.00</td></tr>
-              <tr><th scope="row">HUF</th><td>2,790.00</td><td>27,900.00</td></tr>
-              <tr><th scope="row">ILS</th><td>25.90</td><td>259.00</td></tr>
-              <tr><th scope="row">INR</th><td>669.00</td><td>6,690.00</td></tr>
-              <tr><th scope="row">JPY</th><td>1,180</td><td>11,800</td></tr>
-              <tr><th scope="row">KRW</th><td>9,900</td><td>99,000</td></tr>
-              <tr><th scope="row">MXN</th><td>149.00</td><td>1,490.00</td></tr>
-              <tr><th scope="row">NOK</th><td>85.00</td><td>850.00</td></tr>
-              <tr><th scope="row">NZD</th><td>13.49</td><td>134.90</td></tr>
-              <tr><th scope="row">PEN</th><td>26.90</td><td>269.00</td></tr>
-              <tr><th scope="row">PLN</th><td>28.99</td><td>289.90</td></tr>
-              <tr><th scope="row">SEK</th><td>79.00</td><td>790.00</td></tr>
-              <tr><th scope="row">SGD</th><td>10.49</td><td>104.90</td></tr>
-              <tr><th scope="row">THB</th><td>259.00</td><td>2,590.00</td></tr>
-              <tr><th scope="row">TRY</th><td>349.00</td><td>3,490.00</td></tr>
-              <tr><th scope="row">TWD</th><td>249.00</td><td>2,490.00</td></tr>
-              <tr><th scope="row">UAH</th><td>339.00</td><td>3,390.00</td></tr>
-              <tr><th scope="row">USD</th><td>7.99</td><td>79.99</td></tr>
-              <tr><th scope="row">VND</th><td>209,000</td><td>2,090,000</td></tr>
-              <tr><th scope="row">ZAR</th><td>134.99</td><td>1,349.90</td></tr>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>AUD 32.99</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>AUD 96.99</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>AUD 177.00</td></tr>
             </tbody>
           </table>
         </details>
-        <details>
-          <summary>50 GB</summary>
+        <details data-country="AT">
+          <summary>Austria (EUR)</summary>
           <table>
-            <thead><tr><th scope="col">Currency</th><th scope="col">Monthly</th><th scope="col">Yearly</th></tr></thead>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
             <tbody>
-              <tr><th scope="row">ARS</th><td>24,990.00</td><td>249,900.00</td></tr>
-              <tr><th scope="row">AUD</th><td>26.99</td><td>269.90</td></tr>
-              <tr><th scope="row">BRL</th><td>94.90</td><td>949.00</td></tr>
-              <tr><th scope="row">CAD</th><td>23.99</td><td>239.90</td></tr>
-              <tr><th scope="row">CHF</th><td>13.99</td><td>139.90</td></tr>
-              <tr><th scope="row">CLP</th><td>16,490</td><td>164,900</td></tr>
-              <tr><th scope="row">CNY</th><td>119.00</td><td>1,190.00</td></tr>
-              <tr><th scope="row">COP</th><td>66,900.00</td><td>669,000.00</td></tr>
-              <tr><th scope="row">CZK</th><td>369.00</td><td>3,690.00</td></tr>
-              <tr><th scope="row">DKK</th><td>115.00</td><td>1,150.00</td></tr>
-              <tr><th scope="row">EUR</th><td>15.49</td><td>154.90</td></tr>
-              <tr><th scope="row">GBP</th><td>13.49</td><td>134.90</td></tr>
-              <tr><th scope="row">HKD</th><td>138.00</td><td>1,380.00</td></tr>
-              <tr><th scope="row">HUF</th><td>5,990.00</td><td>59,900.00</td></tr>
-              <tr><th scope="row">ILS</th><td>55.90</td><td>559.00</td></tr>
-              <tr><th scope="row">INR</th><td>1,499.00</td><td>14,990.00</td></tr>
-              <tr><th scope="row">JPY</th><td>2,580</td><td>25,800</td></tr>
-              <tr><th scope="row">KRW</th><td>22,900</td><td>229,000</td></tr>
-              <tr><th scope="row">MXN</th><td>319.00</td><td>3,190.00</td></tr>
-              <tr><th scope="row">NOK</th><td>189.00</td><td>1,890.00</td></tr>
-              <tr><th scope="row">NZD</th><td>29.99</td><td>299.90</td></tr>
-              <tr><th scope="row">PEN</th><td>59.90</td><td>599.00</td></tr>
-              <tr><th scope="row">PLN</th><td>64.99</td><td>649.90</td></tr>
-              <tr><th scope="row">SEK</th><td>169.00</td><td>1,690.00</td></tr>
-              <tr><th scope="row">SGD</th><td>22.99</td><td>229.90</td></tr>
-              <tr><th scope="row">THB</th><td>569.00</td><td>5,690.00</td></tr>
-              <tr><th scope="row">TRY</th><td>769.00</td><td>7,690.00</td></tr>
-              <tr><th scope="row">TWD</th><td>549.00</td><td>5,490.00</td></tr>
-              <tr><th scope="row">UAH</th><td>749.00</td><td>7,490.00</td></tr>
-              <tr><th scope="row">USD</th><td>17.49</td><td>174.99</td></tr>
-              <tr><th scope="row">VND</th><td>459,000</td><td>4,590,000</td></tr>
-              <tr><th scope="row">ZAR</th><td>299.99</td><td>2,999.90</td></tr>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 117.00</td></tr>
             </tbody>
           </table>
         </details>
+        <details data-country="BE">
+          <summary>Belgium (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 118.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="BR">
+          <summary>Brazil (BRL)</summary>
+          <p>These prices are estimates. Local taxes are still under review.</p>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>BRL 133.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>BRL 391.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>BRL 712.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="BG">
+          <summary>Bulgaria (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 117.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CA">
+          <summary>Canada (CAD)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>CAD 32.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>CAD 94.59</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>CAD 173.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CL">
+          <summary>Chile (CLP)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>CLP 23,700</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>CLP 69,400</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>CLP 127,000</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CN">
+          <summary>China (CNY)</summary>
+          <p>These prices are estimates. Local taxes are still under review.</p>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>CNY 157.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>CNY 462.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>CNY 844.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CO">
+          <summary>Colombia (COP)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>COP 79,600.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>COP 235,000.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>COP 429,000.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="HR">
+          <summary>Croatia (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 23.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 67.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 122.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CY">
+          <summary>Cyprus (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 63.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 116.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CZ">
+          <summary>Czechia (CZK)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>CZK 537.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>CZK 1,590.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>CZK 2,900.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="DK">
+          <summary>Denmark (DKK)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>DKK 171.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>DKK 502.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>DKK 915.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="EE">
+          <summary>Estonia (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 23.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 66.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 121.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="FI">
+          <summary>Finland (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 23.29</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 67.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 123.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="FR">
+          <summary>France (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 117.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="DE">
+          <summary>Germany (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 63.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 116.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="GR">
+          <summary>Greece (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 23.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 66.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 121.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="HK">
+          <summary>Hong Kong SAR China (HKD)</summary>
+          <p>These prices are estimates. Local taxes are still under review.</p>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>HKD 185.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>HKD 542.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>HKD 994.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="HU">
+          <summary>Hungary (HUF)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>HUF 8,540.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>HUF 25,300.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>HUF 46,000.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="IN">
+          <summary>India (INR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>INR 2,150.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>INR 6,300.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>INR 11,600.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="IE">
+          <summary>Ireland (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.29</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 65.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 120.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="IL">
+          <summary>Israel (ILS)</summary>
+          <p>These prices are estimates. Local taxes are still under review.</p>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>ILS 77.39</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>ILS 229.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>ILS 416.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="IT">
+          <summary>Italy (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 65.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 119.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="JP">
+          <summary>Japan (JPY)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>JPY 3,450</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>JPY 10,200</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>JPY 18,600</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="LV">
+          <summary>Latvia (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 118.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="LI">
+          <summary>Liechtenstein (CHF)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>CHF 18.09</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>CHF 54.09</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>CHF 97.29</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="LT">
+          <summary>Lithuania (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 118.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="LU">
+          <summary>Luxembourg (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 21.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 62.29</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 114.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="MT">
+          <summary>Malta (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 63.29</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 115.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="MX">
+          <summary>Mexico (MXN)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>MXN 449.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>MXN 1,330.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>MXN 2,420.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="NL">
+          <summary>Netherlands (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 118.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="NZ">
+          <summary>New Zealand (NZD)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>NZD 41.89</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>NZD 123.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>NZD 224.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="NO">
+          <summary>Norway (NOK)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>NOK 243.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>NOK 715.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>NOK 1,310.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="PE">
+          <summary>Peru (PEN)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>PEN 80.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>PEN 237.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>PEN 432.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="PL">
+          <summary>Poland (PLN)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>PLN 294.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>PLN 536.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="PT">
+          <summary>Portugal (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.29</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 65.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 120.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="SG">
+          <summary>Singapore (SGD)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>SGD 28.09</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>SGD 80.79</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>SGD 148.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="SK">
+          <summary>Slovakia (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.29</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 65.49</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 120.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="SI">
+          <summary>Slovenia (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 65.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 119.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="ZA">
+          <summary>South Africa (ZAR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>ZAR 397.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>ZAR 1,180.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>ZAR 2,140.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="KR">
+          <summary>South Korea (KRW)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>KRW 28,500</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>KRW 76,000</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>KRW 142,000</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="ES">
+          <summary>Spain (EUR)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>EUR 22.19</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>EUR 64.39</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>EUR 118.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="SE">
+          <summary>Sweden (SEK)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>SEK 258.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>SEK 759.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>SEK 1,400.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="CH">
+          <summary>Switzerland (CHF)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>CHF 18.09</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>CHF 54.09</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>CHF 97.29</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="TW">
+          <summary>Taiwan (TWD)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>TWD 669.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>TWD 1,980.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>TWD 3,610.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="TH">
+          <summary>Thailand (THB)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>THB 697.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>THB 2,060.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>THB 3,760.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Monthly</td><td>THB 396.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="TR">
+          <summary>Türkiye (TRY)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>TRY 1,220.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>TRY 3,580.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>TRY 6,510.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="UA">
+          <summary>Ukraine (UAH)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>UAH 1,060.00</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>UAH 3,110.00</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>UAH 5,660.00</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="GB">
+          <summary>United Kingdom (GBP)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>GBP 18.09</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>GBP 53.99</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>GBP 97.99</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="US">
+          <summary>United States (USD)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>USD 18.99</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>USD 54.99</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>USD 99.99</td></tr>
+              <tr><th scope="row">50 GB</th><td>Monthly</td><td>USD 10.49</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <details data-country="VN">
+          <summary>Vietnam (VND)</summary>
+          <table>
+            <thead><tr><th scope="col">Storage</th><th scope="col">Billing</th><th scope="col">Web price</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">5 GB</th><td>Yearly</td><td>VND 637,000</td></tr>
+              <tr><th scope="row">20 GB</th><td>Yearly</td><td>VND 1,880,000</td></tr>
+              <tr><th scope="row">50 GB</th><td>Yearly</td><td>VND 3,430,000</td></tr>
+            </tbody>
+          </table>
+        </details>
+        <!-- END reviewed preview -->
       </noscript>
-      <p class="fine"><span id="compared" data-copy="compared" hidden>Compared with 12 monthly payments</span><span data-copy="tax">Final prices, currencies and taxes may vary by country or region.</span></p>
+      <p class="fine"><span id="compared" data-copy="compared" hidden>Compared with 12 monthly payments</span><span id="tax" data-copy="tax">Final prices, currencies and taxes may vary by country or region.</span></p>
     </section>
     <section class="coverage" aria-labelledby="end">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
@@ -205,7 +678,6 @@
       </div>
     </section>
   </main>
-  <footer><span data-copy="support">Contact support</span> <bdi>velocitycraft.app+support@gmail.com</bdi></footer>
   <template id="card">
     <article>
       <div class="tier">
@@ -221,8 +693,11 @@
           <path class="shine" d="m20 17 15-7"/>
         </svg>
       </div>
-      <p class="cost"><bdi class="amount"></bdi> <span class="interval"></span></p>
-      <p class="saving"></p>
+      <div>
+        <p class="cost"><bdi class="amount"></bdi> <span class="interval"></span></p>
+        <p class="review"></p>
+        <p class="saving"></p>
+      </div>
       <ul class="benefits">
         <li class="included"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg><span class="access"></span></li>
         <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 15v4c0 1 1 2 2 2h12c1 0 2-1 2-2v-4"/></svg><span class="download"></span></li>
