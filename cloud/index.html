@@ -8,10 +8,10 @@
   <title>VelocityCraft One · Plans and pricing</title>
   <meta id="description" name="description" content="VelocityCraft One · Coming soon · Every plan gives you Lifetime features and Plus Pass in all six apps while you’re subscribed. Sync across devices and choose a date to restore one item or all of an app’s synced data.">
   <link rel="canonical" href="https://velocitycraft.app/cloud/">
-  <link rel="stylesheet" href="./styles.css?annual=4">
-  <script defer src="./annual.js?annual=4"></script>
-  <script defer src="./plans.js?annual=4"></script>
-  <script defer src="./view.js?annual=4"></script>
+  <link rel="stylesheet" href="./styles.css?stores=1">
+  <script defer src="./annual.js?stores=1"></script>
+  <script defer src="./plans.js?stores=1"></script>
+  <script defer src="./view.js?stores=1"></script>
 </head>
 <body>
   <header>
@@ -54,26 +54,34 @@
     </section>
     <section aria-labelledby="price">
       <div class="tools" id="tools" hidden>
-        <h2 id="price" data-copy="price">Annual web plans</h2>
+        <h2 id="price" data-copy="price">In-app pricing</h2>
         <div class="controls">
           <select id="market" aria-label="Country or region"></select>
         </div>
       </div>
-      <p class="notice" data-copy="notice">These web prices are for reference only. Subscriptions are not available yet.</p>
-      <p id="empty" class="notice" data-copy="empty" hidden>Prices for this billing period are under review.</p>
+      <p class="notice" data-copy="notice">Subscriptions are not available yet. These are planned in-app prices. At launch, check the App Store or Google Play in your app for local availability and the final price.</p>
+      <p id="empty" class="notice" data-copy="empty" hidden>No prices are available for this region yet.</p>
       <div id="plans" aria-live="polite" aria-atomic="true"></div>
       <noscript>
-        <h2>Annual web plans</h2>
+        <h2>In-app pricing</h2>
         <table>
-          <thead><tr><th>Shared storage</th><th>US</th><th>South Korea</th></tr></thead>
+          <caption>App Store and Google Play · Monthly / Yearly</caption>
+          <thead><tr><th>Shared storage</th><th>US (USD)</th><th>South Korea (KRW)</th></tr></thead>
           <tbody>
-            <tr><th>300 MB</th><td>$18.99</td><td>₩28,500</td></tr>
-            <tr><th>500 MB</th><td>$27.99</td><td>₩41,500</td></tr>
-            <tr><th>1 GB</th><td>$50.99</td><td>₩78,000</td></tr>
+            <tr><th>300 MB</th><td>1.99 / 19.99</td><td>2,900 / 29,000</td></tr>
+            <tr><th>500 MB</th><td>2.99 / 29.99</td><td>4,300 / 43,000</td></tr>
+            <tr><th>1 GB</th><td>5.49 / 54.99</td><td>8,000 / 80,000</td></tr>
           </tbody>
         </table>
       </noscript>
       <p class="fine"><span id="tax" data-copy="tax">Final prices, currencies and taxes may vary by country or region.</span></p>
+    </section>
+    <section class="coverage" aria-labelledby="spark">
+      <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 10-13h-8Z"/></svg>
+      <div>
+        <h2 id="spark" data-copy="sparkTitle">How does One differ from free Spark?</h2>
+        <p data-copy="spark">In apps that offer Spark, you can earn it for free and use it for a temporary Plus Pass in that app. One includes Plus Pass across all six apps and cloud sync for the duration of your subscription.</p>
+      </div>
     </section>
     <section class="coverage" aria-labelledby="end">
       <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M7 3v4m10-4v4M3 10h18m-12 5 2 2 4-4"/></svg>
@@ -112,9 +120,17 @@
           <path class="shine" d="m20 17 15-7"/>
         </svg>
       </div>
-      <div>
-        <p class="cost"><bdi class="amount"></bdi> <span class="interval"></span></p>
-      </div>
+      <table class="cost">
+        <thead><tr>
+          <td></td>
+          <th scope="col"><bdi>App Store</bdi><bdi class="apple-currency"></bdi></th>
+          <th scope="col"><bdi>Google Play</bdi><bdi class="play-currency"></bdi></th>
+        </tr></thead>
+        <tbody>
+          <tr><th scope="row" class="monthly"></th><td><bdi class="apple-monthly"></bdi></td><td><bdi class="play-monthly"></bdi></td></tr>
+          <tr><th scope="row" class="annual"></th><td><bdi class="apple-annual"></bdi></td><td><bdi class="play-annual"></bdi></td></tr>
+        </tbody>
+      </table>
       <ul class="benefits">
         <li class="included"><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="m8 12 3 3 5-6"/></svg><span class="access"></span></li>
         <li><svg class="icon" aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v12m-4-4 4 4 4-4M4 15v4c0 1 1 2 2 2h12c1 0 2-1 2-2v-4"/></svg><span class="download"></span></li>
