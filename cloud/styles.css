@@ -45,7 +45,7 @@ button:focus-visible, select:focus-visible { outline: 3px solid var(--accent); o
 select { padding: 0 .5rem; min-height: 44px; max-width: 100%; }
 option { color: var(--ink); background: var(--surface); }
 header, main { width: min(100% - 3rem, 68rem); margin-inline: auto; }
-header, .brand, .language, .tools, .controls, .tier, .cost, .benefits li, .coverage { display: flex; align-items: center; }
+header, .brand, .language, .tools, .controls, .tier, .benefits li, .coverage { display: flex; align-items: center; }
 header, .tools, .tier { justify-content: space-between; }
 header { padding-block: 1rem; gap: .75rem; border-bottom: 1px solid var(--line); }
 .brand { font-size: 1.1rem; font-weight: 750; letter-spacing: -.035em; gap: .6rem; }
@@ -86,9 +86,14 @@ h3 { font-size: 2.25rem; font-weight: 750; line-height: 1.2; margin-top: .18rem;
 .stack .top, .stack g { fill: var(--tile); }
 .stack .shine { stroke: #fff; stroke-width: 3; stroke-linecap: round; }
 article[data-mb="300"] .second, article:not([data-mb="1000"]) .third { display: none; }
-.cost { flex-wrap: wrap; align-items: baseline; gap: .35rem; margin-top: 1.3rem; }
-.amount { font-size: clamp(1.65rem, 2.6vw, 2rem); font-weight: 710; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
-.interval { color: var(--mute); font-size: .92rem; }
+.cost { align-self: start; margin-top: 1rem; border-collapse: collapse; table-layout: fixed; }
+.cost :is(th, td) { padding: .3rem 0; vertical-align: bottom; }
+.cost thead th { font-size: .81rem; line-height: 1.35; }
+.cost thead bdi + bdi { display: block; color: var(--mute); font-size: .72rem; font-weight: 500; min-height: 1.35em; }
+.cost tbody th { color: var(--mute); font-size: .81rem; font-weight: 500; }
+.cost tbody td { font-weight: 700; letter-spacing: -.02em; }
+.cost tr > :first-child { width: 24%; }
+.cost tbody tr:first-child { border-top: 1px solid var(--line); }
 .benefits { display: grid; gap: .8rem; margin-top: 1.25rem; border-top: 1px solid var(--line); padding-top: 1.25rem; font-size: .91rem; }
 .benefits li { gap: .65rem; align-items: flex-start; }
 .benefits .included { font-weight: 600; text-wrap: pretty; }
@@ -100,7 +105,7 @@ article[data-mb="300"] .second, article:not([data-mb="1000"]) .third { display: 
 .coverage h2 { font-size: 1.12rem; }
 .coverage p { max-width: 55rem; margin-top: .5rem; color: var(--mute); font-size: .95rem; }
 main { padding-bottom: 2.6rem; }
-@media (min-width: 54.01rem) {
+@media (min-width: 62.01rem) {
   #plans[data-count="1"] { grid-template-columns: minmax(0, 32rem); justify-content: center; }
   #plans[data-count="2"] { grid-template-columns: repeat(2, minmax(0, 24rem)); justify-content: center; }
   @supports (grid-template-rows: subgrid) {
@@ -113,7 +118,7 @@ table { width: 100%; text-align: end; font-size: .9rem; font-variant-numeric: ta
 th, td { padding: .5rem .35rem; background: var(--surface); }
 tr > :first-child { text-align: start; }
 :lang(ar) { letter-spacing: normal; }
-@media (max-width: 54rem) {
+@media (max-width: 62rem) {
   header, main { width: min(100% - 2rem, 36rem); }
   #plans { grid-template-columns: minmax(0, 1fr); }
   .intro { margin-block: 1.85rem; }

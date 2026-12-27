@@ -7,7 +7,6 @@
   const locales = navigator.languages?.length ? navigator.languages : [navigator.language];
   const countries = Object.keys(quotes);
 
-
   function match(value) {
     const code = String(value).toLowerCase().split("-")[0];
     if (code === "zh") return /-(hant|hk|mo|tw)(-|$)/i.test(value) ? "zh-Hant" : "zh-Hans";
@@ -27,14 +26,9 @@
       if (region) break;
     }
     if (region) return region;
-    // A previous currency selection can be ambiguous, especially for EUR.
-    const oldCode = preference("velocitycraft.one.currency");
-    const previous = countries.filter(country => quotes[country].currency === oldCode);
-    if (previous.length === 1) return previous[0];
-
     // Display defaults only, for browsers reporting a bare language.
     const defaults = {
-      ko: "KR", ja: "JP", "zh-Hans": "CN", "zh-Hant": "TW", hi: "IN", vi: "VN",
+      ko: "KR", ja: "JP", "zh-Hans": "CN", "zh-Hant": "TW", hi: "IN", vi: "VN", id: "ID",
       fr: "FR", es: "ES", de: "DE", it: "IT", nl: "NL", "pt-BR": "BR",
       cs: "CZ", da: "DK", he: "IL", hu: "HU", nb: "NO", no: "NO", pl: "PL",
       sv: "SE", th: "TH", tr: "TR", uk: "UA"
@@ -48,7 +42,7 @@
     const collation = new Intl.Collator(lang);
     const options = countries.map(country => {
       const name = names?.of(country) || country;
-      const option = new Option(name + " (" + quotes[country].currency + ")", country);
+      const option = new Option(name, country);
       option.dir = "auto";
       return option;
     });
@@ -84,22 +78,28 @@
       link.textContent = labels[i];
     });
     const quote = Object.hasOwn(quotes, country) ? quotes[country] : null;
-    if (quote?.taxPending) byId("tax").textContent = words.pending;
     const cards = [];
-    plans.forEach(({mb, download}, i) => {
-      const amount = quote?.amounts[i];
-      if (!Number.isSafeInteger(amount) || amount < 1) return;
-      const money = new Intl.NumberFormat(lang, {
-        style: "currency", currency: quote.currency, minimumFractionDigits: quote.decimals,
-        maximumFractionDigits: quote.decimals
-      });
+    if (quote) plans.forEach(({mb, download}, i) => {
       const card = byId("card").content.firstElementChild.cloneNode(true);
       const write = (field, value) => { card.querySelector("." + field).textContent = value; };
       card.dataset.mb = mb;
       write("name", words.names[i]);
       write("size", size(mb, lang));
-      write("amount", money.format(amount / 10 ** quote.decimals));
-      write("interval", "/ " + words.perYear);
+      write("monthly", words.monthly);
+      write("annual", words.annual);
+      card.querySelector("table").setAttribute("aria-label", words.price + " · " + size(mb, lang));
+      for (const store of ["apple", "play"]) {
+        const row = quote[store];
+        const valid = row && ["monthly", "annual"].every(key =>
+          Number.isSafeInteger(row[key][i]) && row[key][i] > 0);
+        write(store + "-currency", valid ? row.currency : "");
+        for (const cycle of ["monthly", "annual"]) {
+          const amount = valid ? new Intl.NumberFormat(lang, {
+            minimumFractionDigits: row.decimals, maximumFractionDigits: row.decimals
+          }).format(row[cycle][i] / 10 ** row.decimals) : "—";
+          write(store + "-" + cycle, amount);
+        }
+      }
       write("access", words.access);
       write("download", words.download.replace("{size}", size(download, lang)));
       write("recovery", words.recovery);
