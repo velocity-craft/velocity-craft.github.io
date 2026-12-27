@@ -72,6 +72,13 @@
     language.setAttribute("aria-label", words.language);
     market.setAttribute("aria-label", words.market);
     document.querySelectorAll("[data-copy]").forEach(el => { el.textContent = words[el.dataset.copy]; });
+    const policyLang = lang === "ko" ? "ko" : "en";
+    const labels = lang === "ko" ? ["이용약관", "개인정보처리방침", "환불정책"] : ["Terms of service", "Privacy notice", "Refund policy"];
+    byId("policies").querySelectorAll("a").forEach((link, i) => {
+      link.lang = policyLang;
+      link.href = "/cloud/policy/" + policyLang + ".html" + link.hash;
+      link.textContent = labels[i];
+    });
     const quote = Object.hasOwn(quotes, country) ? quotes[country] : null;
     if (quote?.taxPending) byId("tax").textContent = words.pending;
     const cards = [];

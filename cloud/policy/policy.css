@@ -1,0 +1,10 @@
+header, main { max-width: 48rem; }
+main { padding-block: 2rem 4rem; line-height: 1.75; }
+h1 { font-size: clamp(1.85rem, 5vw, 2.65rem); margin-block: 1rem; }
+h2 { font-size: 1.5rem; padding-top: 1.6rem; border-top: 1px solid var(--line); margin: 2.7rem 0 .85rem; }
+h3, section h2 { font-size: 1.12rem; border: 0; padding: 0; margin: 1.5rem 0 .5rem; letter-spacing: normal; }
+p, li { margin-bottom: .8rem; }
+ul { list-style: disc; padding-inline-start: 1.3rem; }
+a { color: var(--accent); text-underline-offset: .18em; }
+header a, nav a { font-weight: 600; }
+nav { display: flex; flex-wrap: wrap; gap: .6rem 1.4rem; }
