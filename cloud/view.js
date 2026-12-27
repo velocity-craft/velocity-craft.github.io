@@ -26,11 +26,11 @@
       try { region = new Intl.Locale(tag).region; } catch { continue; }
       if (region) break;
     }
+    if (region) return region;
     // A previous currency selection can be ambiguous, especially for EUR.
     const oldCode = preference("velocitycraft.one.currency");
     const previous = countries.filter(country => quotes[country].currency === oldCode);
     if (previous.length === 1) return previous[0];
-    if (region) return Object.hasOwn(quotes, region) ? region : "US";
 
     // Display defaults only, for browsers reporting a bare language.
     const defaults = {
@@ -52,6 +52,10 @@
       option.dir = "auto";
       return option;
     });
+    // Show a regional review notice instead of quoting a different currency.
+    if (!Object.hasOwn(quotes, selected)) {
+      options.push(new Option(names?.of(selected) || selected, selected));
+    }
     market.replaceChildren(...options.sort((a, b) => collation.compare(a.text, b.text)));
     market.value = selected;
   }

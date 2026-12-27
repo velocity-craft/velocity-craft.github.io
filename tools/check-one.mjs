@@ -9,12 +9,14 @@ assert.deepEqual(plans, [{mb:300,download:600},{mb:500,download:1000},{mb:1000,d
 assert.deepEqual(quotes.KR.amounts, [28500,41500,78000]);
 assert.deepEqual(quotes.US.amounts, [1899,2799,5099]);
 assert.equal(Object.keys(quotes).length, 53);
-assert.equal(Object.values(quotes).flatMap(row=>row.amounts).filter(Boolean).length, 154);
+assert.equal(Object.values(quotes).flatMap(row=>row.amounts).filter(Boolean).length, 96);
+assert.equal(Object.values(quotes).filter(row => row.amounts.some(Boolean)).length, 45);
 for(const [country, row] of Object.entries(quotes)) {
   assert.match(country,/^[A-Z]{2}$/);
   assert.match(row.currency,/^[A-Z]{3}$/);
   assert.deepEqual(Object.keys(row).sort(), ['amounts','currency','decimals','taxPending']);
   assert.equal(row.amounts.length, 3);
+  if (row.taxPending) assert(row.amounts.every(a => a === null));
   assert(row.amounts.every(a => a === null || Number.isSafeInteger(a) && a > 0));
 }
 assert.equal(Object.keys(translations).length, 13);
