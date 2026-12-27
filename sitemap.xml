@@ -482,6 +482,9 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://velocitycraft.app/omniwake/" />
   </url>
   <url>
+    <loc>https://velocitycraft.app/cloud/</loc>
+  </url>
+  <url>
     <loc>https://velocitycraft.app/de/andante/</loc>
     <xhtml:link rel="alternate" hreflang="ar" href="https://velocitycraft.app/ar/andante/" />
     <xhtml:link rel="alternate" hreflang="de" href="https://velocitycraft.app/de/andante/" />

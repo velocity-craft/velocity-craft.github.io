@@ -45,7 +45,7 @@ button:focus-visible, select:focus-visible { outline: 3px solid var(--accent); o
 select { padding: 0 .5rem; min-height: 44px; max-width: 100%; }
 option { color: var(--ink); background: var(--surface); }
 header, main { width: min(100% - 3rem, 68rem); margin-inline: auto; }
-header, .brand, .language, .tools, .controls, .period, .tier, .cost, .benefits li, .coverage { display: flex; align-items: center; }
+header, .brand, .language, .tools, .controls, .tier, .cost, .benefits li, .coverage { display: flex; align-items: center; }
 header, .tools, .tier { justify-content: space-between; }
 header { padding-block: 1rem; gap: .75rem; border-bottom: 1px solid var(--line); }
 .brand { font-size: 1.1rem; font-weight: 750; letter-spacing: -.035em; gap: .6rem; }
@@ -62,10 +62,7 @@ h1 { font-size: clamp(2rem, 4.3vw, 3.25rem); margin: .75rem auto; font-weight: 7
 .tools { gap: .75rem; flex-wrap: wrap; }
 h2 { font-size: 1.3rem; letter-spacing: -.025em; line-height: 1.3; }
 .controls { gap: .65rem; flex-wrap: wrap; min-width: 0; max-width: 100%; }
-.period { background: var(--soft); padding: 3px; border-radius: 12px; }
-.period button { padding: .35rem 1rem; min-height: 38px; color: var(--mute); }
-.period button[aria-pressed="true"] { color: var(--accent); background: var(--surface); box-shadow: 0 1px 5px #14243d1c; }
-.period button:hover, select:hover { color: var(--accent); }
+select:hover { color: var(--accent); }
 #market { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; min-width: 0; max-width: min(100%, 21rem); text-overflow: ellipsis; }
 .notice { color: var(--mute); margin-block: .45rem 1.1rem; font-size: .93rem; }
 #plans { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1rem; }
@@ -80,23 +77,18 @@ article {
   --edge: #4772cb;
   --tile: #b1d1ff;
 }
-article[data-gb="20"] { --edge: #5254ca; --tile: #b7baff; }
-article[data-gb="50"] { --edge: #8541ba; --tile: #d2b9ff; }
+article[data-mb="500"] { --edge: #5254ca; --tile: #b7baff; }
+article[data-mb="1000"] { --edge: #8541ba; --tile: #d2b9ff; }
 .tier { gap: .25rem; }
 .name { font-size: .91rem; font-weight: 650; color: var(--mute); }
-.review:not(:empty) { color: var(--accent); font-size: .81rem; font-weight: 600; }
-.review:empty { display: none; }
 h3 { font-size: 2.25rem; font-weight: 750; line-height: 1.2; margin-top: .18rem; letter-spacing: -.04em; }
-.unit { font-size: 1.35rem; font-weight: 600; }
 .stack { flex: none; color: var(--edge); stroke: currentColor; stroke-linejoin: round; stroke-width: 1.75; fill: currentColor; }
 .stack .top, .stack g { fill: var(--tile); }
 .stack .shine { stroke: #fff; stroke-width: 3; stroke-linecap: round; }
-article[data-gb="5"] .second, article:not([data-gb="50"]) .third { display: none; }
+article[data-mb="300"] .second, article:not([data-mb="1000"]) .third { display: none; }
 .cost { flex-wrap: wrap; align-items: baseline; gap: .35rem; margin-top: 1.3rem; }
 .amount { font-size: clamp(1.65rem, 2.6vw, 2rem); font-weight: 710; letter-spacing: -.035em; font-variant-numeric: tabular-nums; }
 .interval { color: var(--mute); font-size: .92rem; }
-.saving { font-size: .91rem; color: var(--positive); font-weight: 620; }
-.saving:empty { display: none; }
 .benefits { display: grid; gap: .8rem; margin-top: 1.25rem; border-top: 1px solid var(--line); padding-top: 1.25rem; font-size: .91rem; }
 .benefits li { gap: .65rem; align-items: flex-start; }
 .benefits .included { font-weight: 600; text-wrap: pretty; }
@@ -127,9 +119,7 @@ tr > :first-child { text-align: start; }
   .intro { margin-block: 1.85rem; }
   .intro p { font-size: 1rem; }
   .controls { gap: .5rem; width: 100%; }
-  .period, #market { width: 100%; max-width: 100%; }
-  .period button { flex: 1; }
-  .period button { min-height: 44px; padding-inline: .8rem; }
+  #market { width: 100%; max-width: 100%; }
   .cost { margin-top: .6rem; }
   article { padding: 1.35rem; }
 }
@@ -140,7 +130,10 @@ tr > :first-child { text-align: start; }
   .language select { min-width: 0; font-size: .85rem; padding-inline: .2rem; }
   .language .icon { display: none; }
   .apps { grid-template-columns: repeat(3, minmax(0, 1fr)); max-width: 18rem; }
-  .period button { padding-inline: .4rem; }
   .notice { margin-top: .75rem; }
   .coverage { gap: .65rem; }
 }
+
+.brand { color: inherit; text-decoration: none; }
+footer { text-align: center; padding: 2rem 1rem; font-size: .9rem; }
+footer a { color: var(--accent); }

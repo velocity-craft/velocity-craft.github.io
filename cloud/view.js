@@ -5,8 +5,8 @@
   const languageKey = "velocitycraft.language";
   const marketKey = "velocitycraft.one.country";
   const locales = navigator.languages?.length ? navigator.languages : [navigator.language];
-  const countries = Object.keys(markets);
-  let period = "annual";
+  const countries = Object.keys(quotes);
+
 
   function match(value) {
     const code = String(value).toLowerCase().split("-")[0];
@@ -20,7 +20,7 @@
 
   function suggestedMarket() {
     const saved = preference(marketKey);
-    if (Object.hasOwn(markets, saved)) return saved;
+    if (Object.hasOwn(quotes, saved)) return saved;
     let region;
     for (const tag of locales) {
       try { region = new Intl.Locale(tag).region; } catch { continue; }
@@ -28,9 +28,9 @@
     }
     // A previous currency selection can be ambiguous, especially for EUR.
     const oldCode = preference("velocitycraft.one.currency");
-    const previous = countries.filter(country => markets[country] === oldCode);
+    const previous = countries.filter(country => quotes[country].currency === oldCode);
     if (previous.length === 1) return previous[0];
-    if (region) return Object.hasOwn(markets, region) ? region : "US";
+    if (region) return Object.hasOwn(quotes, region) ? region : "US";
 
     // Display defaults only, for browsers reporting a bare language.
     const defaults = {
@@ -48,7 +48,7 @@
     const collation = new Intl.Collator(lang);
     const options = countries.map(country => {
       const name = names?.of(country) || country;
-      const option = new Option(name + " (" + markets[country] + ")", country);
+      const option = new Option(name + " (" + quotes[country].currency + ")", country);
       option.dir = "auto";
       return option;
     });
@@ -56,23 +56,9 @@
     market.value = selected;
   }
 
-  // A quote is valid only for the exact market, period, tier and price pair reviewed.
-  // A changed price requires a fresh review, even if it still compares favourably.
-  function quote(country, gb, cycle) {
-    if (!Object.hasOwn(markets, country) || !["monthly", "annual"].includes(cycle)) return;
-    if (![5, 20, 50].includes(gb)) return;
-    if (cycle === "monthly" && (gb !== 50 || !["US", "TH"].includes(country))) return;
-    if (country === "PL" && gb === 5) return;
-    if (typeof offers === "undefined" || !Array.isArray(offers) ||
-        typeof approved === "undefined" || !(approved instanceof Set)) return;
-    const rows = offers.filter(r => r?.country === country && r.gb === gb && r.period === cycle);
-    if (rows.length !== 1) return;
-    const {currency, web, store, eligible} = rows[0];
-    if (eligible !== true || currency !== markets[country]) return;
-    if (!Number.isSafeInteger(web) || !Number.isSafeInteger(store) || web <= 0 ||
-        web >= store || !Number.isSafeInteger(web * 12)) return;
-    if (!approved.has([country, currency, gb, cycle, web, store].join("|"))) return;
-    return web;
+  function size(mb, lang) {
+    const unit = mb >= 1000 ? "gigabyte" : "megabyte";
+    return new Intl.NumberFormat(lang, {style: "unit", unit, unitDisplay: "short"}).format(mb >= 1000 ? mb / 1000 : mb);
   }
 
   function render() {
@@ -86,49 +72,29 @@
     language.setAttribute("aria-label", words.language);
     market.setAttribute("aria-label", words.market);
     document.querySelectorAll("[data-copy]").forEach(el => { el.textContent = words[el.dataset.copy]; });
-    if (taxPending.has(country)) byId("tax").textContent = words.pending;
-    const periods = ["monthly", "annual"].filter(id => plans.some(plan => quote(country, plan.gb, id)));
-    if (!periods.includes(period)) period = periods[0] || "annual";
-    const annual = period === "annual";
-    for (const id of ["monthly", "annual"]) {
-      byId(id).setAttribute("aria-pressed", String(period === id));
-      byId(id).hidden = !periods.includes(id);
-    }
-    byId("period").hidden = !periods.length;
-
-    const code = markets[country];
-    const decimals = zeroDecimals.has(code) ? 0 : 2;
-    const scale = 10 ** decimals;
-    const money = code && new Intl.NumberFormat(lang, {
-      style: "currency", currency: code, minimumFractionDigits: decimals, maximumFractionDigits: decimals
-    });
-    let savingsShown = false;
+    const quote = Object.hasOwn(quotes, country) ? quotes[country] : null;
+    if (quote?.taxPending) byId("tax").textContent = words.pending;
     const cards = [];
-    plans.forEach(({gb, download}, i) => {
-      const amount = quote(country, gb, period);
-      if (!amount) return;
+    plans.forEach(({mb, download}, i) => {
+      const amount = quote?.amounts[i];
+      if (!Number.isSafeInteger(amount) || amount < 1) return;
+      const money = new Intl.NumberFormat(lang, {
+        style: "currency", currency: quote.currency, minimumFractionDigits: quote.decimals,
+        maximumFractionDigits: quote.decimals
+      });
       const card = byId("card").content.firstElementChild.cloneNode(true);
       const write = (field, value) => { card.querySelector("." + field).textContent = value; };
-      card.dataset.gb = gb;
+      card.dataset.mb = mb;
       write("name", words.names[i]);
-      if (gb === 50) write("review", words.review);
-      write("size", gb);
-      write("unit", words.unit);
-      write("amount", money.format(amount / scale));
-      write("interval", "/ " + (annual ? words.perYear : words.perMonth));
-      const monthly = annual && quote(country, gb, "monthly");
-      if (monthly && monthly * 12 > amount) {
-        const saved = money.format((monthly * 12 - amount) / scale);
-        write("saving", words.savings.replace("{amount}", saved));
-        savingsShown = true;
-      }
+      write("size", size(mb, lang));
+      write("amount", money.format(amount / 10 ** quote.decimals));
+      write("interval", "/ " + words.perYear);
       write("access", words.access);
-      write("download", words.download.replace("{gb}", download));
+      write("download", words.download.replace("{size}", size(download, lang)));
       write("recovery", words.recovery);
       write("shared", words.shared);
       cards.push(card);
     });
-    byId("compared").hidden = !savingsShown;
     byId("empty").hidden = cards.length > 0;
     byId("plans").dataset.count = cards.length;
     byId("plans").replaceChildren(...cards);
@@ -149,8 +115,5 @@
     try { localStorage.setItem(marketKey, market.value); } catch {}
     render();
   });
-  for (const id of ["monthly", "annual"]) {
-    byId(id).addEventListener("click", () => { period = id; render(); });
-  }
   render();
 })();
