@@ -94,7 +94,7 @@ def guide(lang,app):
 def footer(lang):
     t = TEXT[lang]
     edition = 'en' if lang=='de' else lang
-    links = [f'<a href="https://divib.io/?lang={edition}" dir="ltr">divib.io{" (EN)" if edition!=lang else ""} ↗</a>']
+    links = ['<a href="/cloud/" dir="ltr">VelocityCraft One</a>', f'<a href="https://divib.io/?lang={edition}" dir="ltr">divib.io{" (EN)" if edition!=lang else ""} ↗</a>']
     links.append(f'<a href="mailto:velocitycraft.app+support@gmail.com">{escape(t["contact"])} · <bdi>velocitycraft.app+support@gmail.com</bdi></a>')
     return '<footer>'+'\n'.join(links)+'</footer>'
 
